@@ -5,7 +5,7 @@ This folder follows on from the October 2026 reference calibration in `../`. Tha
 Two analyses were kept separate:
 
 1. **Model test (this folder's main results).** Watbal2026 driven by each site's soil file and each treatment's revised vege file, on daily climate, with no measured cover and no soil water resets. Parameters fitted jointly across all ten catchments on cumulative predicted ÷ observed (P:O). All data used; no years held out.
-2. **Statistical event analysis (`event_analysis/`).** Relative impact of rain, prior rain, cover, roughness, rain since tillage, site, I30 and peak runoff rate on event runoff, soil movement and sediment concentration. No model involved.
+2. **Statistical event analysis (`event_analysis/`).** Relative impact of rain, prior rain, cover, roughness, site, I30 and peak runoff rate on event runoff, soil movement and sediment concentration. No model involved.
 
 ## Revised vege files (`vege_revised/`)
 
@@ -67,8 +67,7 @@ Known limitations:
 
 ## Event analysis (`event_analysis/`)
 
-- `contour_bay_impacts.xlsx`: relative impact of event conditions on runoff, soil movement, total sediment concentration and TSS, with and without I30 and peak runoff rate (for interest; neither is available operationally).
-- `cover_water_quality.xlsx`: cover–concentration relationships, PERFECT against the fitted exponential curves.
+Rerun in December 2026 on the corrected three-site event table (`three_site_events.csv`), which includes corrected Greenwood suspended sediment, rills and fans. `event_statistics_summary_corrected.xlsx` replaces the November workbooks. See `event_analysis/README.md` for findings and data notes. That README also notes that the corrected Greenwood events are not yet reconciled with `greenwood/events_runoff_sediment.csv`, which the calibration uses.
 
 ## Scripts (`scripts/`)
 
