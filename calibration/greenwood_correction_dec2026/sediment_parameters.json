@@ -1,0 +1,24 @@
+{
+ "SedCoverCoef": 0.057,
+ "suspended_cover_coef": 0.0388,
+ "K": {
+  "Greenmount": 0.45,
+  "Greenwood": 0.5371645009438434
+ },
+ "A_g_per_L": {
+  "Greenmount": 9.176901925319594,
+  "Greenwood": 10.811921832895854,
+  "Wallumbilla": 13.872671918880867
+ },
+ "previous": {
+  "K": {
+   "Greenmount": 0.45,
+   "Greenwood": 0.451
+  },
+  "A": {
+   "Greenmount": 9.176901925319594,
+   "Greenwood": 7.385235173551049,
+   "Wallumbilla": 13.872671918880867
+  }
+ }
+}

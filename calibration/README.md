@@ -1,5 +1,7 @@
 # Reference calibration: Watbal2026, October 2026
 
+> **Update, 1 Dec 2026:** Greenwood sediment loads were corrected. For current model results see `greenwood_correction_dec2026/`.
+
 These are reference results for the three sites, for others to compare against. The model is Watbal2026 (https://github.com/David-Freebairn/Watbal2026), a Python daily soil water balance descended from PERFECT and HowLeaky.
 
 ## Method

@@ -38,6 +38,7 @@ Four bays in winter wheat with a summer fallow, one bay in summer crop. Fallow t
 
 ## Conventions and known issues
 - Days not listed in `events_runoff_sediment.csv` within the measured period had no runoff.
+- Soil movement and suspended sediment were corrected on 1 Dec 2026 from the corrected Greenwood event compile; daily rain and runoff are unchanged. Storm loads are spread over a storm's daily rows in proportion to runoff (see `calibration/greenwood_correction_dec2026`).
 - Zero till was measured only from 1 November 1980; earlier rows are omitted.
 - A sediment concentration of 0 alongside runoff usually means the event was not sampled.
 - Soil water is the adjusted series: every bay is set to the site mean at the start of each fallow, then follows its own measured change.

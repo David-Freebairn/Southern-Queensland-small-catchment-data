@@ -74,13 +74,4 @@ One row per site × treatment (× bay at Greenwood and Wallumbilla) × day with 
 - Roughness is missing for Greenmount Burnt.
 - Rain since tillage is not in the table.
 
-**Not yet reconciled with the package.** `greenwood/events_runoff_sediment.csv`, used by the model calibration, is the earlier Greenwood compile, recorded by day. The corrected table records multi-day storms as one event, for example 6–8 Feb 1981 and 21–23 Jun 1983. Over the record, the two runoff totals agree within 4% for each treatment. Soil movement and suspended sediment differ:
-
-| Treatment | Soil movement, package (t/ha) | Soil movement, corrected (t/ha) | Suspended, package (t/ha) | Suspended, corrected (t/ha) |
-|---|---|---|---|---|
-| Burnt | 194 | 211 | 27.7 | 35.4 |
-| Incorporated | 50 | 60 | 9.8 | 15.4 |
-| Mulch | 24 | 36 | 5.1 | 7.9 |
-| Zero till | 13 | 12 | 6.1 | 8.6 |
-
-The calibration therefore used the earlier, lower Greenwood sediment loads.
+**Package file.** On 1 Dec 2026 the corrected Greenwood soil movement and suspended loads were put into `greenwood/events_runoff_sediment.csv`, the file the model calibration reads. That file keeps its daily (9 am – 9 am) runoff, and each storm's loads are spread over its days in proportion to runoff. See `../../greenwood_correction_dec2026`.
