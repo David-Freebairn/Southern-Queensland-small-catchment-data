@@ -24,16 +24,20 @@ LICENCE.md              CC BY 4.0 and attribution
   soil_water.csv
   crops.csv
   soil_layers.csv
+  event_sheets/         event summary sheets (the authority for runoff and sediment from v1.1) and the event x bay table
   model_files/          original PERFECT / HowLeaky / Watbal2026 input files
   docs/                 full site background document (Word)
-calibration/            reference Watbal2026 calibration (parameters, statistics, code)
+calibration/            reference Watbal2026 calibration (parameters, statistics, code); refit_dec2026/ is current
+scripts/event_sheets/   code that builds the runoff and sediment tables from the event summary sheets
+CHANGELOG.md            changes between versions
 ```
 
 ## Using the data
 - **Tables.** The CSVs are tidy: one row per date and treatment, dates in ISO format, units in the column names. They are the reference copy. The files in `model_files/` hold the same data in model input format.
 - **Treatments.** Treatments were rotated between unreplicated bays. The aim was a range of surface conditions, not a replicated treatment comparison.
 - **Runoff and sediment records.**
-  - Wallumbilla is a continuous daily record, where 0 means no runoff.
+  - From version 1.1 they are built from the event summary sheets kept by the investigators (`<site>/event_sheets/`), with the rules in each `site.md`. `event_code` names the sheet(s) behind each value.
+  - Wallumbilla is a continuous daily record. 0 means no runoff only where `monitored` = 1; not every treatment had a bay every year.
   - Greenmount and Greenwood list event days only. Unlisted days within a treatment's measured period had no runoff.
   - Check each `site.md` for the measured periods and gaps.
   - A suspended sediment value of 0 when runoff occurred often means the event was not sampled.
@@ -54,4 +58,4 @@ calibration/            reference Watbal2026 calibration (parameters, statistics
 - Ghahramani A, Freebairn DM, Sena DR, Cutajar JL, Silburn DM (2020) A pragmatic parameterisation and calibration approach to model hydrology and water quality of agricultural landscapes and catchments. Environ Model Softw 130, 104733.
 
 ## Version
-Version 1.0, October 2026. Compiled by David Freebairn.
+Version 1.1, December 2026. Compiled by David Freebairn. Runoff and sediment rebuilt from the event summary sheets, and the reference calibration refitted; see `CHANGELOG.md`. Version 1.0 was released in October 2026.

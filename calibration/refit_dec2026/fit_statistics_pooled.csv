@@ -1,0 +1,9 @@
+set,site,runoff_PO,runoff_NSE3,soil_movement_PO,suspended_PO,paw_RMSE
+previous (1 Dec),Greenmount,1.053,0.7551,0.827,0.7611,41.33
+previous (1 Dec),Greenwood,0.9267,0.817,1.111,0.9166,33.47
+previous (1 Dec),Wallumbilla,1.027,0.6311,0.5809,0.9497,36.79
+previous (1 Dec),All,1.005,0.7572,0.8812,0.8746,37.45
+refit (Dec obs),Greenmount,1,0.7541,1,1,41.22
+refit (Dec obs),Greenwood,1,0.818,1,1,26.74
+refit (Dec obs),Wallumbilla,1,0.6345,1,1,36.9
+refit (Dec obs),All,1,0.7579,1,1,35.51

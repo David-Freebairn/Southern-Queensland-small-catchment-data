@@ -1,0 +1,14 @@
+{
+ "K": {
+  "Greenmount": 0.597,
+  "Greenwood": 0.459,
+  "Wallumbilla": 0.482
+ },
+ "A": {
+  "Greenmount": 12.51,
+  "Greenwood": 10.77,
+  "Wallumbilla": 14.87
+ },
+ "b": 0.06,
+ "bs": 0.038
+}

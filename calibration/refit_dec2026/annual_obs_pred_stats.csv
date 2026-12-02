@@ -1,0 +1,13 @@
+var,site,n,PO,R2,NSE
+ro,Greenmount,31,0.994,0.689,0.649
+ro,Greenwood,23,1.000,0.904,0.872
+ro,Wallumbilla,21,1.026,0.646,0.638
+ro,All,75,1.005,0.730,0.721
+sm,Greenmount,31,1.000,0.618,0.599
+sm,Greenwood,23,0.999,0.563,0.552
+sm,Wallumbilla,21,1.011,0.493,0.489
+sm,All,75,1.001,0.608,0.603
+ss,Greenmount,31,1.000,0.732,0.732
+ss,Greenwood,23,1.000,0.549,0.534
+ss,Wallumbilla,21,1.018,0.256,0.214
+ss,All,75,1.006,0.520,0.519

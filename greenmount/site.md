@@ -31,31 +31,57 @@ Four bays in winter wheat with a summer fallow, one bay in summer crop (later pa
 | Incorporated | Wheat, disc tillage, stubble incorporated | Oct 1976 – Feb 1991 |
 | Mulch | Wheat, blade tillage, stubble mulch | Sep 1978 – May 1990 |
 | Zero till | Wheat, herbicide weed control (labelled minimum tillage in some tables) | Feb 1980 – Feb 1991 |
-| Pasture | Perennial pasture, 1987–90 (cover only in this package) | |
+| Pasture | Perennial pasture, 1987–90 | |
+| Summer crop | Sorghum, sunflower or maize bay (from version 1.1) | |
 
 ## Files
 | File | Content | Period |
 |---|---|---|
 | `daily_climate.csv` | Site rainfall (pluviograph) added to SILO base data | 1976–1993 |
-| `events_runoff_sediment.csv` | Event rain, runoff, total soil movement, suspended load, by treatment | 1976–1993 |
+| `events_runoff_sediment.csv` | Event rain, runoff, total soil movement, suspended load, by treatment, from the event summary sheets (version 1.1) | 1976–1993 |
+| `event_sheets/` | Event summary sheets G1–G84 and the event × bay table they were built from (see below) | 1976–1991 |
 | `cover.csv` | Total cover and roughness class; values from the site cover file and from each treatment file (`source` column) | 1976–1993 |
 | `soil_water.csv` | PAW 0–150 cm, recalculated 2012 using each bay's lower limit | Dec 1978 – May 1993 |
 | `crops.csv` | Wheat plant, harvest and yield by treatment | 1976–1988 |
 | `soil_layers.csv` | Four-layer soil description (PAWC 288 mm) | |
-| `corrections.csv` | Changes made to the original records, with reasons | |
+| `corrections.csv` | Changes made to the original records for version 1.0, with reasons (superseded by `event_sheets/events_by_bay.csv` for runoff and sediment) | |
 | `model_files/` | Original input files, including per-treatment `.sim` files and vege descriptions | |
+
+## Event summary sheets (version 1.1, Dec 2026)
+From version 1.1 the event summary sheets (one sheet per event, by bay) are the authority for runoff, soil movement and suspended sediment. They are in `event_sheets/`:
+
+| File | Content |
+|---|---|
+| `Greenmount_event_summary_sheets_G1-G84.xlsx` | The event summary sheets as kept by the investigators (source) |
+| `events_by_bay.csv` | Every event × bay, with the sheet entry and the value used after the rules below; `rule_applied` records each change |
+| `event_summary_agreed.xlsx` | One tab per event in the sheet layout, values as used; changed cells are shaded and carry the sheet entry in a comment |
+
+Rules applied (agreed by D. Freebairn, Dec 2026):
+- Negligible ("Negl", "neg", "negl 0.01"): soil movement 0.1 t/ha, suspended sediment 0.01 t/ha.
+- Total soil movement = the book value or the suspended load, whichever is greater. Where there is no book value (combined events, "<1", blank) the suspended load is used.
+- Trickle flow (T.F.) = 0.1 mm runoff. N.D = not determined (blank). Ranges ("5 to 7") take the midpoint.
+- Suspended load left blank on a sheet with runoff and concentration recorded = runoff × concentration.
+- Combined events (soil movement recorded once for several events) are split across the events by each bay's runoff.
+- Multi-day events: each treatment's event total is split over the event's days in proportion to the daily rain in `daily_climate.csv`, so all treatments of one event fall on the same days. Events whose runoff sat a day off the climate-file rain were moved to the rain day.
+- `event_code` in the runoff file names the sheet(s) each value comes from. `n_bays` > 1 means bays sharing a treatment in that event were averaged.
+Greenmount specifics:
+- Decisions: G39 Mulch runoff 60.1 → 6.01 mm; G61 transcription error corrected (fans 1 and 3 t/ha, concentration 2415 and 7990 mg/L, total soil movement 1.3 and 3.5 t/ha); G51 dropped (duplicate of G50). Sheet suspended loads that differ from runoff × concentration were recalculated as runoff × concentration (16 bays).
+- Combined events split by runoff: G38–G39 (G39 total), G40–G43 (G43 total, rest of 1–10 Mar 1982), G67–G68 (bay 1), G70–G73 (3–7 Apr 1988).
+- Bays to treatments: names on the sheet where given. 1976–78 (G1–G12): bay 1 = Burnt, bay 2 = Incorporated (bay 3 not part of the trial; Mulch from Sep 1978). Wheat in crop keeps the previous fallow layout; standing stubble after harvest takes the next layout (both checked against the version 1.0 records). 1987–88 (G64–G76): bay 4 = Burnt, bay 3 = Incorporated, bay 2 = Mulch, bay 1 not used. Dec 1981 bay 4 (G32–G33, labelled Zero-till) is treated as Incorporated, as it is from G34. Sorghum, sunflower and maize bays are `Summer crop`; pasture bays `Pasture`.
+- Rows marked `source = package only` are runoff days in version 1.0 with no event sheet (kept unchanged).
+
 
 ## Conventions and known issues
 - Days not listed in `events_runoff_sediment.csv` within a treatment's measured period had no runoff.
 - 1985 had no runoff events on any catchment: treat as zero. A stray Burnt row on 24 Dec 1985 in the original file has been removed.
 - There was no Burnt treatment in 1989: treat Burnt as not measured from the 1988 harvest to the 1989 harvest, not as zero runoff.
 - There was no Zero till treatment in 1988: treat it as not measured that year.
-- Soil movement for the four events of 3, 4, 6 and 7 April 1988 (G70–G73) was measured once, after the last event, and is recorded on 3 April. Values on the following days are 0.
-- Corrections made to the original files are listed in `corrections.csv`. The files in `model_files/` are unchanged originals.
+- Soil movement for the four events of 3, 4, 6 and 7 April 1988 (G70–G73) was measured once, after the last event. From version 1.1 it is split across the four events by runoff (version 1.0 recorded it on 3 April).
+- Corrections made for version 1.0 are listed in `corrections.csv`; version 1.1 changes are in `event_sheets/events_by_bay.csv` (`rule_applied`). The files in `model_files/` are unchanged originals.
 - Rain on event days is taken from `daily_climate.csv`.
 - Suspended sediment of 0 with positive soil movement usually means the event was not sampled ("some smaller events not sampled").
 - Roughness 0 means not recorded (scale is 1–5).
-- Runoff allocation between consecutive days may vary (event summary sheets vs Hydstra input).
+- Runoff allocation between consecutive days may vary (event summary sheets vs Hydstra input). From version 1.1 multi-day events are split by the climate-file rain (see above).
 - The original treatment files also carry `EMC_ppm_DR_0_14`, a derived value (14 % of soil movement) used for model comparison. It is not measured and is not in the tidy CSVs.
 - The soil-water sample on 17 Nov 1987 falls before the recorded harvest and is better treated as an in-crop sample.
 - PAWC: 250 mm (text), 201 mm (April 1977 table), 288 mm (soil file used in modelling).

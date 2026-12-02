@@ -1,6 +1,6 @@
 # Reference calibration: Watbal2026, October 2026
 
-> **Update, 1 Dec 2026:** Greenwood sediment loads were corrected. For current model results see `greenwood_correction_dec2026/`.
+> **Update, Dec 2026 (data version 1.1):** the current calibration is `refit_dec2026/`, fitted on the runoff and sediment rebuilt from the event summary sheets. This October calibration and `greenwood_correction_dec2026/` used the version 1.0 records and are kept for reference.
 
 These are reference results for the three sites, for others to compare against. The model is Watbal2026 (https://github.com/David-Freebairn/Watbal2026), a Python daily soil water balance descended from PERFECT and HowLeaky.
 

@@ -1,0 +1,226 @@
+site,treatment,year,var,obs,pred,days
+Greenmount,Burnt,1976,ro,8.77,9.609,67
+Greenmount,Burnt,1977,ro,3.97,55.25,365
+Greenmount,Burnt,1978,ro,7.57,22.57,365
+Greenmount,Burnt,1979,ro,20.78,76.89,365
+Greenmount,Burnt,1980,ro,62.77,55.85,366
+Greenmount,Burnt,1981,ro,164,130.5,365
+Greenmount,Burnt,1982,ro,47.14,42.17,365
+Greenmount,Burnt,1983,ro,152.6,109.7,365
+Greenmount,Burnt,1984,ro,80.9,49.34,366
+Greenmount,Burnt,1986,ro,27.84,32.83,365
+Greenmount,Burnt,1976,sm,2,0.7883,63
+Greenmount,Burnt,1977,sm,1,37.35,364
+Greenmount,Burnt,1978,sm,4.05,8.322,361
+Greenmount,Burnt,1979,sm,31.15,40.2,362
+Greenmount,Burnt,1980,sm,120,52.75,366
+Greenmount,Burnt,1981,sm,93.35,110.6,362
+Greenmount,Burnt,1982,sm,27.2,22.52,360
+Greenmount,Burnt,1983,sm,68.84,99.55,365
+Greenmount,Burnt,1984,sm,21.1,8.086,362
+Greenmount,Burnt,1986,sm,17.3,29.05,363
+Greenmount,Burnt,1976,ss,0,0.1061,61
+Greenmount,Burnt,1977,ss,0,2.817,362
+Greenmount,Burnt,1978,ss,0.46,1.066,361
+Greenmount,Burnt,1979,ss,3.237,4.013,360
+Greenmount,Burnt,1980,ss,10.28,5.373,366
+Greenmount,Burnt,1981,ss,12.1,11.4,361
+Greenmount,Burnt,1982,ss,0.56,0.9638,353
+Greenmount,Burnt,1983,ss,9.27,10.26,365
+Greenmount,Burnt,1984,ss,1.882,0.987,360
+Greenmount,Burnt,1986,ss,2.867,2.982,363
+Greenmount,Incorporated,1976,ro,21.42,8.317,67
+Greenmount,Incorporated,1977,ro,12.82,42.38,365
+Greenmount,Incorporated,1978,ro,4.33,12.15,365
+Greenmount,Incorporated,1979,ro,7.94,59.41,365
+Greenmount,Incorporated,1980,ro,34.89,41.41,366
+Greenmount,Incorporated,1981,ro,139.2,106.2,365
+Greenmount,Incorporated,1982,ro,25.55,27.36,365
+Greenmount,Incorporated,1983,ro,128.8,96.86,365
+Greenmount,Incorporated,1984,ro,44.52,39.59,366
+Greenmount,Incorporated,1976,sm,19.6,0.02754,64
+Greenmount,Incorporated,1977,sm,1.5,9.313,363
+Greenmount,Incorporated,1978,sm,0.1,0.1975,360
+Greenmount,Incorporated,1979,sm,6.1,13,362
+Greenmount,Incorporated,1980,sm,5,6.603,364
+Greenmount,Incorporated,1981,sm,67.38,20.54,362
+Greenmount,Incorporated,1982,sm,5.681,3.522,359
+Greenmount,Incorporated,1983,sm,29.16,40.75,365
+Greenmount,Incorporated,1984,sm,0.5,3.032,363
+Greenmount,Incorporated,1976,ss,3.5,0,62
+Greenmount,Incorporated,1977,ss,0,1.179,362
+Greenmount,Incorporated,1978,ss,0.03,0.05933,360
+Greenmount,Incorporated,1979,ss,0.5168,2.078,361
+Greenmount,Incorporated,1980,ss,1.85,1.202,364
+Greenmount,Incorporated,1981,ss,8.244,3.652,361
+Greenmount,Incorporated,1982,ss,0.0812,0.1854,354
+Greenmount,Incorporated,1983,ss,2.67,5.596,365
+Greenmount,Incorporated,1984,ss,0.0218,0.4405,361
+Greenmount,Mulch,1979,ro,4.62,51.76,365
+Greenmount,Mulch,1980,ro,29.93,36.78,366
+Greenmount,Mulch,1981,ro,79.12,95.67,365
+Greenmount,Mulch,1982,ro,29.5,22.29,365
+Greenmount,Mulch,1983,ro,137.6,92.74,365
+Greenmount,Mulch,1984,ro,63.69,36.58,366
+Greenmount,Mulch,1979,sm,1.1,6.005,362
+Greenmount,Mulch,1980,sm,2,2.8,364
+Greenmount,Mulch,1981,sm,12.31,9.366,361
+Greenmount,Mulch,1982,sm,0.644,1.212,358
+Greenmount,Mulch,1983,sm,15.22,27.05,365
+Greenmount,Mulch,1984,sm,0.4,2.125,363
+Greenmount,Mulch,1979,ss,0.096,1.213,361
+Greenmount,Mulch,1980,ss,0.5986,0.6758,364
+Greenmount,Mulch,1981,ss,2.398,2.123,360
+Greenmount,Mulch,1982,ss,0.2441,0.09593,354
+Greenmount,Mulch,1983,ss,2.324,4.258,365
+Greenmount,Mulch,1984,ss,0.0577,0.3945,362
+Greenmount,Zero till,1979,ro,0,60.4,365
+Greenmount,Zero till,1980,ro,20.83,45.21,366
+Greenmount,Zero till,1981,ro,135.6,115.1,365
+Greenmount,Zero till,1982,ro,39.59,29.91,365
+Greenmount,Zero till,1983,ro,155.5,97.95,365
+Greenmount,Zero till,1984,ro,68.68,46.94,366
+Greenmount,Zero till,1979,sm,0.1,2.004,364
+Greenmount,Zero till,1980,sm,1,0.8145,364
+Greenmount,Zero till,1981,sm,4.45,2.419,362
+Greenmount,Zero till,1982,sm,0.1303,0.8047,360
+Greenmount,Zero till,1983,sm,7.258,3.957,365
+Greenmount,Zero till,1984,sm,0.847,1.429,362
+Greenmount,Zero till,1979,ss,0,0.4128,363
+Greenmount,Zero till,1980,ss,0,0.03072,363
+Greenmount,Zero till,1981,ss,0.98,0.9816,362
+Greenmount,Zero till,1982,ss,0.0203,0.06081,354
+Greenmount,Zero till,1983,ss,1.748,1.274,365
+Greenmount,Zero till,1984,ss,0.2165,0.3575,362
+Greenwood,Burnt,1979,ro,14,45.31,365
+Greenwood,Burnt,1980,ro,58.58,66.32,366
+Greenwood,Burnt,1981,ro,179.5,157.8,365
+Greenwood,Burnt,1982,ro,24.44,22.6,365
+Greenwood,Burnt,1983,ro,112.5,101.8,365
+Greenwood,Burnt,1984,ro,38.62,42.63,121
+Greenwood,Burnt,1979,sm,4.1,10.97,363
+Greenwood,Burnt,1980,sm,64.22,22.61,366
+Greenwood,Burnt,1981,sm,101.8,64.12,365
+Greenwood,Burnt,1982,sm,6.33,3.963,363
+Greenwood,Burnt,1983,sm,7.661,40.98,365
+Greenwood,Burnt,1984,sm,9.17,19.29,121
+Greenwood,Burnt,1979,ss,0.66,0.9258,362
+Greenwood,Burnt,1980,ss,8.65,4.994,366
+Greenwood,Burnt,1981,ss,23.97,13.96,365
+Greenwood,Burnt,1982,ss,1.192,0.8745,363
+Greenwood,Burnt,1983,ss,1.588,8.875,361
+Greenwood,Burnt,1984,ss,1.03,4.074,121
+Greenwood,Incorporated,1979,ro,2.72,37.72,365
+Greenwood,Incorporated,1980,ro,32.69,49.39,366
+Greenwood,Incorporated,1981,ro,150.9,124.5,365
+Greenwood,Incorporated,1982,ro,21,12.73,365
+Greenwood,Incorporated,1983,ro,107.1,96.02,365
+Greenwood,Incorporated,1984,ro,50.4,37.93,121
+Greenwood,Incorporated,1979,sm,0.15,7.574,363
+Greenwood,Incorporated,1980,sm,6.2,4.803,366
+Greenwood,Incorporated,1981,sm,29.81,16.62,365
+Greenwood,Incorporated,1982,sm,3.1,0.3428,363
+Greenwood,Incorporated,1983,sm,5.531,32.05,365
+Greenwood,Incorporated,1984,sm,3.16,8.584,121
+Greenwood,Incorporated,1979,ss,0.15,1.925,363
+Greenwood,Incorporated,1980,ss,1.93,1.669,366
+Greenwood,Incorporated,1981,ss,10.74,5.349,365
+Greenwood,Incorporated,1982,ss,1.09,0.118,363
+Greenwood,Incorporated,1983,ss,1.252,7.495,361
+Greenwood,Incorporated,1984,ss,0.16,2.116,120
+Greenwood,Mulch,1979,ro,0.3,30.96,365
+Greenwood,Mulch,1980,ro,6.7,36.48,366
+Greenwood,Mulch,1981,ro,129.3,96.31,365
+Greenwood,Mulch,1982,ro,14.84,7.203,365
+Greenwood,Mulch,1983,ro,118.9,78.96,365
+Greenwood,Mulch,1984,ro,34.36,30.11,121
+Greenwood,Mulch,1979,sm,0.1,5.184,364
+Greenwood,Mulch,1980,sm,0.2,1.14,366
+Greenwood,Mulch,1981,sm,16.17,5.059,365
+Greenwood,Mulch,1982,sm,1.2,0.1342,364
+Greenwood,Mulch,1983,sm,6.28,15.96,365
+Greenwood,Mulch,1984,sm,0.06,2.481,120
+Greenwood,Mulch,1979,ss,0,1.4,363
+Greenwood,Mulch,1980,ss,0.19,0.5541,366
+Greenwood,Mulch,1981,ss,5.59,1.987,364
+Greenwood,Mulch,1982,ss,0.96,0.0852,363
+Greenwood,Mulch,1983,ss,0.76,4.434,361
+Greenwood,Mulch,1984,ss,0.06,0.934,120
+Greenwood,Zero till,1980,ro,1.71,17.65,61
+Greenwood,Zero till,1981,ro,156.1,156.6,365
+Greenwood,Zero till,1982,ro,0.8,21.27,365
+Greenwood,Zero till,1983,ro,124.8,113.4,365
+Greenwood,Zero till,1984,ro,47.3,43.76,121
+Greenwood,Zero till,1980,sm,0.2,0.1126,61
+Greenwood,Zero till,1981,sm,9.81,6.113,364
+Greenwood,Zero till,1982,sm,0,0.3628,364
+Greenwood,Zero till,1983,sm,2.837,8.198,365
+Greenwood,Zero till,1984,sm,0.47,1.67,121
+Greenwood,Zero till,1980,ss,0.07,0.109,61
+Greenwood,Zero till,1981,ss,7.31,2.809,363
+Greenwood,Zero till,1982,ss,0,0.2219,364
+Greenwood,Zero till,1983,ss,1.35,3.28,362
+Greenwood,Zero till,1984,ss,0.35,0.8721,121
+Wallumbilla,Tilled,1983,ro,162.5,96.71,242
+Wallumbilla,Tilled,1984,ro,144.9,169.2,366
+Wallumbilla,Tilled,1985,ro,5.89,21.46,365
+Wallumbilla,Tilled,1986,ro,5.93,11.44,365
+Wallumbilla,Tilled,1988,ro,84.51,52.72,362
+Wallumbilla,Tilled,1989,ro,82.25,70.55,365
+Wallumbilla,Tilled,1990,ro,13.64,58.26,365
+Wallumbilla,Tilled,1991,ro,3.563,17.89,365
+Wallumbilla,Tilled,1992,ro,32.77,21.43,366
+Wallumbilla,Tilled,1993,ro,12.97,22.33,365
+Wallumbilla,Tilled,1994,ro,76.66,82.62,365
+Wallumbilla,Tilled,1995,ro,59.27,44.55,365
+Wallumbilla,Tilled,1996,ro,89.8,111.4,124
+Wallumbilla,Tilled,1983,sm,25.5,17.76,235
+Wallumbilla,Tilled,1984,sm,10.74,11.49,362
+Wallumbilla,Tilled,1985,sm,0.325,3.225,365
+Wallumbilla,Tilled,1986,sm,0.86,1.008,365
+Wallumbilla,Tilled,1988,sm,14.59,6.296,362
+Wallumbilla,Tilled,1989,sm,2.027,6.143,358
+Wallumbilla,Tilled,1990,sm,0.8467,12.14,365
+Wallumbilla,Tilled,1991,sm,0.1,2.282,365
+Wallumbilla,Tilled,1992,sm,6.4,2.083,366
+Wallumbilla,Tilled,1993,sm,0.625,3.189,365
+Wallumbilla,Tilled,1994,sm,5.435,12.24,365
+Wallumbilla,Tilled,1995,sm,6.98,4.295,360
+Wallumbilla,Tilled,1996,sm,0,0.5991,114
+Wallumbilla,Tilled,1983,ss,9,8.679,235
+Wallumbilla,Tilled,1984,ss,3.197,6.237,356
+Wallumbilla,Tilled,1985,ss,0.025,1.466,361
+Wallumbilla,Tilled,1986,ss,0,0.04141,356
+Wallumbilla,Tilled,1988,ss,11.53,3.177,356
+Wallumbilla,Tilled,1989,ss,1.75,2.939,354
+Wallumbilla,Tilled,1990,ss,0.2597,6.095,365
+Wallumbilla,Tilled,1991,ss,0,1,362
+Wallumbilla,Tilled,1992,ss,2.763,1.342,366
+Wallumbilla,Tilled,1993,ss,0.425,1.714,365
+Wallumbilla,Tilled,1994,ss,3.675,6.942,365
+Wallumbilla,Tilled,1995,ss,5.96,2.669,360
+Wallumbilla,Tilled,1996,ss,0,2.524,118
+Wallumbilla,Min till,1983,ro,148.4,90.38,242
+Wallumbilla,Min till,1984,ro,157.9,172.9,366
+Wallumbilla,Min till,1985,ro,4.8,15.8,365
+Wallumbilla,Min till,1986,ro,7.64,8.055,365
+Wallumbilla,Min till,1987,ro,0.83,4.997,365
+Wallumbilla,Min till,1988,ro,78.96,41.29,366
+Wallumbilla,Min till,1989,ro,34.62,34.48,117
+Wallumbilla,Min till,1996,ro,18.6,110,124
+Wallumbilla,Min till,1983,sm,14.1,13.21,242
+Wallumbilla,Min till,1984,sm,5.216,6.943,357
+Wallumbilla,Min till,1985,sm,0.491,1.424,364
+Wallumbilla,Min till,1986,sm,0.31,0.2755,365
+Wallumbilla,Min till,1987,sm,0.1,0.3499,361
+Wallumbilla,Min till,1988,sm,11.8,2.119,366
+Wallumbilla,Min till,1989,sm,2.65,2.796,114
+Wallumbilla,Min till,1996,sm,0,0.4242,116
+Wallumbilla,Min till,1983,ss,8.028,7.324,242
+Wallumbilla,Min till,1984,ss,2.385,4.105,352
+Wallumbilla,Min till,1985,ss,0.041,0.7929,361
+Wallumbilla,Min till,1986,ss,0,0.03659,356
+Wallumbilla,Min till,1987,ss,0,0.2572,358
+Wallumbilla,Min till,1988,ss,9.555,1.596,361
+Wallumbilla,Min till,1989,ss,1.43,1.827,111
+Wallumbilla,Min till,1996,ss,0,0.3683,116
