@@ -21,6 +21,20 @@ Shared: b = 0.060, bs = 0.038.
 
 The fit was made before 15 Greenmount events were split over days from the runoff hydrographs (3 Dec 2026). With the same parameters, Greenmount 3-day NSE moves from 0.754 to 0.758 for runoff, 0.646 to 0.635 for soil movement and 0.659 to 0.649 for suspended load.
 
+## Original model on original data vs 2026 model on cleaned data
+Pooled over the ten catchments, on the days present in both data versions (`original_vs_2026_model_and_data.csv`). The original model is the packaged HowLeaky-era soil files with capped AMC, no-stress fraction 0.2 and the PERFECT sediment curve, run with the 2026 vege files, through the 19 Nov 2026 engine (`scripts/original_model_runs.py`).
+
+| | Original model, v1.0 data | Original model, v1.1 data | 2026 model, v1.0 data | 2026 model, v1.1 data |
+|---|---|---|---|---|
+| Runoff P:O | 1.19 | 1.19 | 0.97 | 0.97 |
+| Runoff NSE, daily | 0.46 | 0.62 | 0.55 | 0.72 |
+| Runoff NSE, 3-day | 0.67 | 0.71 | 0.74 | 0.78 |
+| Soil movement NSE, daily | 0.52 | 0.54 | 0.54 | 0.56 |
+| Suspended load NSE, daily | 0.44 | 0.46 | 0.46 | 0.50 |
+| PAW RMSE (mm) | 52 | 52 | 36 | 36 |
+
+The 2026 model was fitted to the v1.1 data, so its P:O near 1 is partly built in; NSE and PAW are the fairer comparison.
+
 ## Files
 - `Watbal2026_refit_Dec2026.xlsx`: parameters, statistics and annual and event tables.
 - `fit_statistics_by_catchment.csv`, `fit_statistics_pooled.csv`: fit statistics.
