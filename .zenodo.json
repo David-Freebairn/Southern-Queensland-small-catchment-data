@@ -1,0 +1,27 @@
+{
+  "upload_type": "dataset",
+  "title": "Queensland contour bay catchment benchmark data: Greenmount, Greenwood and Wallumbilla",
+  "creators": [
+    {
+      "name": "Freebairn, David M."
+    },
+    {
+      "name": "Wockner, Graeme H."
+    }
+  ],
+  "description": "Long-term runoff, soil movement, suspended sediment, soil water, cover and climate records from contour bay catchments at Greenmount (1976-91), Greenwood/Acland (1978-84) and Wallumbilla (1983-96), southern Queensland, with the event summary sheets, runoff hydrographs (Greenmount) and a reference Watbal2026 calibration. See README.md and CHANGELOG.md.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "runoff",
+    "soil erosion",
+    "suspended sediment",
+    "soil water",
+    "fallow efficiency",
+    "stubble management",
+    "tillage",
+    "vertisol",
+    "Queensland",
+    "model benchmark"
+  ]
+}
