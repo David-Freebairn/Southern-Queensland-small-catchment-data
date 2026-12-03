@@ -23,7 +23,7 @@ Project code SMPG. Full description, photographs and methods: `docs/Greenmount_b
 | 4 | AB42208 | 1.436 | 2′ H-flume |
 
 ## Treatments
-Four bays in winter wheat with a summer fallow, one bay in summer crop (later pasture). Treatments were rotated between bays (1976–80) to avoid bay effects.
+Four bays in winter wheat with a summer fallow, one bay in summer crop (later pasture). Treatments were rotated between bays (1976–80) to avoid bay effects. The four tillage treatments began in December 1978; before that the bays were under ordinary crop and fallow management.
 
 | Treatment (this package) | Description | Runoff record with events |
 |---|---|---|
@@ -67,7 +67,7 @@ Rules applied (agreed by D. Freebairn, Dec 2026):
 Greenmount specifics:
 - Decisions: G39 Mulch runoff 60.1 → 6.01 mm; G61 transcription error corrected (fans 1 and 3 t/ha, concentration 2415 and 7990 mg/L, total soil movement 1.3 and 3.5 t/ha); G51 dropped (duplicate of G50). Sheet suspended loads that differ from runoff × concentration were recalculated as runoff × concentration (16 bays).
 - Combined events split by runoff: G38–G39 (G39 total), G40–G43 (G43 total, rest of 1–10 Mar 1982), G67–G68 (bay 1), G70–G73 (3–7 Apr 1988).
-- Bays to treatments: names on the sheet where given. 1976–78 (G1–G12): bay 1 = Burnt, bay 2 = Incorporated (bay 3 not part of the trial; Mulch from Sep 1978). Wheat in crop keeps the previous fallow layout; standing stubble after harvest takes the next layout (both checked against the version 1.0 records). 1987–88 (G64–G76): bay 4 = Burnt, bay 3 = Incorporated, bay 2 = Mulch, bay 1 not used. Dec 1981 bay 4 (G32–G33) is labelled Zero-till on the sheets but was Incorporated, as it is from G34 (confirmed by D. Freebairn). Sorghum, sunflower and maize bays are `Summer crop`; pasture bays `Pasture`.
+- Bays to treatments: names on the sheet where given. 1976–78 (G1–G12), before the tillage treatments began in Dec 1978: bay 1 is filed as Burnt and bay 2 as Incorporated for continuity only (bay 3 not included). Bay 2 was fallow from 22 Oct 1976, with 12 % cover, for a summer crop. Use these events with care when comparing treatments. Wheat in crop keeps the previous fallow layout; standing stubble after harvest takes the next layout (both checked against the version 1.0 records). 1987–88 (G64–G76): bay 4 = Burnt, bay 3 = Incorporated, bay 2 = Mulch, bay 1 not used. Dec 1981 bay 4 (G32–G33) is labelled Zero-till on the sheets but was Incorporated, as it is from G34 (confirmed by D. Freebairn). Sorghum, sunflower and maize bays are `Summer crop`; pasture bays `Pasture`.
 - Rows marked `source = package only` are runoff days in version 1.0 with no event sheet (kept unchanged).
 
 
