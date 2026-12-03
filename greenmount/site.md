@@ -81,6 +81,7 @@ The RRUMS point-break file holds the runoff hydrographs digitised from the recor
 | `hydrograph_events.csv` | One row per bay and event: start and end, runoff, peak and maximum 30-minute runoff rate, surface details, clock check |
 | `hydrographs.csv` | One row per break point: time, step, runoff, rate, cumulative runoff |
 | `Greenmount_hydrographs.xlsx` | The same data in Excel, with a Plot sheet: pick an event and the rate and cumulative runoff charts redraw for every bay |
+| `rrums_daily/` | Original RRUMS daily runoff by treatment (Burnt, Incorp, Mulch, zero till), as extracted: 9am-to-9am sums of the hydrographs labelled by the start day. A few days differ from the hydrographs where bays' clocks differ; kept as a record, not used |
 | `rebook_log.csv` | Which events were rebooked to 9am days from the hydrographs, and why the rest were not |
 
 - Each bay's recorder kept its own clock, and some disagree by many hours (e.g. G54, April 1984). An event's clocks are taken to agree when the bays' times of peak runoff rate are within 3 h.
