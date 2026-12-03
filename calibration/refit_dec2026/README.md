@@ -19,6 +19,8 @@ Shared: b = 0.060, bs = 0.038.
 
 **Fit.** Pooled 3-day NSE is 0.76 for runoff, 0.62 for soil movement and 0.55 for suspended load. Annual R² over 75 treatment-years is 0.73, 0.61 and 0.52.
 
+The fit was made before 15 Greenmount events were split over days from the runoff hydrographs (3 Dec 2026). With the same parameters, Greenmount 3-day NSE moves from 0.754 to 0.758 for runoff, 0.646 to 0.635 for soil movement and 0.659 to 0.649 for suspended load.
+
 ## Files
 - `Watbal2026_refit_Dec2026.xlsx`: parameters, statistics and annual and event tables.
 - `fit_statistics_by_catchment.csv`, `fit_statistics_pooled.csv`: fit statistics.

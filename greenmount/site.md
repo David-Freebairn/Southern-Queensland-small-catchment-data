@@ -40,6 +40,7 @@ Four bays in winter wheat with a summer fallow, one bay in summer crop (later pa
 | `daily_climate.csv` | Site rainfall (pluviograph) added to SILO base data | 1976–1993 |
 | `events_runoff_sediment.csv` | Event rain, runoff, total soil movement, suspended load, by treatment, from the event summary sheets (version 1.1) | 1976–1993 |
 | `event_sheets/` | Event summary sheets G1–G84 and the event × bay table they were built from (see below) | 1976–1991 |
+| `hydrographs/` | Runoff hydrographs from the digitised recorder charts (RRUMS point-break file), as readable tables (see below) | Oct 1976 – Feb 1992 |
 | `cover.csv` | Total cover and roughness class; values from the site cover file and from each treatment file (`source` column) | 1976–1993 |
 | `soil_water.csv` | PAW 0–150 cm, recalculated 2012 using each bay's lower limit | Dec 1978 – May 1993 |
 | `crops.csv` | Wheat plant, harvest and yield by treatment | 1976–1988 |
@@ -62,7 +63,7 @@ Rules applied (agreed by D. Freebairn, Dec 2026):
 - Trickle flow (T.F.) = 0.1 mm runoff. N.D = not determined (blank). Ranges ("5 to 7") take the midpoint.
 - Suspended load left blank on a sheet with runoff and concentration recorded = runoff × concentration.
 - Combined events (soil movement recorded once for several events) are split across the events by each bay's runoff.
-- Multi-day events: each treatment's event total is split over the event's days in proportion to the daily rain in `daily_climate.csv`, so all treatments of one event fall on the same days. Events whose runoff sat a day off the climate-file rain were moved to the rain day.
+- Multi-day events: each treatment's event total is split over the event's days by the runoff hydrographs where the recorder clocks agree (see Runoff hydrographs), otherwise in proportion to the daily rain in `daily_climate.csv`. Events whose runoff sat a day off the climate-file rain were moved to the rain day.
 - `event_code` in the runoff file names the sheet(s) each value comes from. `n_bays` > 1 means bays sharing a treatment in that event were averaged.
 Greenmount specifics:
 - Decisions: G39 Mulch runoff 60.1 → 6.01 mm; G61 transcription error corrected (fans 1 and 3 t/ha, concentration 2415 and 7990 mg/L, total soil movement 1.3 and 3.5 t/ha); G51 dropped (duplicate of G50). Sheet suspended loads that differ from runoff × concentration were recalculated as runoff × concentration (16 bays).
@@ -70,6 +71,21 @@ Greenmount specifics:
 - Bays to treatments: names on the sheet where given. 1976–78 (G1–G12), before the tillage treatments began in Dec 1978: bay 1 is filed as Burnt and bay 2 as Incorporated for continuity only (bay 3 not included). Bay 2 was fallow from 22 Oct 1976, with 12 % cover, for a summer crop. Use these events with care when comparing treatments. Wheat in crop keeps the previous fallow layout; standing stubble after harvest takes the next layout (both checked against the version 1.0 records). 1987–88 (G64–G76): bay 4 = Burnt, bay 3 = Incorporated, bay 2 = Mulch, bay 1 not used. Dec 1981 bay 4 (G32–G33) is labelled Zero-till on the sheets but was Incorporated, as it is from G34 (confirmed by D. Freebairn). Sorghum, sunflower and maize bays are `Summer crop`; pasture bays `Pasture`.
 - Rows marked `source = package only` are runoff days in version 1.0 with no event sheet (kept unchanged).
 
+
+## Runoff hydrographs (version 1.1, Dec 2026)
+The RRUMS point-break file holds the runoff hydrographs digitised from the recorder charts: 246 bay-events, Oct 1976 – Feb 1992. The event sheet runoff is the sum of each hydrograph.
+
+| File | Content |
+|---|---|
+| `GRMT_point_break_runoff_RRUMS.txt` | Original RRUMS extract. Card 4: event header (date, run and bay, start time, total, duration). Card 5: break points (runoff mm, step minutes; −1.00 ends). Card 6: surface (crop, cover %, last operation, days since, roughness) |
+| `hydrograph_events.csv` | One row per bay and event: start and end, runoff, peak and maximum 30-minute runoff rate, surface details, clock check |
+| `hydrographs.csv` | One row per break point: time, step, runoff, rate, cumulative runoff |
+| `rebook_log.csv` | Which events were rebooked to 9am days from the hydrographs, and why the rest were not |
+
+- Each bay's recorder kept its own clock, and some disagree by many hours (e.g. G54, April 1984). An event's clocks are taken to agree when the bays' times of peak runoff rate are within 3 h.
+- Where they agree (15 events, including G23, G47B/G48, G50 and G71), the runoff table's split over days comes from the hydrographs (`source` = "event sheet; days from hydrograph"). Event totals are unchanged; soil movement and suspended load follow each sheet's runoff over the days. The other events keep the climate-rain split.
+- The three records with bay code "A" (5 Feb 1980, 2 May 1983, 22 Jun 1983) are not matched to a bay; their nature is to be confirmed.
+- The header total in the RRUMS file is usually a few per cent above the sum of the hydrograph (median 3 %, about 9 % in 1987–89); the sheets use the sum.
 
 ## Conventions and known issues
 - Days not listed in `events_runoff_sediment.csv` within a treatment's measured period had no runoff.

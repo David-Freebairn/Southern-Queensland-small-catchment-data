@@ -1312,6 +1312,160 @@
           ""
         ]
       }
+    },
+    {
+      "name": "greenmount-hydrograph-events",
+      "path": "greenmount/hydrographs/hydrograph_events.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Greenmount runoff hydrographs (RRUMS point-break): one row per bay and event",
+      "schema": {
+        "fields": [
+          {
+            "name": "event_code",
+            "type": "string"
+          },
+          {
+            "name": "date",
+            "type": "date"
+          },
+          {
+            "name": "bay",
+            "type": "string"
+          },
+          {
+            "name": "treatment",
+            "type": "string"
+          },
+          {
+            "name": "treatment_sheet",
+            "type": "string"
+          },
+          {
+            "name": "start",
+            "type": "string"
+          },
+          {
+            "name": "end",
+            "type": "string"
+          },
+          {
+            "name": "duration_min",
+            "type": "integer"
+          },
+          {
+            "name": "runoff_mm",
+            "type": "number"
+          },
+          {
+            "name": "header_runoff_mm",
+            "type": "number"
+          },
+          {
+            "name": "peak_rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "max_30min_rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "n_points",
+            "type": "integer"
+          },
+          {
+            "name": "clock_check",
+            "type": "string"
+          },
+          {
+            "name": "crop_code",
+            "type": "string"
+          },
+          {
+            "name": "cover_pct",
+            "type": "number"
+          },
+          {
+            "name": "last_operation",
+            "type": "string"
+          },
+          {
+            "name": "days_since_operation",
+            "type": "number"
+          },
+          {
+            "name": "roughness_1to5",
+            "type": "number"
+          },
+          {
+            "name": "rrums_label",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "greenmount-hydrographs",
+      "path": "greenmount/hydrographs/hydrographs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Greenmount runoff hydrographs (RRUMS point-break): one row per break point",
+      "schema": {
+        "fields": [
+          {
+            "name": "event_code",
+            "type": "string"
+          },
+          {
+            "name": "bay",
+            "type": "string"
+          },
+          {
+            "name": "treatment",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          },
+          {
+            "name": "time",
+            "type": "string"
+          },
+          {
+            "name": "minutes_from_start",
+            "type": "integer"
+          },
+          {
+            "name": "step_min",
+            "type": "integer"
+          },
+          {
+            "name": "runoff_step_mm",
+            "type": "number"
+          },
+          {
+            "name": "rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "cumulative_mm",
+            "type": "number"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ],
   "spatial": [
