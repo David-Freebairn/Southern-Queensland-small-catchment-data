@@ -164,7 +164,7 @@ def series(site, r, pairing=None):
         # Dec 1981 bay 4: sheets G32-G33 say Zero-till (bay 0 is also Zero-till); bay 4 is Incorporated from G34 and
         # the package pairs its G33 runoff with Incorporated -> Incorporated (confirmed by David, 3 Dec 2026)
         fix = r.code.isin(["G32", "G33"]) & (r.bay == 4)
-        s[fix] = "Incorporated"; how[fix] = "Dec 1981 bay 4 sheet label Zero-till -> Incorporated (confirmed D. Freebairn, 3 Dec 2026)"
+        s[fix] = "Incorporated"; how[fix] = "Dec 1981 bay 4 sheet label Zero-till -> Incorporated (confirmed D. Freebairn 3 Dec 2026)"
         named = s.where(~s.isin(["Summer crop", "Pasture", ""]))
         known = s.where(s != "")                       # previous series incl. summer crop (in-crop rule)
         d = pd.to_datetime(r.date)
