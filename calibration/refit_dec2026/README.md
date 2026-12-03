@@ -32,4 +32,4 @@ Shared: b = 0.060, bs = 0.038.
 ## Largest outliers
 - Large storms are under-predicted: Feb 1980 (G21, A10) and Feb 1981 (G22–G23, A15).
 - R68–R69 (1996) come after the runoff record degraded.
-- A47 Burnt: 0.17 t/ha on the sheet against about 16 t/ha predicted. This one is worth checking.
+- A47 Burnt: 0.17 t/ha on the sheet against about 16 t/ha predicted. The sheet value stands: the storm had low intensity (I30 11 mm/h) and a low runoff peak (2 mm/h). A daily model has no intensity term, so it over-predicts events like this.

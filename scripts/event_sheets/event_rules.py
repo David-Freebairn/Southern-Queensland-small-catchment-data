@@ -162,9 +162,9 @@ def series(site, r, pairing=None):
         s[sel] = r.bay[sel].map(m8788); how[sel] = "1987-88 bay rule (David)"
         s[r.treatment_sheet.fillna("").astype(str).str.lower().str.startswith("sorg-st")] = "Summer crop"
         # Dec 1981 bay 4: sheets G32-G33 say Zero-till (bay 0 is also Zero-till); bay 4 is Incorporated from G34 and
-        # the package pairs its G33 runoff with Incorporated -> Incorporated (provisional, to confirm with David)
+        # the package pairs its G33 runoff with Incorporated -> Incorporated (confirmed by David, 3 Dec 2026)
         fix = r.code.isin(["G32", "G33"]) & (r.bay == 4)
-        s[fix] = "Incorporated"; how[fix] = "Dec 1981 bay 4 label -> Incorporated (provisional)"
+        s[fix] = "Incorporated"; how[fix] = "Dec 1981 bay 4 sheet label Zero-till -> Incorporated (confirmed D. Freebairn, 3 Dec 2026)"
         named = s.where(~s.isin(["Summer crop", "Pasture", ""]))
         known = s.where(s != "")                       # previous series incl. summer crop (in-crop rule)
         d = pd.to_datetime(r.date)

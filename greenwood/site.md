@@ -57,6 +57,7 @@ Rules applied (agreed by D. Freebairn, Dec 2026):
 - `event_code` in the runoff file names the sheet(s) each value comes from. `n_bays` > 1 means bays sharing a treatment in that event were averaged.
 Greenwood specifics:
 - Decisions: A14–A18 revised by D. Freebairn (30 Nov 2026); A15/A16 lumped soil movement split by runoff (Burnt 74.9 / 18.3 t/ha); A14 zero till 0.1 (Negl); A32–A37 period total (on A37) split by runoff over A35–A37; A21–22, A23–25 and A28–30 as on the sheets; A6 rain 57.3 mm as in the climate file (sheet 3.0). Sheet suspended loads that differ from runoff × concentration are kept as on the sheets.
+- A47 (Burnt, 0.17 t/ha) is a low soil loss from a low-intensity storm (I30 11 mm/h, runoff peak 2 mm/h), checked by D. Freebairn; daily models over-predict it.
 - The storm total of 26.8 mm on A2–A29 is a template carry-over in the sheets and is not used.
 - Bays to treatments: bay 4 is the summer-crop bay throughout; crop-phase bays take the next fallow layout (checked against the version 1.0 records).
 - `source_consistency_check.xlsx` compares the sheets with the earlier Hydstra-based record and the event statistics summary (29 Nov 2026).
