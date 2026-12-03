@@ -18,5 +18,7 @@ Runoff, soil movement and suspended sediment for all three sites are rebuilt fro
 - Greenwood: Summer crop and the 1978 events (A1–A2) added; supersedes the 1 Dec 2026 sediment correction.
 - Wallumbilla: treatment groups follow the sheets (chisel, dimpled and pitted = Tilled; mulch and blade = Min till); R30 dated 9 Nov 1987.
 
+**Effect of the corrections.** The same Watbal2026 runs (parameters fitted to version 1.0) were scored against both versions on the days common to both, pooled over the three sites. Daily runoff NSE rises from 0.55 to 0.72; 3-day NSE from 0.74 to 0.78. Daily soil movement NSE rises from 0.53 to 0.54 and suspended load from 0.46 to 0.49. Most of the gain comes from the timing fixes: the event sheets before those fixes score 0.47.
+
 ## 1.0 — October 2026
 First release.
