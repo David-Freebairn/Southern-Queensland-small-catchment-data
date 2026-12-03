@@ -23,22 +23,50 @@ Four bays in winter wheat with a summer fallow, one bay in summer crop. Fallow t
 | Incorporated | Wheat, disc tillage, stubble incorporated |
 | Mulch | Wheat, blade or chisel tillage, stubble mulch |
 | Zero till | Wheat, herbicide weed control, no tillage |
-| Summer crop | Summer crop, chisel tillage, winter fallow (cover only) |
+| Summer crop | Summer crop, chisel tillage, winter fallow (runoff and sediment from version 1.1) |
 
 ## Files
 | File | Content | Period |
 |---|---|---|
 | `daily_climate.csv` | Site rainfall (pluviograph, 1978–84) with SILO Oakey Aero (−27.33, 151.62) for other variables and outside the study period | 1977–1984 |
-| `events_runoff_sediment.csv` | Event rain, runoff, soil movement, sediment concentration, suspended load | Mar 1979 – Apr 1984 (Zero till from Nov 1980) |
+| `events_runoff_sediment.csv` | Event rain, runoff, soil movement, sediment concentration, suspended load, by treatment, from the event summary sheets (version 1.1) | Sep 1978 – Apr 1984 (Zero till from Nov 1980) |
+| `event_sheets/` | Event summary sheets A1–A47 and the event × bay table they were built from (see below) | 1978–1984 |
 | `cover.csv` | Total cover, 27 dates | Sep 1978 – Apr 1984 |
 | `soil_water.csv` | Adjusted PAW 0–150 cm, 18 dates | Dec 1978 – Mar 1984 |
 | `crops.csv` | Wheat plant, harvest, yield (one site value per season) | 1979–1984 |
 | `soil_layers.csv` | Six-layer soil description used in modelling (PAWC 258 mm) | |
 | `model_files/` | Original PERFECT/HowLeaky/Watbal2026 input files | |
 
+## Event summary sheets (version 1.1, Dec 2026)
+From version 1.1 the event summary sheets (one sheet per event, by bay) are the authority for runoff, soil movement and suspended sediment. They are in `event_sheets/`:
+
+| File | Content |
+|---|---|
+| `Greenwood_event_summary_sheets_A1-A47.xlsx` | The event summary sheets as kept by the investigators (source) |
+| `events_by_bay.csv` | Every event × bay, with the sheet entry and the value used after the rules below; `rule_applied` records each change |
+| `event_summary_agreed.xlsx` | One tab per event in the sheet layout, values as used; changed cells are shaded and carry the sheet entry in a comment |
+| `source_consistency_check.xlsx` | Cross-check of the three earlier Greenwood sources |
+
+Rules applied (agreed by D. Freebairn, Dec 2026):
+- Negligible ("Negl", "neg", "negl 0.01"): soil movement 0.1 t/ha, suspended sediment 0.01 t/ha.
+- Total soil movement = the book value or the suspended load, whichever is greater. Where there is no book value (combined events, "<1", blank) the suspended load is used.
+- Trickle flow (T.F.) = 0.1 mm runoff. N.D = not determined (blank). Ranges ("5 to 7") take the midpoint.
+- Suspended load left blank on a sheet with runoff and concentration recorded = runoff × concentration.
+- Combined events (soil movement recorded once for several events) are split across the events by each bay's runoff.
+- Multi-day events: each treatment's event total is split over the event's days in proportion to the daily rain in `daily_climate.csv`, so all treatments of one event fall on the same days. Events whose runoff sat a day off the climate-file rain were moved to the rain day.
+- `event_code` in the runoff file names the sheet(s) each value comes from. `n_bays` > 1 means bays sharing a treatment in that event were averaged.
+Greenwood specifics:
+- Decisions: A14–A18 revised by D. Freebairn (30 Nov 2026); A15/A16 lumped soil movement split by runoff (Burnt 74.9 / 18.3 t/ha); A14 zero till 0.1 (Negl); A32–A37 period total (on A37) split by runoff over A35–A37; A21–22, A23–25 and A28–30 as on the sheets; A6 rain 57.3 mm as in the climate file (sheet 3.0). Sheet suspended loads that differ from runoff × concentration are kept as on the sheets.
+- A47 (Burnt, 0.17 t/ha) is a low soil loss from a low-intensity storm (I30 11 mm/h, runoff peak 2 mm/h), checked by D. Freebairn; daily models over-predict it.
+- The storm total of 26.8 mm on A2–A29 is a template carry-over in the sheets and is not used.
+- Bays to treatments: bay 4 is the summer-crop bay throughout; crop-phase bays take the next fallow layout (checked against the version 1.0 records).
+- `source_consistency_check.xlsx` compares the sheets with the earlier Hydstra-based record and the event statistics summary (29 Nov 2026).
+- `model_files/Greenwood_runoff_sediment_2026.sim` is the version 1.1 record in `.sim` format; the original files are unchanged.
+
+
 ## Conventions and known issues
 - Days not listed in `events_runoff_sediment.csv` within the measured period had no runoff.
-- Soil movement and suspended sediment were corrected on 1 Dec 2026 from the corrected Greenwood event compile; daily rain and runoff are unchanged. Storm loads are spread over a storm's daily rows in proportion to runoff (see `calibration/greenwood_correction_dec2026`).
+- Version 1.1 rebuilds runoff, soil movement and suspended sediment from the event summary sheets (above). This supersedes the 1 Dec 2026 correction (`calibration/greenwood_correction_dec2026`).
 - Zero till was measured only from 1 November 1980; earlier rows are omitted.
 - A sediment concentration of 0 alongside runoff usually means the event was not sampled.
 - Soil water is the adjusted series: every bay is set to the site mean at the start of each fallow, then follows its own measured change.

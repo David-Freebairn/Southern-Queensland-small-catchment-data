@@ -1,5 +1,5 @@
 file,column,units,description,missing_and_zero_convention
-daily_climate.csv,date,YYYY-MM-DD,Day of record (rain is 9am-to-9am ending on this date),
+daily_climate.csv,date,YYYY-MM-DD,"Day of record. Rain is for a 9am-to-9am day. At Greenmount the site rain is labelled by the day the 24 h starts (checked against the runoff hydrographs, Dec 2026); not yet checked at Greenwood and Wallumbilla",
 daily_climate.csv,tmax_c,degC,Daily maximum temperature (SILO),
 daily_climate.csv,tmin_c,degC,Daily minimum temperature (SILO),
 daily_climate.csv,rain_mm,mm,Daily rainfall; site gauges during the study period with SILO elsewhere (see site.md),0 = no rain
@@ -9,15 +9,23 @@ daily_climate.csv,vapour_pressure_hpa,hPa,Vapour pressure (SILO),
 daily_runoff_sediment.csv,date,YYYY-MM-DD,Day (Wallumbilla only; continuous daily record),
 daily_runoff_sediment.csv,treatment,,Catchment treatment (see site.md),
 daily_runoff_sediment.csv,rain_mm,mm,Site daily rainfall,
-daily_runoff_sediment.csv,runoff_mm,mm,Daily runoff depth from the contour bay catchment,Continuous record: 0 = no runoff observed; zeros outside the reliable period of each bay are infill (see site.md)
-daily_runoff_sediment.csv,suspended_sediment_t_ha,t/ha,Suspended sediment load at the weir (flow-weighted mean concentration x runoff),0 = none observed
+daily_runoff_sediment.csv,runoff_mm,mm,Daily runoff depth from the contour bay catchment,0 = no runoff observed where monitored = 1; other zeros are infill
+daily_runoff_sediment.csv,soil_movement_t_ha,t/ha,"Wallumbilla, from v1.1: total soil movement (rills, fans and suspended load) from the event summary sheets",Blank on an event day = not recorded; 0 elsewhere
+daily_runoff_sediment.csv,suspended_sediment_t_ha,t/ha,"Suspended sediment load at the weir (concentration x runoff), from the event summary sheets",Blank on an event day = not sampled; 0 elsewhere
+daily_runoff_sediment.csv,monitored,0/1,1 = a bay of this treatment was being recorded on this day (between consecutive event sheets that both include it),0 = not an observation
+daily_runoff_sediment.csv,event_code,,"Event summary sheet(s) behind the value, e.g. R10-R15; joined with + when two events share a day",Blank = no event
+daily_runoff_sediment.csv,n_bays,count,Number of bays of this treatment averaged for the event,
+daily_runoff_sediment.csv,source,,"'event sheets', or 'package only' for a version 1.0 runoff day with no event sheet",
 events_runoff_sediment.csv,date,YYYY-MM-DD,Day of runoff event (Greenwood and Greenmount; long events can span several days),Days not listed within a treatment's measured period had no runoff
 events_runoff_sediment.csv,treatment,,Catchment treatment (see site.md),
 events_runoff_sediment.csv,rain_mm,mm,Daily rainfall on the event day,
 events_runoff_sediment.csv,runoff_mm,mm,Event runoff depth (variable 766.23),
-events_runoff_sediment.csv,soil_movement_t_ha,t/ha,Total soil movement into or through the contour channel = fan deposition + suspended load (variable 767.23),Blank = not measured
+events_runoff_sediment.csv,soil_movement_t_ha,t/ha,"Total soil movement = max(book value (rills + fans + suspended), suspended load), from the event summary sheets",Blank = not measured; Negl = 0.1
 events_runoff_sediment.csv,sediment_conc_g_l,g/L,Flow-weighted mean suspended sediment concentration (Greenwood only; variable 769.23),0 can mean not sampled
-events_runoff_sediment.csv,suspended_sediment_t_ha,t/ha,Suspended sediment load through the weir or flume,0 or blank can mean not sampled (smaller events were not always sampled)
+events_runoff_sediment.csv,suspended_sediment_t_ha,t/ha,"Suspended sediment load through the weir or flume, from the event summary sheets",Blank = not sampled; Negl = 0.01
+events_runoff_sediment.csv,event_code,,"Event summary sheet(s) behind the value (G.., A..); joined with + when two events share a day",
+events_runoff_sediment.csv,n_bays,count,Greenmount: number of bays of this treatment averaged for the event,
+events_runoff_sediment.csv,source,,"Greenmount: 'event sheet'; 'event sheet; days from hydrograph' where the split over days comes from the point-break hydrographs; or 'package only' for a version 1.0 runoff day with no event sheet",
 cover.csv,date,YYYY-MM-DD,Observation date (after runoff events; cultivation; soil sampling; site visits),
 cover.csv,treatment,,Catchment treatment,
 cover.csv,total_cover_pct,%,Total surface cover (green vegetation + crop residue or pasture) from 1 m2 quadrats,
@@ -42,3 +50,24 @@ soil_layers.csv,sat_pct_vol,% vol,Saturated water content (estimated),
 soil_layers.csv,bulk_density_g_cm3,g/cm3,Bulk density (measured with 10 cm cores),
 soil_layers.csv,pawc_mm,mm,Plant available water capacity of the layer (DUL - LL) x thickness,
 soil_layers.csv,max_drain_rate_mm_day,mm/day,Model drainage parameter from the soil file (not measured),
+event_sheets/events_by_bay.csv,code,,"Event sheet code (G.., A.., R..)",
+event_sheets/events_by_bay.csv,date,YYYY-MM-DD,Event date as on the sheet (before climate alignment),
+event_sheets/events_by_bay.csv,bay,,Contour bay number,
+event_sheets/events_by_bay.csv,treatment,,Treatment used in the runoff table,
+event_sheets/events_by_bay.csv,treatment_sheet,,Treatment as named on the sheet,
+event_sheets/events_by_bay.csv,cover_pct,%,Surface cover on the sheet,
+event_sheets/events_by_bay.csv,rain_daily_mm,mm,Rain on the sheet,
+event_sheets/events_by_bay.csv,runoff_mm,mm,Runoff used (after rules),
+event_sheets/events_by_bay.csv,runoff_raw,,Runoff as entered on the sheet (text),
+event_sheets/events_by_bay.csv,sed_conc_ppm / sed_conc_g_L,mg/L or g/L,Mean suspended sediment concentration on the sheet,
+event_sheets/events_by_bay.csv,"rills_t_ha, fans_t_ha",t/ha,Rill and fan components on the sheet,
+event_sheets/events_by_bay.csv,SS_sheet / SS_book,t/ha,Suspended load on the sheet,
+event_sheets/events_by_bay.csv,SM_sheet / SM_book,t/ha,Total soil movement on the sheet,
+event_sheets/events_by_bay.csv,SS_check_QxC,t/ha,"Runoff x concentration, for checking",
+event_sheets/events_by_bay.csv,"SS_final, SM_final",t/ha,Suspended load and total soil movement used (after rules),
+event_sheets/events_by_bay.csv,bedload_t_ha,t/ha,SM_final - SS_final,
+event_sheets/events_by_bay.csv,event_group,,Combined-event group the value was split from,
+event_sheets/events_by_bay.csv,rule_applied,,Rules and decisions applied to this row,
+event_sheets/events_by_bay.csv,notes,,Sheet notes,
+hydrographs/hydrograph_events.csv,(all),,"Greenmount: one row per bay and event from the RRUMS point-break file: event_code, bay, treatment (as in the runoff table), treatment_sheet, start/end (recorder clock, local time), runoff_mm (sum of the hydrograph, = event sheet), header_runoff_mm (RRUMS header total), peak_rate_mm_h, max_30min_rate_mm_h, clock_check, crop_code, cover_pct, last_operation (PL plant, CH chisel, SW sweep, DI disc, SC scarify, BL blade, HA harvest), days_since_operation, roughness_1to5",clock_check: agree = bays' peak times within 3 h
+hydrographs/hydrographs.csv,(all),,"Greenmount: one row per hydrograph break point: time (end of step, recorder clock), minutes_from_start, step_min, runoff_step_mm, rate_mm_h (mean rate over the step ending at time), cumulative_mm; rrums_key links to hydrograph_events.csv. The first row of each hydrograph is the start (0)",Plot rate_mm_h as a step ending at time

@@ -1,0 +1,998 @@
+site,event,date,treatment,variable,observed,predicted,error
+Greenmount,G1,1976-10-26,Burnt,runoff (mm),2.58,0.7574,-1.823
+Greenmount,G1,1976-10-26,Burnt,soil movement (t/ha),1,0,-1
+Greenmount,G2,1976-10-31,Burnt,runoff (mm),5.23,7.008,1.778
+Greenmount,G2,1976-10-31,Burnt,soil movement (t/ha),1,0.02712,-0.9729
+Greenmount,G3,1976-11-09,Burnt,runoff (mm),0.25,0,-0.25
+Greenmount,G5,1976-11-14,Burnt,runoff (mm),0.71,0,-0.71
+Greenmount,G7,1977-01-16,Burnt,runoff (mm),0,18.39,18.39
+Greenmount,G8,1977-05-14,Burnt,runoff (mm),3.97,9.214,5.244
+Greenmount,G8,1977-05-14,Burnt,soil movement (t/ha),1,9.212,8.212
+Greenmount,G9,1978-03-28,Burnt,runoff (mm),0.18,1.401,1.221
+Greenmount,G10,1978-07-02,Burnt,runoff (mm),0,2.712,2.712
+Greenmount,G11,1978-07-09,Burnt,runoff (mm),0,0.3414,0.3414
+Greenmount,G12,1978-09-06,Burnt,runoff (mm),0.1,0,-0.1
+Greenmount,G13,1978-12-23,Burnt,runoff (mm),0.42,8.558,8.138
+Greenmount,G13,1978-12-23,Burnt,soil movement (t/ha),0.05,3.204,3.154
+Greenmount,G13,1978-12-23,Burnt,suspended (t/ha),0.05,0.4629,0.4129
+Greenmount,G14,1978-12-29,Burnt,runoff (mm),6.87,6.794,-0.07603
+Greenmount,G14,1978-12-29,Burnt,soil movement (t/ha),4,4.579,0.579
+Greenmount,G14,1978-12-29,Burnt,suspended (t/ha),0.41,0.5333,0.1233
+Greenmount,G15,1979-03-04,Burnt,runoff (mm),3.95,20.69,16.74
+Greenmount,G15,1979-03-04,Burnt,soil movement (t/ha),1.2,19.51,18.31
+Greenmount,G16,1979-03-15,Burnt,runoff (mm),15.28,27.56,12.28
+Greenmount,G16,1979-03-15,Burnt,soil movement (t/ha),25.35,27.85,2.505
+Greenmount,G16,1979-03-15,Burnt,suspended (t/ha),3.237,2.796,-0.4408
+Greenmount,G17,1979-06-20,Burnt,runoff (mm),0.45,14.56,14.11
+Greenmount,G18,1979-12-21,Burnt,runoff (mm),0.1,1.418,1.318
+Greenmount,G18,1979-12-21,Burnt,soil movement (t/ha),4.6,0.4364,-4.164
+Greenmount,G19,1980-01-27,Burnt,runoff (mm),16.75,12.25,-4.501
+Greenmount,G19,1980-01-27,Burnt,soil movement (t/ha),20,11.73,-8.27
+Greenmount,G19,1980-01-27,Burnt,suspended (t/ha),2.08,1.201,-0.879
+Greenmount,G20,1980-01-28,Burnt,runoff (mm),0.58,0,-0.58
+Greenmount,G20,1980-01-28,Burnt,soil movement (t/ha),0.02,0,-0.02
+Greenmount,G20,1980-01-28,Burnt,suspended (t/ha),0.02,0,-0.02
+Greenmount,G21,1980-02-05,Burnt,runoff (mm),45.44,40.84,-4.6
+Greenmount,G21,1980-02-05,Burnt,soil movement (t/ha),100,40.09,-59.91
+Greenmount,G21,1980-02-05,Burnt,suspended (t/ha),8.179,4.067,-4.112
+Greenmount,G22,1981-02-05,Burnt,runoff (mm),25.55,36.84,11.29
+Greenmount,G22,1981-02-05,Burnt,soil movement (t/ha),36,36.16,0.1647
+Greenmount,G22,1981-02-05,Burnt,suspended (t/ha),3.4,3.669,0.2693
+Greenmount,G23,1981-02-06,Burnt,runoff (mm),88.75,48.16,-40.59
+Greenmount,G23,1981-02-06,Burnt,soil movement (t/ha),49.99,47.28,-2.711
+Greenmount,G23,1981-02-06,Burnt,suspended (t/ha),6.99,4.797,-2.193
+Greenmount,G24,1981-02-09,Burnt,runoff (mm),3.32,0.1269,-3.193
+Greenmount,G24,1981-02-09,Burnt,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G25,1981-04-01,Burnt,runoff (mm),2.46,17.68,15.22
+Greenmount,G25,1981-04-01,Burnt,soil movement (t/ha),0.02,18.32,18.3
+Greenmount,G25,1981-04-01,Burnt,suspended (t/ha),0.02,1.818,1.798
+Greenmount,G26,1981-04-04,Burnt,runoff (mm),7.74,4.181,-3.559
+Greenmount,G26,1981-04-04,Burnt,soil movement (t/ha),5,4.358,-0.6418
+Greenmount,G26,1981-04-04,Burnt,suspended (t/ha),0.18,0.4326,0.2526
+Greenmount,G27,1981-04-07,Burnt,runoff (mm),1.57,0.006716,-1.563
+Greenmount,G27,1981-04-07,Burnt,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G27,1981-04-07,Burnt,suspended (t/ha),0.1,0,-0.1
+Greenmount,G28,1981-09-20,Burnt,runoff (mm),0,0.004357,0.004357
+Greenmount,G30/G31,1981-12-03,Burnt,runoff (mm),28.87,14.75,-14.12
+Greenmount,G30/G31,1981-12-03,Burnt,soil movement (t/ha),2,0.7581,-1.242
+Greenmount,G30/G31,1981-12-03,Burnt,suspended (t/ha),1.27,0.2247,-1.045
+Greenmount,G32,1981-12-20,Burnt,runoff (mm),1.03,1.733,0.7032
+Greenmount,G32,1981-12-20,Burnt,soil movement (t/ha),0.03,0.4836,0.4536
+Greenmount,G32,1981-12-20,Burnt,suspended (t/ha),0.03,0.07782,0.04782
+Greenmount,G33,1981-12-23,Burnt,runoff (mm),4.43,3.064,-1.366
+Greenmount,G33,1981-12-23,Burnt,soil movement (t/ha),0.11,1.147,1.037
+Greenmount,G33,1981-12-23,Burnt,suspended (t/ha),0.11,0.1657,0.05572
+Greenmount,G34,1982-02-01,Burnt,runoff (mm),0,1.853,1.853
+Greenmount,G34,1982-02-01,Burnt,soil movement (t/ha),0.4,1.819,1.419
+Greenmount,G35,1982-02-24,Burnt,runoff (mm),2.899,16.93,14.03
+Greenmount,G36,1982-02-27,Burnt,runoff (mm),0.1,0.09168,-0.008316
+Greenmount,G37,1982-02-28,Burnt,runoff (mm),0,0.005263,0.005263
+Greenmount,G38,1982-03-01,Burnt,runoff (mm),4.42,0.3919,-4.028
+Greenmount,G38,1982-03-01,Burnt,soil movement (t/ha),1.522,0,-1.522
+Greenmount,G38,1982-03-01,Burnt,suspended (t/ha),0.16,0,-0.16
+Greenmount,G39,1982-03-04,Burnt,runoff (mm),10.68,3.689,-6.991
+Greenmount,G39,1982-03-04,Burnt,soil movement (t/ha),3.678,3.649,-0.02914
+Greenmount,G39,1982-03-04,Burnt,suspended (t/ha),0.4,0.3692,-0.03084
+Greenmount,G39/G40,1982-03-05,Burnt,runoff (mm),0.1,0,-0.1
+Greenmount,G39/G40,1982-03-05,Burnt,soil movement (t/ha),0.0453,0,-0.0453
+Greenmount,G41,1982-03-06,Burnt,runoff (mm),13.5,3.188,-10.31
+Greenmount,G41,1982-03-06,Burnt,soil movement (t/ha),6.119,3.166,-2.953
+Greenmount,G42,1982-03-07,Burnt,runoff (mm),3.24,0,-3.24
+Greenmount,G42,1982-03-07,Burnt,soil movement (t/ha),1.468,0,-1.468
+Greenmount,G43,1982-03-10,Burnt,runoff (mm),7.43,6.072,-1.358
+Greenmount,G43,1982-03-10,Burnt,soil movement (t/ha),3.368,6.077,2.709
+Greenmount,G45,1982-04-27,Burnt,runoff (mm),4.77,2.253,-2.517
+Greenmount,G45,1982-04-27,Burnt,soil movement (t/ha),10.6,2.349,-8.251
+Greenmount,G47A,1983-05-01,Burnt,runoff (mm),4.19,19.07,14.88
+Greenmount,G47A,1983-05-01,Burnt,soil movement (t/ha),0.2,19.7,19.5
+Greenmount,G47A,1983-05-01,Burnt,suspended (t/ha),0.2,1.955,1.755
+Greenmount,G47B/G48,1983-05-02,Burnt,runoff (mm),68.93,29.1,-39.83
+Greenmount,G47B/G48,1983-05-02,Burnt,soil movement (t/ha),57.59,30.33,-27.26
+Greenmount,G47B/G48,1983-05-02,Burnt,suspended (t/ha),7.91,3.011,-4.899
+Greenmount,G49,1983-05-27,Burnt,runoff (mm),7,14.83,7.828
+Greenmount,G49,1983-05-27,Burnt,soil movement (t/ha),0.05,15.46,15.41
+Greenmount,G49,1983-05-27,Burnt,suspended (t/ha),0.05,1.534,1.484
+Greenmount,G50,1983-06-21,Burnt,runoff (mm),72.49,36.51,-35.98
+Greenmount,G50,1983-06-21,Burnt,soil movement (t/ha),11,27.62,16.62
+Greenmount,G50,1983-06-21,Burnt,suspended (t/ha),1.11,3.069,1.959
+Greenmount,G52,1984-02-15,Burnt,runoff (mm),0.1,0.5716,0.4716
+Greenmount,G52,1984-02-15,Burnt,soil movement (t/ha),0.5,0,-0.5
+Greenmount,G53,1984-03-09,Burnt,runoff (mm),6.13,2.3,-3.83
+Greenmount,G53,1984-03-09,Burnt,soil movement (t/ha),16.1,2.302,-13.8
+Greenmount,G53,1984-03-09,Burnt,suspended (t/ha),1.52,0.2319,-1.288
+Greenmount,G54,1984-04-07,Burnt,runoff (mm),42.9,30.39,-12.51
+Greenmount,G55,1984-04-21,Burnt,runoff (mm),0.1,0.8975,0.7975
+Greenmount,G55,1984-04-21,Burnt,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G56,1984-07-25,Burnt,runoff (mm),22.04,9.171,-12.87
+Greenmount,G56,1984-07-25,Burnt,soil movement (t/ha),0.1,2.235,2.135
+Greenmount,G56,1984-07-25,Burnt,suspended (t/ha),0.02201,0.3779,0.3559
+Greenmount,G58,1984-12-18,Burnt,runoff (mm),3.93,0.7847,-3.145
+Greenmount,G58,1984-12-18,Burnt,soil movement (t/ha),4.3,0,-4.3
+Greenmount,G58,1984-12-18,Burnt,suspended (t/ha),0.34,0,-0.34
+Greenmount,G59,1986-01-24,Burnt,runoff (mm),2.42,18.15,15.73
+Greenmount,G59,1986-01-24,Burnt,soil movement (t/ha),0.5,17.08,16.58
+Greenmount,G59,1986-01-24,Burnt,suspended (t/ha),0.0261,1.76,1.734
+Greenmount,G60,1986-02-07,Burnt,runoff (mm),9.38,6.25,-3.13
+Greenmount,G60,1986-02-07,Burnt,soil movement (t/ha),13.3,6.135,-7.165
+Greenmount,G60,1986-02-07,Burnt,suspended (t/ha),2.31,0.6225,-1.688
+Greenmount,G61,1986-02-24,Burnt,runoff (mm),6.64,2.109,-4.531
+Greenmount,G61,1986-02-24,Burnt,soil movement (t/ha),3.5,2.07,-1.43
+Greenmount,G61,1986-02-24,Burnt,suspended (t/ha),0.5305,0.2101,-0.3204
+Greenmount,G62,1986-11-12,Burnt,runoff (mm),0,0.608,0.608
+Greenmount,G1,1976-10-26,Incorporated,runoff (mm),0.22,0.7574,0.5374
+Greenmount,G1,1976-10-26,Incorporated,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G2,1976-10-31,Incorporated,runoff (mm),14.6,7.109,-7.491
+Greenmount,G2,1976-10-31,Incorporated,soil movement (t/ha),16,0.02754,-15.97
+Greenmount,G3,1976-11-09,Incorporated,runoff (mm),0.8871,0,-0.8871
+Greenmount,G3/G4,1976-11-10,Incorporated,runoff (mm),0.6729,0,-0.6729
+Greenmount,G5,1976-11-14,Incorporated,runoff (mm),5.04,0,-5.04
+Greenmount,G5,1976-11-14,Incorporated,soil movement (t/ha),3.5,0,-3.5
+Greenmount,G5,1976-11-14,Incorporated,suspended (t/ha),3.5,0,-3.5
+Greenmount,G7,1977-01-16,Incorporated,runoff (mm),12.37,11.95,-0.4189
+Greenmount,G7,1977-01-16,Incorporated,soil movement (t/ha),1.5,1.164,-0.3355
+Greenmount,G8,1977-05-14,Incorporated,runoff (mm),0.45,8.292,7.842
+Greenmount,G9,1978-03-28,Incorporated,runoff (mm),0,0.6718,0.6718
+Greenmount,G10,1978-07-02,Incorporated,runoff (mm),0.57,2.433,1.863
+Greenmount,G11,1978-07-09,Incorporated,runoff (mm),0.1,0.3125,0.2125
+Greenmount,G12,1978-09-06,Incorporated,runoff (mm),2.96,0,-2.96
+Greenmount,G13,1978-12-23,Incorporated,runoff (mm),0,4.616,4.616
+Greenmount,G14,1978-12-29,Incorporated,runoff (mm),0.7,3.883,3.183
+Greenmount,G14,1978-12-29,Incorporated,soil movement (t/ha),0.1,0.1975,0.09754
+Greenmount,G14,1978-12-29,Incorporated,suspended (t/ha),0.03,0.05933,0.02933
+Greenmount,G15,1979-03-04,Incorporated,runoff (mm),0.1,15.31,15.21
+Greenmount,G15,1979-03-04,Incorporated,soil movement (t/ha),0.1,4.46,4.36
+Greenmount,G16,1979-03-15,Incorporated,runoff (mm),7.74,23.33,15.59
+Greenmount,G16,1979-03-15,Incorporated,soil movement (t/ha),6,7.1,1.1
+Greenmount,G16,1979-03-15,Incorporated,suspended (t/ha),0.5168,1.107,0.5899
+Greenmount,G17,1979-06-20,Incorporated,runoff (mm),0.1,11.81,11.71
+Greenmount,G18,1979-12-21,Incorporated,runoff (mm),0,0.27,0.27
+Greenmount,G19,1980-01-27,Incorporated,runoff (mm),0,7.159,7.159
+Greenmount,G21,1980-02-05,Incorporated,runoff (mm),34.89,33.13,-1.763
+Greenmount,G21,1980-02-05,Incorporated,soil movement (t/ha),5,6.603,1.603
+Greenmount,G21,1980-02-05,Incorporated,suspended (t/ha),1.85,1.202,-0.648
+Greenmount,G22,1981-02-05,Incorporated,runoff (mm),23.59,30.85,7.256
+Greenmount,G22,1981-02-05,Incorporated,soil movement (t/ha),36,6.148,-29.85
+Greenmount,G22,1981-02-05,Incorporated,suspended (t/ha),2.694,1.119,-1.575
+Greenmount,G23,1981-02-06,Incorporated,runoff (mm),71.16,40.64,-30.52
+Greenmount,G23,1981-02-06,Incorporated,soil movement (t/ha),20,8.375,-11.62
+Greenmount,G23,1981-02-06,Incorporated,suspended (t/ha),4.68,1.506,-3.174
+Greenmount,G24,1981-02-09,Incorporated,runoff (mm),3.41,0,-3.41
+Greenmount,G24,1981-02-09,Incorporated,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G25,1981-04-01,Incorporated,runoff (mm),4.42,13.52,9.103
+Greenmount,G25,1981-04-01,Incorporated,soil movement (t/ha),0.11,4.297,4.187
+Greenmount,G25,1981-04-01,Incorporated,suspended (t/ha),0.11,0.6592,0.5492
+Greenmount,G26,1981-04-04,Incorporated,runoff (mm),7.56,3.36,-4.2
+Greenmount,G26,1981-04-04,Incorporated,soil movement (t/ha),10,1.107,-8.893
+Greenmount,G26,1981-04-04,Incorporated,suspended (t/ha),0.41,0.1676,-0.2424
+Greenmount,G27,1981-04-07,Incorporated,runoff (mm),2.71,0,-2.71
+Greenmount,G27,1981-04-07,Incorporated,soil movement (t/ha),0.14,0,-0.14
+Greenmount,G27,1981-04-07,Incorporated,suspended (t/ha),0.14,0,-0.14
+Greenmount,G28,1981-09-20,Incorporated,runoff (mm),0,0.002625,0.002625
+Greenmount,G30/G31,1981-12-03,Incorporated,runoff (mm),23.15,13.76,-9.385
+Greenmount,G30/G31,1981-12-03,Incorporated,soil movement (t/ha),1,0.527,-0.473
+Greenmount,G30/G31,1981-12-03,Incorporated,suspended (t/ha),0.18,0.1741,-0.00586
+Greenmount,G32,1981-12-20,Incorporated,runoff (mm),0,0.6874,0.6874
+Greenmount,G33,1981-12-23,Incorporated,runoff (mm),3.2,1.72,-1.48
+Greenmount,G33,1981-12-23,Incorporated,soil movement (t/ha),0.03,0.08239,0.05239
+Greenmount,G33,1981-12-23,Incorporated,suspended (t/ha),0.03,0.0253,-0.004702
+Greenmount,G34,1982-02-01,Incorporated,runoff (mm),0,0.7356,0.7356
+Greenmount,G35,1982-02-24,Incorporated,runoff (mm),0,13.29,13.29
+Greenmount,G37,1982-02-28,Incorporated,runoff (mm),0.1,0,-0.1
+Greenmount,G38,1982-03-01,Incorporated,runoff (mm),0.1,0.0678,-0.0322
+Greenmount,G38,1982-03-01,Incorporated,soil movement (t/ha),0.0012,0,-0.0012
+Greenmount,G38,1982-03-01,Incorporated,suspended (t/ha),0.0012,0,-0.0012
+Greenmount,G39,1982-03-04,Incorporated,runoff (mm),6.776,2.664,-4.112
+Greenmount,G39,1982-03-04,Incorporated,soil movement (t/ha),0.0789,0.7938,0.7149
+Greenmount,G39,1982-03-04,Incorporated,suspended (t/ha),0.0789,0.1247,0.0458
+Greenmount,G39/G40,1982-03-05,Incorporated,runoff (mm),0.1941,0,-0.1941
+Greenmount,G39/G40,1982-03-05,Incorporated,soil movement (t/ha),0.003496,0,-0.003496
+Greenmount,G39/G40,1982-03-05,Incorporated,suspended (t/ha),0.001096,0,-0.001096
+Greenmount,G41,1982-03-06,Incorporated,runoff (mm),9.69,1.78,-7.91
+Greenmount,G41,1982-03-06,Incorporated,soil movement (t/ha),0.2368,0.5323,0.2955
+Greenmount,G42,1982-03-07,Incorporated,runoff (mm),2.33,0,-2.33
+Greenmount,G42,1982-03-07,Incorporated,soil movement (t/ha),0.0569,0,-0.0569
+Greenmount,G43,1982-03-10,Incorporated,runoff (mm),4.25,4.405,0.1545
+Greenmount,G43,1982-03-10,Incorporated,soil movement (t/ha),0.1038,1.328,1.224
+Greenmount,G45,1982-04-27,Incorporated,runoff (mm),2.11,1.392,-0.7181
+Greenmount,G45,1982-04-27,Incorporated,soil movement (t/ha),5.2,0.6042,-4.596
+Greenmount,G47A,1983-05-01,Incorporated,runoff (mm),1.91,17.1,15.19
+Greenmount,G47A,1983-05-01,Incorporated,soil movement (t/ha),0.02,7.675,7.655
+Greenmount,G47A,1983-05-01,Incorporated,suspended (t/ha),0.02,1.037,1.017
+Greenmount,G47B/G48,1983-05-02,Incorporated,runoff (mm),67.38,27.21,-40.17
+Greenmount,G47B/G48,1983-05-02,Incorporated,soil movement (t/ha),27.09,12.24,-14.85
+Greenmount,G47B/G48,1983-05-02,Incorporated,suspended (t/ha),2.47,1.653,-0.8167
+Greenmount,G49,1983-05-27,Incorporated,runoff (mm),6.37,12.39,6.019
+Greenmount,G49,1983-05-27,Incorporated,soil movement (t/ha),0.05,5.575,5.525
+Greenmount,G49,1983-05-27,Incorporated,suspended (t/ha),0.05,0.7529,0.7029
+Greenmount,G50,1983-06-21,Incorporated,runoff (mm),53.12,34.61,-18.51
+Greenmount,G50,1983-06-21,Incorporated,soil movement (t/ha),2,14.11,12.11
+Greenmount,G50,1983-06-21,Incorporated,suspended (t/ha),0.13,1.969,1.839
+Greenmount,G52,1984-02-15,Incorporated,runoff (mm),0,0.1623,0.1623
+Greenmount,G53,1984-03-09,Incorporated,runoff (mm),0.1,1.469,1.369
+Greenmount,G53,1984-03-09,Incorporated,soil movement (t/ha),0.3,0.4428,0.1428
+Greenmount,G54,1984-04-07,Incorporated,runoff (mm),28,25.63,-2.367
+Greenmount,G55,1984-04-21,Incorporated,runoff (mm),0,0.4588,0.4588
+Greenmount,G55,1984-04-21,Incorporated,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G56,1984-07-25,Incorporated,runoff (mm),16.42,9.171,-7.251
+Greenmount,G56,1984-07-25,Incorporated,soil movement (t/ha),0.1,2.216,2.116
+Greenmount,G56,1984-07-25,Incorporated,suspended (t/ha),0.0218,0.3759,0.3541
+Greenmount,G58,1984-12-18,Incorporated,runoff (mm),0,0.1021,0.1021
+Greenmount,G13,1978-12-23,Mulch,runoff (mm),0,3.849,3.849
+Greenmount,G14,1978-12-29,Mulch,runoff (mm),0.69,3.374,2.684
+Greenmount,G14,1978-12-29,Mulch,soil movement (t/ha),0.1,0.1045,0.004507
+Greenmount,G14,1978-12-29,Mulch,suspended (t/ha),0.01,0.03765,0.02765
+Greenmount,G15,1979-03-04,Mulch,runoff (mm),0.1,12.69,12.59
+Greenmount,G15,1979-03-04,Mulch,soil movement (t/ha),0.1,1.86,1.76
+Greenmount,G16,1979-03-15,Mulch,runoff (mm),4.42,21.48,17.06
+Greenmount,G16,1979-03-15,Mulch,soil movement (t/ha),1,3.574,2.574
+Greenmount,G16,1979-03-15,Mulch,suspended (t/ha),0.096,0.6951,0.5991
+Greenmount,G17,1979-06-20,Mulch,runoff (mm),0.1,10.45,10.35
+Greenmount,G18,1979-12-21,Mulch,runoff (mm),0,0.1119,0.1119
+Greenmount,G19,1980-01-27,Mulch,runoff (mm),0,5.737,5.737
+Greenmount,G21,1980-02-05,Mulch,runoff (mm),29.93,30.32,0.3892
+Greenmount,G21,1980-02-05,Mulch,soil movement (t/ha),2,2.8,0.8001
+Greenmount,G21,1980-02-05,Mulch,suspended (t/ha),0.5986,0.6758,0.07725
+Greenmount,G22,1981-02-05,Mulch,runoff (mm),5.31,28.26,22.95
+Greenmount,G22,1981-02-05,Mulch,soil movement (t/ha),0.0736,2.609,2.536
+Greenmount,G22,1981-02-05,Mulch,suspended (t/ha),0.0736,0.6298,0.5562
+Greenmount,G23,1981-02-06,Mulch,runoff (mm),45.17,38.48,-6.692
+Greenmount,G23,1981-02-06,Mulch,soil movement (t/ha),11.1,3.69,-7.41
+Greenmount,G23,1981-02-06,Mulch,suspended (t/ha),2.12,0.8784,-1.242
+Greenmount,G24,1981-02-09,Mulch,runoff (mm),0.44,0,-0.44
+Greenmount,G24,1981-02-09,Mulch,soil movement (t/ha),0.01,0,-0.01
+Greenmount,G25,1981-04-01,Mulch,runoff (mm),5.02,11.16,6.139
+Greenmount,G25,1981-04-01,Mulch,soil movement (t/ha),0.02,2.198,2.178
+Greenmount,G25,1981-04-01,Mulch,suspended (t/ha),0.02,0.4019,0.3819
+Greenmount,G26,1981-04-04,Mulch,runoff (mm),7.53,3.119,-4.411
+Greenmount,G26,1981-04-04,Mulch,soil movement (t/ha),0.1,0.6408,0.5408
+Greenmount,G26,1981-04-04,Mulch,suspended (t/ha),0.04,0.1154,0.07537
+Greenmount,G27,1981-04-07,Mulch,runoff (mm),1.35,0,-1.35
+Greenmount,G27,1981-04-07,Mulch,soil movement (t/ha),0.0046,0,-0.0046
+Greenmount,G27,1981-04-07,Mulch,suspended (t/ha),0.0046,0,-0.0046
+Greenmount,G28,1981-09-20,Mulch,runoff (mm),0,0.001333,0.001333
+Greenmount,G30/G31,1981-12-03,Mulch,runoff (mm),14.2,11.89,-2.312
+Greenmount,G30/G31,1981-12-03,Mulch,soil movement (t/ha),1,0.2275,-0.7725
+Greenmount,G30/G31,1981-12-03,Mulch,suspended (t/ha),0.14,0.09731,-0.04269
+Greenmount,G32,1981-12-20,Mulch,runoff (mm),0,0.458,0.458
+Greenmount,G33,1981-12-23,Mulch,runoff (mm),0.1,1.453,1.353
+Greenmount,G34,1982-02-01,Mulch,runoff (mm),0,0.3789,0.3789
+Greenmount,G35,1982-02-24,Mulch,runoff (mm),3.21,11.57,8.355
+Greenmount,G36,1982-02-27,Mulch,runoff (mm),0.1,0,-0.1
+Greenmount,G37,1982-02-28,Mulch,runoff (mm),0.1,0,-0.1
+Greenmount,G38,1982-03-01,Mulch,runoff (mm),0.1,0.01003,-0.08997
+Greenmount,G38,1982-03-01,Mulch,soil movement (t/ha),0.0041,0,-0.0041
+Greenmount,G38,1982-03-01,Mulch,suspended (t/ha),0.0041,0,-0.0041
+Greenmount,G39,1982-03-04,Mulch,runoff (mm),5.916,2.154,-3.762
+Greenmount,G39,1982-03-04,Mulch,soil movement (t/ha),0.2362,0.3221,0.08595
+Greenmount,G39,1982-03-04,Mulch,suspended (t/ha),0.2362,0.06515,-0.171
+Greenmount,G39/G40,1982-03-05,Mulch,runoff (mm),0.1942,0,-0.1942
+Greenmount,G39/G40,1982-03-05,Mulch,soil movement (t/ha),0.005762,0,-0.005762
+Greenmount,G39/G40,1982-03-05,Mulch,suspended (t/ha),0.003762,0,-0.003762
+Greenmount,G41,1982-03-06,Mulch,runoff (mm),9.45,1.257,-8.193
+Greenmount,G41,1982-03-06,Mulch,soil movement (t/ha),0.1901,0.1917,0.001596
+Greenmount,G42,1982-03-07,Mulch,runoff (mm),2.27,0,-2.27
+Greenmount,G42,1982-03-07,Mulch,soil movement (t/ha),0.0457,0,-0.0457
+Greenmount,G43,1982-03-10,Mulch,runoff (mm),8.06,3.735,-4.325
+Greenmount,G43,1982-03-10,Mulch,soil movement (t/ha),0.1622,0.5922,0.43
+Greenmount,G45,1982-04-27,Mulch,runoff (mm),0.1,1.04,0.9402
+Greenmount,G47A,1983-05-01,Mulch,runoff (mm),0.73,16.22,15.49
+Greenmount,G47A,1983-05-01,Mulch,soil movement (t/ha),0.1,4.801,4.701
+Greenmount,G47A,1983-05-01,Mulch,suspended (t/ha),0.004,0.7558,0.7518
+Greenmount,G47B/G48,1983-05-02,Mulch,runoff (mm),62.02,26.13,-35.89
+Greenmount,G47B/G48,1983-05-02,Mulch,soil movement (t/ha),12.07,7.755,-4.315
+Greenmount,G47B/G48,1983-05-02,Mulch,suspended (t/ha),1.75,1.22,-0.5299
+Greenmount,G49,1983-05-27,Mulch,runoff (mm),7.42,11.53,4.108
+Greenmount,G49,1983-05-27,Mulch,soil movement (t/ha),0.05,3.585,3.535
+Greenmount,G49,1983-05-27,Mulch,suspended (t/ha),0.05,0.5545,0.5045
+Greenmount,G50,1983-06-21,Mulch,runoff (mm),67.45,34.64,-32.81
+Greenmount,G50,1983-06-21,Mulch,soil movement (t/ha),3,10.29,7.292
+Greenmount,G50,1983-06-21,Mulch,suspended (t/ha),0.52,1.612,1.092
+Greenmount,G52,1984-02-15,Mulch,runoff (mm),0,0.07862,0.07862
+Greenmount,G53,1984-03-09,Mulch,runoff (mm),0.19,1.175,0.9853
+Greenmount,G53,1984-03-09,Mulch,soil movement (t/ha),0.2,0.1863,-0.01367
+Greenmount,G53,1984-03-09,Mulch,suspended (t/ha),0.04,0.03689,-0.00311
+Greenmount,G54,1984-04-07,Mulch,runoff (mm),36.27,24.01,-12.26
+Greenmount,G55,1984-04-21,Mulch,runoff (mm),0,0.2795,0.2795
+Greenmount,G55,1984-04-21,Mulch,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G56,1984-07-25,Mulch,runoff (mm),27.23,8.958,-18.28
+Greenmount,G56,1984-07-25,Mulch,soil movement (t/ha),0.1,1.806,1.706
+Greenmount,G56,1984-07-25,Mulch,suspended (t/ha),0.0177,0.3274,0.3097
+Greenmount,G58,1984-12-18,Mulch,runoff (mm),0,0.01833,0.01833
+Greenmount,G14,1978-12-29,Zero till,runoff (mm),0,5.095,5.095
+Greenmount,G15,1979-03-04,Zero till,runoff (mm),0,14.8,14.8
+Greenmount,G15,1979-03-04,Zero till,soil movement (t/ha),0,0.4951,0.4951
+Greenmount,G15,1979-03-04,Zero till,suspended (t/ha),0,0.1722,0.1722
+Greenmount,G16,1979-03-15,Zero till,runoff (mm),0,23.33,23.33
+Greenmount,G16,1979-03-15,Zero till,soil movement (t/ha),0.1,0.7954,0.6954
+Greenmount,G17,1979-06-20,Zero till,runoff (mm),0,11.81,11.81
+Greenmount,G17,1979-06-20,Zero till,soil movement (t/ha),0,0.547,0.547
+Greenmount,G17,1979-06-20,Zero till,suspended (t/ha),0,0.1701,0.1701
+Greenmount,G18,1979-12-21,Zero till,runoff (mm),0,0.7508,0.7508
+Greenmount,G19,1980-01-27,Zero till,runoff (mm),0,7.836,7.836
+Greenmount,G21,1980-02-05,Zero till,runoff (mm),20.83,34.46,13.63
+Greenmount,G21,1980-02-05,Zero till,soil movement (t/ha),1,0.6833,-0.3167
+Greenmount,G22,1981-02-05,Zero till,runoff (mm),11.92,32.6,20.68
+Greenmount,G22,1981-02-05,Zero till,soil movement (t/ha),0.12,0.6463,0.5263
+Greenmount,G22,1981-02-05,Zero till,suspended (t/ha),0.12,0.2742,0.1542
+Greenmount,G23,1981-02-06,Zero till,runoff (mm),60.18,42.13,-18.05
+Greenmount,G23,1981-02-06,Zero till,soil movement (t/ha),3,0.8744,-2.126
+Greenmount,G23,1981-02-06,Zero till,suspended (t/ha),0.36,0.3648,0.004837
+Greenmount,G24,1981-02-09,Zero till,runoff (mm),0.8,0,-0.8
+Greenmount,G25,1981-04-01,Zero till,runoff (mm),13.31,12.61,-0.6983
+Greenmount,G25,1981-04-01,Zero till,soil movement (t/ha),0.1,0.43,0.33
+Greenmount,G25,1981-04-01,Zero till,suspended (t/ha),0.09,0.1496,0.05957
+Greenmount,G26,1981-04-04,Zero till,runoff (mm),10.14,3.486,-6.654
+Greenmount,G26,1981-04-04,Zero till,soil movement (t/ha),0.1,0.1189,0.01888
+Greenmount,G26,1981-04-04,Zero till,suspended (t/ha),0.07,0.04135,-0.02865
+Greenmount,G27,1981-04-07,Zero till,runoff (mm),1.64,0,-1.64
+Greenmount,G27,1981-04-07,Zero till,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G27,1981-04-07,Zero till,suspended (t/ha),0.01,0,-0.01
+Greenmount,G28,1981-09-20,Zero till,runoff (mm),0,0.5409,0.5409
+Greenmount,G30/G31,1981-12-03,Zero till,runoff (mm),32.06,17.57,-14.49
+Greenmount,G30/G31,1981-12-03,Zero till,soil movement (t/ha),1,0.1969,-0.8031
+Greenmount,G30/G31,1981-12-03,Zero till,suspended (t/ha),0.3,0.101,-0.199
+Greenmount,G32,1981-12-20,Zero till,runoff (mm),2.59,1.532,-1.058
+Greenmount,G32,1981-12-20,Zero till,soil movement (t/ha),0.01,0.02145,0.01145
+Greenmount,G32,1981-12-20,Zero till,suspended (t/ha),0.01,0.01034,0.0003394
+Greenmount,G33,1981-12-23,Zero till,runoff (mm),2.99,2.547,-0.4426
+Greenmount,G33,1981-12-23,Zero till,soil movement (t/ha),0.02,0.03676,0.01676
+Greenmount,G33,1981-12-23,Zero till,suspended (t/ha),0.02,0.01752,-0.002477
+Greenmount,G34,1982-02-01,Zero till,runoff (mm),0,0.6929,0.6929
+Greenmount,G35,1982-02-24,Zero till,runoff (mm),10.72,13.75,3.033
+Greenmount,G35,1982-02-24,Zero till,soil movement (t/ha),0.01,0.4267,0.4167
+Greenmount,G37,1982-02-28,Zero till,runoff (mm),0.1,0,-0.1
+Greenmount,G38,1982-03-01,Zero till,runoff (mm),0.1,0.0678,-0.0322
+Greenmount,G38,1982-03-01,Zero till,soil movement (t/ha),0.0003,0,-0.0003
+Greenmount,G38,1982-03-01,Zero till,suspended (t/ha),0.0003,0,-0.0003
+Greenmount,G39,1982-03-04,Zero till,runoff (mm),6.864,2.664,-4.2
+Greenmount,G39,1982-03-04,Zero till,soil movement (t/ha),0.01972,0.09084,0.07112
+Greenmount,G39,1982-03-04,Zero till,suspended (t/ha),0.01972,0.03159,0.01187
+Greenmount,G39/G40,1982-03-05,Zero till,runoff (mm),0.1964,0,-0.1964
+Greenmount,G39/G40,1982-03-05,Zero till,soil movement (t/ha),0.000777,0,-0.000777
+Greenmount,G39/G40,1982-03-05,Zero till,suspended (t/ha),0.000277,0,-0.000277
+Greenmount,G41,1982-03-06,Zero till,runoff (mm),12.13,1.855,-10.28
+Greenmount,G41,1982-03-06,Zero till,soil movement (t/ha),0.0561,0.06324,0.007138
+Greenmount,G42,1982-03-07,Zero till,runoff (mm),3.02,0,-3.02
+Greenmount,G42,1982-03-07,Zero till,soil movement (t/ha),0.014,0,-0.014
+Greenmount,G43,1982-03-10,Zero till,runoff (mm),6.36,4.701,-1.659
+Greenmount,G43,1982-03-10,Zero till,soil movement (t/ha),0.0294,0.1603,0.1309
+Greenmount,G45,1982-04-27,Zero till,runoff (mm),0.1,1.094,0.9938
+Greenmount,G47A,1983-05-01,Zero till,runoff (mm),12.36,16.54,4.178
+Greenmount,G47A,1983-05-01,Zero till,soil movement (t/ha),0.1075,0.5621,0.4546
+Greenmount,G47A,1983-05-01,Zero till,suspended (t/ha),0.1075,0.1955,0.08801
+Greenmount,G47B/G48,1983-05-02,Zero till,runoff (mm),64.36,25.44,-38.92
+Greenmount,G47B/G48,1983-05-02,Zero till,soil movement (t/ha),5.1,0.8675,-4.232
+Greenmount,G47B/G48,1983-05-02,Zero till,suspended (t/ha),1.09,0.3017,-0.7883
+Greenmount,G49,1983-05-27,Zero till,runoff (mm),13.82,11.53,-2.292
+Greenmount,G49,1983-05-27,Zero till,soil movement (t/ha),0.05,0.3931,0.3431
+Greenmount,G49,1983-05-27,Zero till,suspended (t/ha),0.05,0.1367,0.08672
+Greenmount,G50,1983-06-21,Zero till,runoff (mm),65.01,37.09,-27.92
+Greenmount,G50,1983-06-21,Zero till,soil movement (t/ha),2,1.744,-0.2557
+Greenmount,G50,1983-06-21,Zero till,suspended (t/ha),0.5,0.5362,0.03618
+Greenmount,G52,1984-02-15,Zero till,runoff (mm),2.28,0.4113,-1.869
+Greenmount,G52,1984-02-15,Zero till,soil movement (t/ha),0.047,0,-0.047
+Greenmount,G52,1984-02-15,Zero till,suspended (t/ha),0.0453,0,-0.0453
+Greenmount,G53,1984-03-09,Zero till,runoff (mm),4.28,1.888,-2.392
+Greenmount,G53,1984-03-09,Zero till,soil movement (t/ha),0.6,0.06436,-0.5356
+Greenmount,G53,1984-03-09,Zero till,suspended (t/ha),0.14,0.02239,-0.1176
+Greenmount,G54,1984-04-07,Zero till,runoff (mm),41.21,27.24,-13.97
+Greenmount,G55,1984-04-21,Zero till,runoff (mm),1.12,0.425,-0.695
+Greenmount,G55,1984-04-21,Zero till,soil movement (t/ha),0.1,0,-0.1
+Greenmount,G55,1984-04-21,Zero till,suspended (t/ha),0.0015,0,-0.0015
+Greenmount,G56,1984-07-25,Zero till,runoff (mm),19.79,11.64,-8.151
+Greenmount,G56,1984-07-25,Zero till,soil movement (t/ha),0.1,1.129,1.029
+Greenmount,G56,1984-07-25,Zero till,suspended (t/ha),0.0297,0.2674,0.2377
+Greenmount,G58,1984-12-18,Zero till,runoff (mm),0,0.4435,0.4435
+Greenwood,A3,1979-03-16,Burnt,runoff (mm),5.18,11.55,6.374
+Greenwood,A4,1979-03-17,Burnt,runoff (mm),1.78,0.2169,-1.563
+Greenwood,A5,1979-03-20,Burnt,runoff (mm),6.44,2.09,-4.35
+Greenwood,A5,1979-03-20,Burnt,soil movement (t/ha),4,0.9279,-3.072
+Greenwood,A5,1979-03-20,Burnt,suspended (t/ha),0.66,0.1982,-0.4618
+Greenwood,A6,1979-06-21,Burnt,runoff (mm),0.6,20.81,20.21
+Greenwood,A6,1979-06-21,Burnt,soil movement (t/ha),0.1,7.043,6.943
+Greenwood,A8,1980-01-28,Burnt,runoff (mm),13.83,22.58,8.751
+Greenwood,A8,1980-01-28,Burnt,soil movement (t/ha),18.72,9.644,-9.076
+Greenwood,A8,1980-01-28,Burnt,suspended (t/ha),3.73,2.089,-1.641
+Greenwood,A9,1980-01-30,Burnt,runoff (mm),2.55,0,-2.55
+Greenwood,A9,1980-01-30,Burnt,soil movement (t/ha),0.5,0,-0.5
+Greenwood,A9,1980-01-30,Burnt,suspended (t/ha),0.23,0,-0.23
+Greenwood,A10,1980-02-06,Burnt,runoff (mm),29.35,24.02,-5.332
+Greenwood,A10,1980-02-06,Burnt,soil movement (t/ha),30,10.22,-19.78
+Greenwood,A10,1980-02-06,Burnt,suspended (t/ha),3.1,2.215,-0.8853
+Greenwood,A11,1980-11-26,Burnt,runoff (mm),8.37,11.76,3.386
+Greenwood,A11,1980-11-26,Burnt,soil movement (t/ha),8,0.1731,-7.827
+Greenwood,A11,1980-11-26,Burnt,suspended (t/ha),1.17,0.1289,-1.041
+Greenwood,A12,1980-12-06,Burnt,runoff (mm),4.48,0.3843,-4.096
+Greenwood,A12,1980-12-06,Burnt,soil movement (t/ha),6.999,0,-6.999
+Greenwood,A12,1980-12-06,Burnt,suspended (t/ha),0.42,0,-0.42
+Greenwood,A13,1981-01-01,Burnt,runoff (mm),0,2.863,2.863
+Greenwood,A13,1981-01-01,Burnt,soil movement (t/ha),0,1.223,1.223
+Greenwood,A13,1981-01-01,Burnt,suspended (t/ha),0,0.2649,0.2649
+Greenwood,A14,1981-02-06,Burnt,runoff (mm),7.08,16.51,9.426
+Greenwood,A14,1981-02-06,Burnt,soil movement (t/ha),2,6.782,4.782
+Greenwood,A14,1981-02-06,Burnt,suspended (t/ha),0.56,1.469,0.9091
+Greenwood,A15,1981-02-07,Burnt,runoff (mm),110.6,81.56,-29.04
+Greenwood,A15,1981-02-07,Burnt,soil movement (t/ha),74.94,34.83,-40.11
+Greenwood,A15,1981-02-07,Burnt,suspended (t/ha),18.27,7.546,-10.72
+Greenwood,A16,1981-02-09,Burnt,runoff (mm),27.05,11.03,-16.02
+Greenwood,A16,1981-02-09,Burnt,soil movement (t/ha),18.33,4.708,-13.62
+Greenwood,A16,1981-02-09,Burnt,suspended (t/ha),2.58,1.02,-1.56
+Greenwood,A17,1981-04-05,Burnt,runoff (mm),3.86,3.422,-0.4381
+Greenwood,A17,1981-04-05,Burnt,soil movement (t/ha),0.21,1.567,1.357
+Greenwood,A17,1981-04-05,Burnt,suspended (t/ha),0.21,0.3309,0.1209
+Greenwood,A18,1981-04-07,Burnt,runoff (mm),6.61,3.584,-3.026
+Greenwood,A18,1981-04-07,Burnt,soil movement (t/ha),1,1.648,0.6484
+Greenwood,A18,1981-04-07,Burnt,suspended (t/ha),0.21,0.3475,0.1375
+Greenwood,A19,1981-06-02,Burnt,runoff (mm),2.84,6.632,3.792
+Greenwood,A19,1981-06-02,Burnt,soil movement (t/ha),0.1,3.194,3.094
+Greenwood,A19,1981-06-02,Burnt,suspended (t/ha),0.01,0.662,0.652
+Greenwood,A20,1981-12-01,Burnt,runoff (mm),0,0.7864,0.7864
+Greenwood,A21,1981-12-03,Burnt,runoff (mm),0,0.9101,0.9101
+Greenwood,A23,1981-12-21,Burnt,runoff (mm),0,0.6938,0.6938
+Greenwood,A24,1981-12-22,Burnt,runoff (mm),4.3,3.249,-1.051
+Greenwood,A24,1981-12-22,Burnt,soil movement (t/ha),0.17,0.8848,0.7148
+Greenwood,A24,1981-12-22,Burnt,suspended (t/ha),0.17,0.2261,0.05606
+Greenwood,A25,1981-12-25,Burnt,runoff (mm),17.16,9.112,-8.048
+Greenwood,A25,1981-12-25,Burnt,soil movement (t/ha),5,2.883,-2.117
+Greenwood,A25,1981-12-25,Burnt,suspended (t/ha),1.96,0.6971,-1.263
+Greenwood,A26,1982-01-01,Burnt,runoff (mm),0.22,0.001987,-0.218
+Greenwood,A26,1982-01-01,Burnt,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A26,1982-01-01,Burnt,suspended (t/ha),0.002,0,-0.002
+Greenwood,A28,1982-12-02,Burnt,runoff (mm),0.37,8.094,7.724
+Greenwood,A29,1982-12-03,Burnt,runoff (mm),7.59,1.274,-6.316
+Greenwood,A30,1982-12-04,Burnt,runoff (mm),13.01,1.305,-11.71
+Greenwood,A30,1982-12-04,Burnt,soil movement (t/ha),6,0.1445,-5.856
+Greenwood,A30,1982-12-04,Burnt,suspended (t/ha),0.96,0.05134,-0.9087
+Greenwood,A31,1982-12-20,Burnt,runoff (mm),3.25,0.3879,-2.862
+Greenwood,A31,1982-12-20,Burnt,soil movement (t/ha),0.23,0,-0.23
+Greenwood,A31,1982-12-20,Burnt,suspended (t/ha),0.23,0,-0.23
+Greenwood,A32,1983-04-28,Burnt,runoff (mm),0.94,14.63,13.69
+Greenwood,A32,1983-04-28,Burnt,soil movement (t/ha),0.01,7.015,7.005
+Greenwood,A32,1983-04-28,Burnt,suspended (t/ha),0.01,1.456,1.446
+Greenwood,A33,1983-04-29,Burnt,runoff (mm),1.96,0,-1.96
+Greenwood,A33,1983-04-29,Burnt,soil movement (t/ha),0.01,0,-0.01
+Greenwood,A33,1983-04-29,Burnt,suspended (t/ha),0.01,0,-0.01
+Greenwood,A34,1983-05-01,Burnt,runoff (mm),4.43,4.587,0.1573
+Greenwood,A34,1983-05-01,Burnt,soil movement (t/ha),0.03,2.209,2.179
+Greenwood,A34,1983-05-01,Burnt,suspended (t/ha),0.03,0.4579,0.4279
+Greenwood,A35,1983-05-02,Burnt,runoff (mm),13.81,13.24,-0.5747
+Greenwood,A35,1983-05-02,Burnt,soil movement (t/ha),1.726,6.373,4.647
+Greenwood,A35,1983-05-02,Burnt,suspended (t/ha),0.3383,1.321,0.9828
+Greenwood,A36,1983-05-03,Burnt,runoff (mm),23.7,4.741,-18.96
+Greenwood,A36,1983-05-03,Burnt,soil movement (t/ha),2.961,2.283,-0.6781
+Greenwood,A36,1983-05-03,Burnt,suspended (t/ha),0.58,0.4732,-0.1068
+Greenwood,A37,1983-05-28,Burnt,runoff (mm),6.51,14.52,8.007
+Greenwood,A37,1983-05-28,Burnt,soil movement (t/ha),0.8134,6.99,6.177
+Greenwood,A37,1983-05-28,Burnt,suspended (t/ha),0.01,1.449,1.439
+Greenwood,A38,1983-06-21,Burnt,runoff (mm),58.83,39.93,-18.9
+Greenwood,A38,1983-06-21,Burnt,soil movement (t/ha),1.81,13.1,11.29
+Greenwood,A38,1983-06-21,Burnt,suspended (t/ha),0.61,3.126,2.516
+Greenwood,A40,1983-06-26,Burnt,runoff (mm),0.1,0,-0.1
+Greenwood,A40,1983-06-26,Burnt,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A44,1983-11-21,Burnt,runoff (mm),1.1,1.773,0.6731
+Greenwood,A44,1983-11-21,Burnt,soil movement (t/ha),0.1,0.004322,-0.09568
+Greenwood,A45,1983-12-11,Burnt,runoff (mm),1.1,1.593,0.4929
+Greenwood,A45,1983-12-11,Burnt,soil movement (t/ha),0.1,0.2503,0.1503
+Greenwood,A46,1984-03-10,Burnt,runoff (mm),11.21,6.832,-4.378
+Greenwood,A46,1984-03-10,Burnt,soil movement (t/ha),9,2.981,-6.019
+Greenwood,A46,1984-03-10,Burnt,suspended (t/ha),0.86,0.6407,-0.2193
+Greenwood,A47,1984-04-08,Burnt,runoff (mm),27.41,35.31,7.898
+Greenwood,A47,1984-04-08,Burnt,soil movement (t/ha),0.17,16.31,16.14
+Greenwood,A47,1984-04-08,Burnt,suspended (t/ha),0.17,3.433,3.263
+Greenwood,A3,1979-03-16,Incorporated,runoff (mm),0.1,8.213,8.113
+Greenwood,A4,1979-03-17,Incorporated,runoff (mm),0.4,0.02609,-0.3739
+Greenwood,A5,1979-03-20,Incorporated,runoff (mm),2.22,1.361,-0.8592
+Greenwood,A5,1979-03-20,Incorporated,soil movement (t/ha),0.15,0.2153,0.06531
+Greenwood,A5,1979-03-20,Incorporated,suspended (t/ha),0.15,0.06713,-0.08287
+Greenwood,A6,1979-06-21,Incorporated,runoff (mm),0,21.16,21.16
+Greenwood,A6,1979-06-21,Incorporated,soil movement (t/ha),0,6.617,6.617
+Greenwood,A6,1979-06-21,Incorporated,suspended (t/ha),0,1.607,1.607
+Greenwood,A8,1980-01-28,Incorporated,runoff (mm),0,17.83,17.83
+Greenwood,A8,1980-01-28,Incorporated,soil movement (t/ha),0,1.916,1.916
+Greenwood,A8,1980-01-28,Incorporated,suspended (t/ha),0,0.6884,0.6884
+Greenwood,A10,1980-02-06,Incorporated,runoff (mm),21.83,16.91,-4.917
+Greenwood,A10,1980-02-06,Incorporated,soil movement (t/ha),5,1.817,-3.183
+Greenwood,A10,1980-02-06,Incorporated,suspended (t/ha),1.04,0.6529,-0.3871
+Greenwood,A11,1980-11-26,Incorporated,runoff (mm),7.24,10.03,2.786
+Greenwood,A11,1980-11-26,Incorporated,soil movement (t/ha),1,0.0817,-0.9183
+Greenwood,A11,1980-11-26,Incorporated,suspended (t/ha),0.72,0.07558,-0.6444
+Greenwood,A12,1980-12-06,Incorporated,runoff (mm),3.62,0.04167,-3.579
+Greenwood,A12,1980-12-06,Incorporated,soil movement (t/ha),0.2,0,-0.2
+Greenwood,A12,1980-12-06,Incorporated,suspended (t/ha),0.17,0,-0.17
+Greenwood,A13,1981-01-01,Incorporated,runoff (mm),0,1.539,1.539
+Greenwood,A13,1981-01-01,Incorporated,soil movement (t/ha),0,0.1653,0.1653
+Greenwood,A13,1981-01-01,Incorporated,suspended (t/ha),0,0.0594,0.0594
+Greenwood,A14,1981-02-06,Incorporated,runoff (mm),2.09,11.43,9.34
+Greenwood,A14,1981-02-06,Incorporated,soil movement (t/ha),0.05,1.219,1.169
+Greenwood,A14,1981-02-06,Incorporated,suspended (t/ha),0.05,0.438,0.388
+Greenwood,A15,1981-02-07,Incorporated,runoff (mm),103.8,68.99,-34.81
+Greenwood,A15,1981-02-07,Incorporated,soil movement (t/ha),22.97,7.412,-15.55
+Greenwood,A15,1981-02-07,Incorporated,suspended (t/ha),9.18,2.663,-6.517
+Greenwood,A16,1981-02-09,Incorporated,runoff (mm),28.07,7.527,-20.54
+Greenwood,A16,1981-02-09,Incorporated,soil movement (t/ha),6.211,0.8087,-5.402
+Greenwood,A16,1981-02-09,Incorporated,suspended (t/ha),1.08,0.2906,-0.7894
+Greenwood,A17,1981-04-05,Incorporated,runoff (mm),3.83,2.646,-1.184
+Greenwood,A17,1981-04-05,Incorporated,soil movement (t/ha),0.09,0.5782,0.4882
+Greenwood,A17,1981-04-05,Incorporated,suspended (t/ha),0.09,0.1601,0.07012
+Greenwood,A18,1981-04-07,Incorporated,runoff (mm),4.62,3.13,-1.49
+Greenwood,A18,1981-04-07,Incorporated,soil movement (t/ha),0.09,0.7147,0.6247
+Greenwood,A18,1981-04-07,Incorporated,suspended (t/ha),0.09,0.1948,0.1048
+Greenwood,A19,1981-06-02,Incorporated,runoff (mm),1.94,6.107,4.167
+Greenwood,A19,1981-06-02,Incorporated,soil movement (t/ha),0.1,2.608,2.508
+Greenwood,A19,1981-06-02,Incorporated,suspended (t/ha),0.01,0.565,0.555
+Greenwood,A20,1981-12-01,Incorporated,runoff (mm),0,0.2288,0.2288
+Greenwood,A21,1981-12-03,Incorporated,runoff (mm),0,0.3305,0.3305
+Greenwood,A23,1981-12-21,Incorporated,runoff (mm),0,0.1581,0.1581
+Greenwood,A24,1981-12-22,Incorporated,runoff (mm),0,1.813,1.813
+Greenwood,A24,1981-12-22,Incorporated,soil movement (t/ha),0,0.125,0.125
+Greenwood,A24,1981-12-22,Incorporated,suspended (t/ha),0,0.05283,0.05283
+Greenwood,A25,1981-12-25,Incorporated,runoff (mm),6.55,6.128,-0.4223
+Greenwood,A25,1981-12-25,Incorporated,soil movement (t/ha),0.3,0.4705,0.1705
+Greenwood,A25,1981-12-25,Incorporated,suspended (t/ha),0.24,0.1912,-0.04879
+Greenwood,A28,1982-12-02,Incorporated,runoff (mm),0.1,5.544,5.444
+Greenwood,A29,1982-12-03,Incorporated,runoff (mm),7.32,0.5644,-6.756
+Greenwood,A30,1982-12-04,Incorporated,runoff (mm),11.62,0.6866,-10.93
+Greenwood,A30,1982-12-04,Incorporated,soil movement (t/ha),3,0,-3
+Greenwood,A30,1982-12-04,Incorporated,suspended (t/ha),1.01,0,-1.01
+Greenwood,A31,1982-12-20,Incorporated,runoff (mm),1.96,0.02215,-1.938
+Greenwood,A31,1982-12-20,Incorporated,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A31,1982-12-20,Incorporated,suspended (t/ha),0.08,0,-0.08
+Greenwood,A32,1983-04-28,Incorporated,runoff (mm),0.02,13.73,13.71
+Greenwood,A32,1983-04-28,Incorporated,soil movement (t/ha),0.01,4.976,4.966
+Greenwood,A32,1983-04-28,Incorporated,suspended (t/ha),0.01,1.145,1.135
+Greenwood,A33,1983-04-29,Incorporated,runoff (mm),1.53,0,-1.53
+Greenwood,A33,1983-04-29,Incorporated,soil movement (t/ha),0.01,0,-0.01
+Greenwood,A33,1983-04-29,Incorporated,suspended (t/ha),0.01,0,-0.01
+Greenwood,A34,1983-05-01,Incorporated,runoff (mm),2.8,4.587,1.787
+Greenwood,A34,1983-05-01,Incorporated,soil movement (t/ha),0.01,1.744,1.734
+Greenwood,A34,1983-05-01,Incorporated,suspended (t/ha),0.01,0.3943,0.3843
+Greenwood,A35,1983-05-02,Incorporated,runoff (mm),8.01,12.91,4.898
+Greenwood,A35,1983-05-02,Incorporated,soil movement (t/ha),1.089,4.926,3.837
+Greenwood,A35,1983-05-02,Incorporated,suspended (t/ha),0.0417,1.112,1.07
+Greenwood,A36,1983-05-03,Incorporated,runoff (mm),14.72,4.431,-10.29
+Greenwood,A36,1983-05-03,Incorporated,soil movement (t/ha),2.001,1.697,-0.3036
+Greenwood,A36,1983-05-03,Incorporated,suspended (t/ha),0.56,0.3827,-0.1773
+Greenwood,A37,1983-05-28,Incorporated,runoff (mm),8.17,14.52,6.347
+Greenwood,A37,1983-05-28,Incorporated,soil movement (t/ha),1.111,6.108,4.997
+Greenwood,A37,1983-05-28,Incorporated,suspended (t/ha),0.02,1.33,1.31
+Greenwood,A38,1983-06-21,Incorporated,runoff (mm),68.13,39.63,-28.5
+Greenwood,A38,1983-06-21,Incorporated,soil movement (t/ha),1,12.06,11.06
+Greenwood,A38,1983-06-21,Incorporated,suspended (t/ha),0.5999,2.958,2.358
+Greenwood,A40,1983-06-26,Incorporated,runoff (mm),0.1,0,-0.1
+Greenwood,A40,1983-06-26,Incorporated,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A44,1983-11-21,Incorporated,runoff (mm),2.27,1.663,-0.6073
+Greenwood,A44,1983-11-21,Incorporated,soil movement (t/ha),0.1,0.003552,-0.09645
+Greenwood,A45,1983-12-11,Incorporated,runoff (mm),1.34,0.7049,-0.6351
+Greenwood,A45,1983-12-11,Incorporated,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A46,1984-03-10,Incorporated,runoff (mm),8.66,5.027,-3.633
+Greenwood,A46,1984-03-10,Incorporated,soil movement (t/ha),3,0.6682,-2.332
+Greenwood,A47,1984-04-08,Incorporated,runoff (mm),41.74,32.9,-8.838
+Greenwood,A47,1984-04-08,Incorporated,soil movement (t/ha),0.16,7.916,7.756
+Greenwood,A47,1984-04-08,Incorporated,suspended (t/ha),0.16,2.116,1.956
+Greenwood,A3,1979-03-16,Mulch,runoff (mm),0.1,5.66,5.56
+Greenwood,A5,1979-03-20,Mulch,runoff (mm),0.2,0.842,0.642
+Greenwood,A5,1979-03-20,Mulch,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A6,1979-06-21,Mulch,runoff (mm),0,20.14,20.14
+Greenwood,A6,1979-06-21,Mulch,soil movement (t/ha),0,5.025,5.025
+Greenwood,A6,1979-06-21,Mulch,suspended (t/ha),0,1.326,1.326
+Greenwood,A8,1980-01-28,Mulch,runoff (mm),0,13.26,13.26
+Greenwood,A8,1980-01-28,Mulch,soil movement (t/ha),0,0.3583,0.3583
+Greenwood,A8,1980-01-28,Mulch,suspended (t/ha),0,0.2135,0.2135
+Greenwood,A10,1980-02-06,Mulch,runoff (mm),6.7,11.61,4.91
+Greenwood,A10,1980-02-06,Mulch,soil movement (t/ha),0.2,0.3138,0.1138
+Greenwood,A10,1980-02-06,Mulch,suspended (t/ha),0.19,0.187,-0.002973
+Greenwood,A11,1980-11-26,Mulch,runoff (mm),0,8.878,8.878
+Greenwood,A11,1980-11-26,Mulch,soil movement (t/ha),0,0.04849,0.04849
+Greenwood,A11,1980-11-26,Mulch,suspended (t/ha),0,0.05194,0.05194
+Greenwood,A13,1981-01-01,Mulch,runoff (mm),0,0.7356,0.7356
+Greenwood,A14,1981-02-06,Mulch,runoff (mm),0,7.481,7.481
+Greenwood,A14,1981-02-06,Mulch,soil movement (t/ha),0,0.2022,0.2022
+Greenwood,A15,1981-02-07,Mulch,runoff (mm),92.45,57.83,-34.62
+Greenwood,A15,1981-02-07,Mulch,soil movement (t/ha),12.42,1.563,-10.85
+Greenwood,A15,1981-02-07,Mulch,suspended (t/ha),4.76,0.9316,-3.828
+Greenwood,A16,1981-02-09,Mulch,runoff (mm),24.89,5.482,-19.41
+Greenwood,A16,1981-02-09,Mulch,soil movement (t/ha),3.343,0.1482,-3.195
+Greenwood,A16,1981-02-09,Mulch,suspended (t/ha),0.64,0.08831,-0.5517
+Greenwood,A17,1981-04-05,Mulch,runoff (mm),1.01,1.377,0.3667
+Greenwood,A17,1981-04-05,Mulch,soil movement (t/ha),0.01,0.1235,0.1135
+Greenwood,A17,1981-04-05,Mulch,suspended (t/ha),0.01,0.04742,0.03742
+Greenwood,A18,1981-04-07,Mulch,runoff (mm),3.9,1.952,-1.948
+Greenwood,A18,1981-04-07,Mulch,soil movement (t/ha),0.1,0.1794,0.0794
+Greenwood,A18,1981-04-07,Mulch,suspended (t/ha),0.01,0.06825,0.05825
+Greenwood,A19,1981-06-02,Mulch,runoff (mm),1.69,5.474,3.784
+Greenwood,A19,1981-06-02,Mulch,soil movement (t/ha),0.1,1.839,1.739
+Greenwood,A19,1981-06-02,Mulch,suspended (t/ha),0.01,0.435,0.425
+Greenwood,A20,1981-12-01,Mulch,runoff (mm),0,0.03717,0.03717
+Greenwood,A21,1981-12-03,Mulch,runoff (mm),0,0.1038,0.1038
+Greenwood,A23,1981-12-21,Mulch,runoff (mm),0,0.005524,0.005524
+Greenwood,A24,1981-12-22,Mulch,runoff (mm),0,1.023,1.023
+Greenwood,A24,1981-12-22,Mulch,soil movement (t/ha),0,0.02268,0.02268
+Greenwood,A24,1981-12-22,Mulch,suspended (t/ha),0,0.01453,0.01453
+Greenwood,A25,1981-12-25,Mulch,runoff (mm),5.37,4.272,-1.098
+Greenwood,A25,1981-12-25,Mulch,soil movement (t/ha),0.2,0.1012,-0.0988
+Greenwood,A25,1981-12-25,Mulch,suspended (t/ha),0.16,0.0633,-0.0967
+Greenwood,A27,1982-10-14,Mulch,runoff (mm),0.1,0,-0.1
+Greenwood,A27,1982-10-14,Mulch,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A28,1982-12-02,Mulch,runoff (mm),0,3.935,3.935
+Greenwood,A28,1982-12-02,Mulch,soil movement (t/ha),0,0.0562,0.0562
+Greenwood,A28,1982-12-02,Mulch,suspended (t/ha),0,0.04232,0.04232
+Greenwood,A29,1982-12-03,Mulch,runoff (mm),1.96,0.2288,-1.731
+Greenwood,A30,1982-12-04,Mulch,runoff (mm),10.92,0.3259,-10.59
+Greenwood,A30,1982-12-04,Mulch,soil movement (t/ha),1,0,-1
+Greenwood,A30,1982-12-04,Mulch,suspended (t/ha),0.86,0,-0.86
+Greenwood,A31,1982-12-20,Mulch,runoff (mm),1.86,0,-1.86
+Greenwood,A31,1982-12-20,Mulch,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A31,1982-12-20,Mulch,suspended (t/ha),0.1,0,-0.1
+Greenwood,A32,1983-04-28,Mulch,runoff (mm),0.82,10.45,9.625
+Greenwood,A32,1983-04-28,Mulch,soil movement (t/ha),0.01,1.235,1.225
+Greenwood,A32,1983-04-28,Mulch,suspended (t/ha),0.01,0.4285,0.4185
+Greenwood,A33,1983-04-29,Mulch,runoff (mm),1.02,0,-1.02
+Greenwood,A33,1983-04-29,Mulch,soil movement (t/ha),0.01,0,-0.01
+Greenwood,A33,1983-04-29,Mulch,suspended (t/ha),0.01,0,-0.01
+Greenwood,A34,1983-05-01,Mulch,runoff (mm),3.64,2.825,-0.8149
+Greenwood,A34,1983-05-01,Mulch,soil movement (t/ha),0.03,0.3533,0.3233
+Greenwood,A34,1983-05-01,Mulch,suspended (t/ha),0.03,0.1201,0.09007
+Greenwood,A35,1983-05-02,Mulch,runoff (mm),13.24,10.06,-3.177
+Greenwood,A35,1983-05-02,Mulch,soil movement (t/ha),1.538,1.299,-0.2387
+Greenwood,A35,1983-05-02,Mulch,suspended (t/ha),0,0.4364,0.4364
+Greenwood,A36,1983-05-03,Mulch,runoff (mm),19.38,2.426,-16.95
+Greenwood,A36,1983-05-03,Mulch,soil movement (t/ha),2.251,0.3233,-1.928
+Greenwood,A36,1983-05-03,Mulch,suspended (t/ha),0.04,0.1073,0.06735
+Greenwood,A37,1983-05-28,Mulch,runoff (mm),11.72,12.54,0.8191
+Greenwood,A37,1983-05-28,Mulch,soil movement (t/ha),1.361,3.708,2.347
+Greenwood,A37,1983-05-28,Mulch,suspended (t/ha),0.01,0.9192,0.9092
+Greenwood,A38,1983-06-21,Mulch,runoff (mm),66.52,36.78,-29.74
+Greenwood,A38,1983-06-21,Mulch,soil movement (t/ha),0.7799,8.945,8.165
+Greenwood,A38,1983-06-21,Mulch,suspended (t/ha),0.66,2.382,1.722
+Greenwood,A40,1983-06-26,Mulch,runoff (mm),0.1,0,-0.1
+Greenwood,A40,1983-06-26,Mulch,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A44,1983-11-21,Mulch,runoff (mm),1.33,1.61,0.2795
+Greenwood,A44,1983-11-21,Mulch,soil movement (t/ha),0.1,0.003339,-0.09666
+Greenwood,A45,1983-12-11,Mulch,runoff (mm),1.11,0.3083,-0.8017
+Greenwood,A45,1983-12-11,Mulch,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A46,1984-03-10,Mulch,runoff (mm),0.1,3.877,3.777
+Greenwood,A47,1984-04-08,Mulch,runoff (mm),34.26,26.23,-8.031
+Greenwood,A47,1984-04-08,Mulch,soil movement (t/ha),0.06,2.481,2.421
+Greenwood,A47,1984-04-08,Mulch,suspended (t/ha),0.06,0.934,0.874
+Greenwood,A11,1980-11-26,Zero till,runoff (mm),1.03,15.24,14.21
+Greenwood,A11,1980-11-26,Zero till,soil movement (t/ha),0.1,0.07344,-0.02656
+Greenwood,A11,1980-11-26,Zero till,suspended (t/ha),0.05,0.08237,0.03237
+Greenwood,A12,1980-12-06,Zero till,runoff (mm),0.68,0.325,-0.355
+Greenwood,A12,1980-12-06,Zero till,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A12,1980-12-06,Zero till,suspended (t/ha),0.02,0,-0.02
+Greenwood,A13,1981-01-01,Zero till,runoff (mm),0.7,2.12,1.42
+Greenwood,A13,1981-01-01,Zero till,soil movement (t/ha),0.01,0.03998,0.02998
+Greenwood,A13,1981-01-01,Zero till,suspended (t/ha),0.01,0.02719,0.01719
+Greenwood,A14,1981-02-06,Zero till,runoff (mm),5.09,14.28,9.194
+Greenwood,A14,1981-02-06,Zero till,soil movement (t/ha),0.1,0.4912,0.3912
+Greenwood,A15,1981-02-07,Zero till,runoff (mm),96.17,81.71,-14.46
+Greenwood,A15,1981-02-07,Zero till,soil movement (t/ha),6.41,2.894,-3.516
+Greenwood,A15,1981-02-07,Zero till,suspended (t/ha),5.67,1.562,-4.108
+Greenwood,A16,1981-02-09,Zero till,runoff (mm),24.9,10.77,-14.13
+Greenwood,A16,1981-02-09,Zero till,soil movement (t/ha),1.66,0.3845,-1.276
+Greenwood,A16,1981-02-09,Zero till,suspended (t/ha),0.87,0.2069,-0.6631
+Greenwood,A17,1981-04-05,Zero till,runoff (mm),5.21,3.422,-1.788
+Greenwood,A17,1981-04-05,Zero till,soil movement (t/ha),0.23,0.1326,-0.09743
+Greenwood,A17,1981-04-05,Zero till,suspended (t/ha),0.23,0.06924,-0.1608
+Greenwood,A18,1981-04-07,Zero till,runoff (mm),4.97,3.92,-1.05
+Greenwood,A18,1981-04-07,Zero till,soil movement (t/ha),1,0.1519,-0.8481
+Greenwood,A18,1981-04-07,Zero till,suspended (t/ha),0.23,0.07932,-0.1507
+Greenwood,A19,1981-06-02,Zero till,runoff (mm),6.83,8.546,1.716
+Greenwood,A19,1981-06-02,Zero till,soil movement (t/ha),0.2,1.035,0.8353
+Greenwood,A19,1981-06-02,Zero till,suspended (t/ha),0.15,0.356,0.206
+Greenwood,A20,1981-12-01,Zero till,runoff (mm),0,0.9161,0.9161
+Greenwood,A21,1981-12-03,Zero till,runoff (mm),0,1.011,1.011
+Greenwood,A21,1981-12-03,Zero till,soil movement (t/ha),0,0.01288,0.01288
+Greenwood,A21,1981-12-03,Zero till,suspended (t/ha),0,0.01011,0.01011
+Greenwood,A23,1981-12-21,Zero till,runoff (mm),0,0.4353,0.4353
+Greenwood,A24,1981-12-22,Zero till,runoff (mm),0.09,2.551,2.461
+Greenwood,A25,1981-12-25,Zero till,runoff (mm),12.13,8.057,-4.073
+Greenwood,A25,1981-12-25,Zero till,soil movement (t/ha),0.2,0.1397,-0.06031
+Greenwood,A25,1981-12-25,Zero till,suspended (t/ha),0.15,0.09797,-0.05203
+Greenwood,A27,1982-10-14,Zero till,runoff (mm),0,0.238,0.238
+Greenwood,A28,1982-12-02,Zero till,runoff (mm),0,8.244,8.244
+Greenwood,A28,1982-12-02,Zero till,soil movement (t/ha),0,0.1036,0.1036
+Greenwood,A28,1982-12-02,Zero till,suspended (t/ha),0,0.08176,0.08176
+Greenwood,A29,1982-12-03,Zero till,runoff (mm),0,1.391,1.391
+Greenwood,A29,1982-12-03,Zero till,soil movement (t/ha),0,0.01773,0.01773
+Greenwood,A29,1982-12-03,Zero till,suspended (t/ha),0,0.01392,0.01392
+Greenwood,A30,1982-12-04,Zero till,runoff (mm),0.8,1.437,0.6365
+Greenwood,A31,1982-12-20,Zero till,runoff (mm),0,0.1391,0.1391
+Greenwood,A32,1983-04-28,Zero till,runoff (mm),4.91,13.44,8.532
+Greenwood,A32,1983-04-28,Zero till,soil movement (t/ha),0.04,0.5208,0.4808
+Greenwood,A32,1983-04-28,Zero till,suspended (t/ha),0.04,0.272,0.232
+Greenwood,A33,1983-04-29,Zero till,runoff (mm),2.24,0,-2.24
+Greenwood,A33,1983-04-29,Zero till,soil movement (t/ha),0.02,0,-0.02
+Greenwood,A33,1983-04-29,Zero till,suspended (t/ha),0.02,0,-0.02
+Greenwood,A34,1983-05-01,Zero till,runoff (mm),2.79,4.424,1.634
+Greenwood,A34,1983-05-01,Zero till,soil movement (t/ha),0.02,0.1776,0.1576
+Greenwood,A34,1983-05-01,Zero till,suspended (t/ha),0.02,0.09155,0.07155
+Greenwood,A35,1983-05-02,Zero till,runoff (mm),9.48,12.28,2.798
+Greenwood,A35,1983-05-02,Zero till,soil movement (t/ha),0.0819,0.5108,0.4289
+Greenwood,A35,1983-05-02,Zero till,suspended (t/ha),0.07,0.2599,0.1899
+Greenwood,A36,1983-05-03,Zero till,runoff (mm),15.45,4.903,-10.55
+Greenwood,A36,1983-05-03,Zero till,soil movement (t/ha),0.17,0.2114,0.04139
+Greenwood,A36,1983-05-03,Zero till,suspended (t/ha),0.17,0.1062,-0.06384
+Greenwood,A37,1983-05-28,Zero till,runoff (mm),13.25,17.56,4.31
+Greenwood,A37,1983-05-28,Zero till,soil movement (t/ha),0.1145,1.845,1.73
+Greenwood,A37,1983-05-28,Zero till,suspended (t/ha),0.01,0.6683,0.6583
+Greenwood,A38,1983-06-21,Zero till,runoff (mm),70.9,49.39,-21.51
+Greenwood,A38,1983-06-21,Zero till,soil movement (t/ha),2.09,4.742,2.652
+Greenwood,A38,1983-06-21,Zero till,suspended (t/ha),0.9802,1.776,0.7954
+Greenwood,A40,1983-06-26,Zero till,runoff (mm),0.1,0,-0.1
+Greenwood,A40,1983-06-26,Zero till,soil movement (t/ha),0.1,0,-0.1
+Greenwood,A42,1983-11-04,Zero till,runoff (mm),0,0.0609,0.0609
+Greenwood,A43,1983-11-17,Zero till,runoff (mm),0,0.09839,0.09839
+Greenwood,A44,1983-11-21,Zero till,runoff (mm),1.25,3.936,2.687
+Greenwood,A44,1983-11-21,Zero till,soil movement (t/ha),0.1,0.007477,-0.09252
+Greenwood,A45,1983-12-11,Zero till,runoff (mm),4.48,1.806,-2.674
+Greenwood,A45,1983-12-11,Zero till,soil movement (t/ha),0.1,0.02575,-0.07425
+Greenwood,A45,1983-12-11,Zero till,suspended (t/ha),0.04,0.0194,-0.0206
+Greenwood,A46,1984-03-10,Zero till,runoff (mm),6.94,7.838,0.8982
+Greenwood,A46,1984-03-10,Zero till,soil movement (t/ha),0.3,0.3037,0.003673
+Greenwood,A46,1984-03-10,Zero till,suspended (t/ha),0.18,0.1586,-0.0214
+Greenwood,A47,1984-04-08,Zero till,runoff (mm),40.36,35.26,-5.097
+Greenwood,A47,1984-04-08,Zero till,soil movement (t/ha),0.17,1.366,1.196
+Greenwood,A47,1984-04-08,Zero till,suspended (t/ha),0.17,0.7135,0.5435
+Wallumbilla,R1,1983-05-04,Tilled,runoff (mm),28.01,32.09,4.08
+Wallumbilla,R1,1983-05-04,Tilled,soil movement (t/ha),3.2,7.346,4.146
+Wallumbilla,R1,1983-05-04,Tilled,suspended (t/ha),0.85,3.595,2.745
+Wallumbilla,R2,1983-05-24,Tilled,runoff (mm),20.15,8.001,-12.15
+Wallumbilla,R2,1983-05-24,Tilled,soil movement (t/ha),6.036,2.231,-3.805
+Wallumbilla,R2,1983-05-24,Tilled,suspended (t/ha),1.41,1.016,-0.3944
+Wallumbilla,R3,1983-05-29,Tilled,runoff (mm),35.37,14.22,-21.15
+Wallumbilla,R3,1983-05-29,Tilled,soil movement (t/ha),10.59,4.014,-6.576
+Wallumbilla,R3,1983-05-29,Tilled,suspended (t/ha),2.27,1.819,-0.4509
+Wallumbilla,R4,1983-06-22,Tilled,runoff (mm),45.43,22.3,-23.13
+Wallumbilla,R4,1983-06-22,Tilled,soil movement (t/ha),5.67,3.697,-1.973
+Wallumbilla,R4,1983-06-22,Tilled,suspended (t/ha),4.47,2.036,-2.434
+Wallumbilla,R5,1983-11-21,Tilled,runoff (mm),0,0.08738,0.08738
+Wallumbilla,R6,1983-11-29,Tilled,runoff (mm),14.5,4.755,-9.745
+Wallumbilla,R7,1983-12-30,Tilled,runoff (mm),19,12.57,-6.43
+Wallumbilla,R8,1984-01-02,Tilled,runoff (mm),23.14,14.54,-8.604
+Wallumbilla,R8,1984-01-02,Tilled,soil movement (t/ha),0.78,1.102,0.3224
+Wallumbilla,R8,1984-01-02,Tilled,suspended (t/ha),0.78,0.8089,0.02887
+Wallumbilla,R9,1984-01-31,Tilled,runoff (mm),32.61,26.19,-6.424
+Wallumbilla,R9,1984-01-31,Tilled,soil movement (t/ha),6.5,2.502,-3.998
+Wallumbilla,R9,1984-01-31,Tilled,suspended (t/ha),1.5,1.687,0.1867
+Wallumbilla,R10,1984-07-16,Tilled,runoff (mm),11.19,2.39,-8.8
+Wallumbilla,R10,1984-07-16,Tilled,soil movement (t/ha),0.58,0.1244,-0.4556
+Wallumbilla,R10,1984-07-16,Tilled,suspended (t/ha),0.58,0.1048,-0.4752
+Wallumbilla,R11,1984-07-24,Tilled,runoff (mm),1.78,0.8949,-0.8851
+Wallumbilla,R11,1984-07-24,Tilled,soil movement (t/ha),0.0463,0,-0.0463
+Wallumbilla,R12,1984-07-25,Tilled,runoff (mm),4.68,1.592,-3.088
+Wallumbilla,R12,1984-07-25,Tilled,soil movement (t/ha),0.1218,0.04941,-0.07239
+Wallumbilla,R13,1984-07-26,Tilled,runoff (mm),14.52,18.61,4.087
+Wallumbilla,R13,1984-07-26,Tilled,soil movement (t/ha),0.3779,0.5452,0.1673
+Wallumbilla,R13/R14,1984-07-27,Tilled,runoff (mm),8.469,9.371,0.9016
+Wallumbilla,R13/R14,1984-07-27,Tilled,soil movement (t/ha),0.2204,0.2592,0.03881
+Wallumbilla,R15,1984-07-28,Tilled,runoff (mm),32.37,37.35,4.978
+Wallumbilla,R15,1984-07-28,Tilled,soil movement (t/ha),1.49,0.9754,-0.5146
+Wallumbilla,R16,1984-12-13,Tilled,runoff (mm),0,0.3318,0.3318
+Wallumbilla,R17,1984-12-16,Tilled,runoff (mm),0,3.919,3.919
+Wallumbilla,R18,1984-12-20,Tilled,runoff (mm),6,10.78,4.778
+Wallumbilla,R18,1984-12-20,Tilled,soil movement (t/ha),0.3,0.5925,0.2925
+Wallumbilla,R18,1984-12-20,Tilled,suspended (t/ha),0.1722,0.4891,0.3169
+Wallumbilla,R19,1984-12-29,Tilled,runoff (mm),0,1.756,1.756
+Wallumbilla,R19,1984-12-29,Tilled,soil movement (t/ha),0.165,0.128,-0.03696
+Wallumbilla,R19,1984-12-29,Tilled,suspended (t/ha),0.165,0.09531,-0.06969
+Wallumbilla,R20,1984-12-31,Tilled,runoff (mm),10,0.7903,-9.21
+Wallumbilla,R20,1984-12-31,Tilled,soil movement (t/ha),0.16,0,-0.16
+Wallumbilla,R21,1985-01-10,Tilled,runoff (mm),5,4.764,-0.2363
+Wallumbilla,R21,1985-01-10,Tilled,soil movement (t/ha),0.3,0.3852,0.08516
+Wallumbilla,R22,1985-07-09,Tilled,runoff (mm),0.89,5.507,4.617
+Wallumbilla,R22,1985-07-09,Tilled,soil movement (t/ha),0.025,0.4541,0.4291
+Wallumbilla,R22,1985-07-09,Tilled,suspended (t/ha),0.025,0.3231,0.2981
+Wallumbilla,R23,1986-02-13,Tilled,runoff (mm),0.03355,6.45,6.416
+Wallumbilla,R23,1986-02-13,Tilled,soil movement (t/ha),0.0008387,0.7927,0.7918
+Wallumbilla,R23/R24,1986-02-14,Tilled,runoff (mm),5.431,1.416,-4.015
+Wallumbilla,R23/R24,1986-02-14,Tilled,soil movement (t/ha),0.6592,0.1774,-0.4818
+Wallumbilla,R25,1986-11-14,Tilled,runoff (mm),0.25,0.5993,0.3493
+Wallumbilla,R25,1986-11-14,Tilled,soil movement (t/ha),0.1,0,-0.1
+Wallumbilla,R26,1986-11-19,Tilled,runoff (mm),0.215,0.03084,-0.1842
+Wallumbilla,R26,1986-11-19,Tilled,soil movement (t/ha),0.1,0,-0.1
+Wallumbilla,R27,1987-01-08,Tilled,runoff (mm),0,0.2625,0.2625
+Wallumbilla,R29,1987-01-29,Tilled,runoff (mm),1.04,0,-1.04
+Wallumbilla,R29,1987-01-29,Tilled,soil movement (t/ha),0.1,0,-0.1
+Wallumbilla,R32,1988-01-05,Tilled,runoff (mm),2.795,3.737,0.9424
+Wallumbilla,R32,1988-01-05,Tilled,soil movement (t/ha),1.805,0.2903,-1.515
+Wallumbilla,R33,1988-01-23,Tilled,runoff (mm),19.26,4.124,-15.14
+Wallumbilla,R33,1988-01-23,Tilled,soil movement (t/ha),3.585,0.37,-3.215
+Wallumbilla,R33,1988-01-23,Tilled,suspended (t/ha),3.585,0.2552,-3.33
+Wallumbilla,R34,1988-01-25,Tilled,runoff (mm),9.82,2.38,-7.44
+Wallumbilla,R34,1988-01-25,Tilled,soil movement (t/ha),1.065,0.217,-0.848
+Wallumbilla,R34,1988-01-25,Tilled,suspended (t/ha),0.9815,0.1488,-0.8327
+Wallumbilla,R35,1988-02-09,Tilled,runoff (mm),4.475,0,-4.475
+Wallumbilla,R35,1988-02-09,Tilled,soil movement (t/ha),0.5,0,-0.5
+Wallumbilla,R35,1988-02-09,Tilled,suspended (t/ha),0.427,0,-0.427
+Wallumbilla,R36,1988-02-15,Tilled,runoff (mm),27.52,14.95,-12.57
+Wallumbilla,R36,1988-02-15,Tilled,soil movement (t/ha),3.99,1.91,-2.08
+Wallumbilla,R36,1988-02-15,Tilled,suspended (t/ha),3.99,1.157,-2.833
+Wallumbilla,R37,1988-03-03,Tilled,runoff (mm),0.14,1.104,0.9641
+Wallumbilla,R37,1988-03-03,Tilled,soil movement (t/ha),0.1,0.1812,0.08121
+Wallumbilla,R38,1988-03-05,Tilled,runoff (mm),0.98,3.294,2.314
+Wallumbilla,R38,1988-03-05,Tilled,soil movement (t/ha),0.1,0.5406,0.4406
+Wallumbilla,R39,1988-04-08,Tilled,runoff (mm),10.93,7.893,-3.037
+Wallumbilla,R39,1988-04-08,Tilled,soil movement (t/ha),1.442,1.328,-0.1139
+Wallumbilla,R39,1988-04-08,Tilled,suspended (t/ha),1.39,0.7108,-0.6792
+Wallumbilla,R40,1988-04-09,Tilled,runoff (mm),8.59,0.1048,-8.485
+Wallumbilla,R40,1988-04-09,Tilled,soil movement (t/ha),2,0,-2
+Wallumbilla,R40,1988-04-09,Tilled,suspended (t/ha),1.155,0,-1.155
+Wallumbilla,R41,1989-01-25,Tilled,runoff (mm),0,1.649,1.649
+Wallumbilla,R41,1989-01-25,Tilled,soil movement (t/ha),0.1,0.1503,0.05028
+Wallumbilla,R42,1989-04-01,Tilled,runoff (mm),0,9.153,9.153
+Wallumbilla,R43,1989-04-22,Tilled,runoff (mm),0.07,5.688,5.618
+Wallumbilla,R44,1989-04-26,Tilled,runoff (mm),11.26,20.13,8.872
+Wallumbilla,R44,1989-04-26,Tilled,soil movement (t/ha),0.3171,4.265,3.948
+Wallumbilla,R44,1989-04-26,Tilled,suspended (t/ha),0.3171,2.147,1.83
+Wallumbilla,R44/R45,1989-04-27,Tilled,runoff (mm),4.602,0.0001664,-4.602
+Wallumbilla,R44/R45,1989-04-27,Tilled,soil movement (t/ha),0.5529,0,-0.5529
+Wallumbilla,R44/R45,1989-04-27,Tilled,suspended (t/ha),0.1279,0,-0.1279
+Wallumbilla,R46,1989-06-07,Tilled,runoff (mm),4.225,3.704,-0.5209
+Wallumbilla,R46,1989-06-07,Tilled,soil movement (t/ha),0.1,0.7833,0.6833
+Wallumbilla,R47,1989-10-27,Tilled,runoff (mm),12.02,0.312,-11.71
+Wallumbilla,R48,1989-11-06,Tilled,runoff (mm),17.8,4.398,-13.4
+Wallumbilla,R48,1989-11-06,Tilled,soil movement (t/ha),0.34,0.05889,-0.2811
+Wallumbilla,R48,1989-11-06,Tilled,suspended (t/ha),0.46,0.0816,-0.3784
+Wallumbilla,R49,1989-11-07,Tilled,runoff (mm),27.63,7.545,-20.09
+Wallumbilla,R49,1989-11-07,Tilled,soil movement (t/ha),0.5151,0.1042,-0.4109
+Wallumbilla,R49,1989-11-07,Tilled,suspended (t/ha),0.7264,0.1428,-0.5836
+Wallumbilla,R49/R50,1989-11-08,Tilled,runoff (mm),4.64,0,-4.64
+Wallumbilla,R49/R50,1989-11-08,Tilled,soil movement (t/ha),0.1016,0,-0.1016
+Wallumbilla,R49/R50,1989-11-08,Tilled,suspended (t/ha),0.1186,0,-0.1186
+Wallumbilla,R51,1990-04-20,Tilled,runoff (mm),3.996,13.57,9.574
+Wallumbilla,R51,1990-04-20,Tilled,soil movement (t/ha),0.07627,2.71,2.634
+Wallumbilla,R51,1990-04-20,Tilled,suspended (t/ha),0.07627,1.394,1.318
+Wallumbilla,R51/R52,1990-04-21,Tilled,runoff (mm),4.431,2.274,-2.157
+Wallumbilla,R51/R52,1990-04-21,Tilled,soil movement (t/ha),0.2037,0.4586,0.2549
+Wallumbilla,R51/R52,1990-04-21,Tilled,suspended (t/ha),0.0834,0.2351,0.1517
+Wallumbilla,R53,1990-04-22,Tilled,runoff (mm),5.21,2.722,-2.488
+Wallumbilla,R53,1990-04-22,Tilled,soil movement (t/ha),0.5667,0.5545,-0.01216
+Wallumbilla,R53,1990-04-22,Tilled,suspended (t/ha),0.1,0.2832,0.1832
+Wallumbilla,R54,1991-05-23,Tilled,runoff (mm),3.563,2.879,-0.6844
+Wallumbilla,R54,1991-05-23,Tilled,soil movement (t/ha),0.1,0.7495,0.6495
+Wallumbilla,R55,1992-01-02,Tilled,runoff (mm),15.93,13.91,-2.024
+Wallumbilla,R55,1992-01-02,Tilled,soil movement (t/ha),3.007,1.055,-1.952
+Wallumbilla,R55,1992-01-02,Tilled,suspended (t/ha),1.375,0.7738,-0.6012
+Wallumbilla,R56,1992-01-09,Tilled,runoff (mm),16.84,3.786,-13.05
+Wallumbilla,R56,1992-01-09,Tilled,soil movement (t/ha),3.393,0.3037,-3.089
+Wallumbilla,R56,1992-01-09,Tilled,suspended (t/ha),1.388,0.2183,-1.17
+Wallumbilla,R57,1993-12-09,Tilled,runoff (mm),3.295,5.125,1.83
+Wallumbilla,R57,1993-12-09,Tilled,soil movement (t/ha),0.195,0.1913,-0.003729
+Wallumbilla,R57,1993-12-09,Tilled,suspended (t/ha),0.095,0.182,0.08701
+Wallumbilla,R58,1993-12-10,Tilled,runoff (mm),9.68,4.387,-5.293
+Wallumbilla,R58,1993-12-10,Tilled,soil movement (t/ha),0.43,0.1707,-0.2593
+Wallumbilla,R58,1993-12-10,Tilled,suspended (t/ha),0.33,0.16,-0.17
+Wallumbilla,R59,1994-02-05,Tilled,runoff (mm),12.26,12.92,0.6594
+Wallumbilla,R59,1994-02-05,Tilled,soil movement (t/ha),0.685,1.339,0.6542
+Wallumbilla,R59,1994-02-05,Tilled,suspended (t/ha),0.585,0.8762,0.2912
+Wallumbilla,R60,1994-03-10,Tilled,runoff (mm),51.5,47.35,-4.148
+Wallumbilla,R60,1994-03-10,Tilled,soil movement (t/ha),3.804,7.77,3.966
+Wallumbilla,R60,1994-03-10,Tilled,suspended (t/ha),2.47,4.296,1.826
+Wallumbilla,R61,1994-03-11,Tilled,runoff (mm),12.9,3.989,-8.911
+Wallumbilla,R61,1994-03-11,Tilled,soil movement (t/ha),0.9456,0.6547,-0.2909
+Wallumbilla,R61,1994-03-11,Tilled,suspended (t/ha),0.62,0.362,-0.258
+Wallumbilla,R62,1995-02-16,Tilled,runoff (mm),31.26,20.54,-10.72
+Wallumbilla,R62,1995-02-16,Tilled,soil movement (t/ha),6.05,2.634,-3.416
+Wallumbilla,R62,1995-02-16,Tilled,suspended (t/ha),5.05,1.585,-3.465
+Wallumbilla,R63,1995-02-20,Tilled,runoff (mm),5.705,0,-5.705
+Wallumbilla,R63,1995-02-20,Tilled,soil movement (t/ha),0.93,0,-0.93
+Wallumbilla,R63,1995-02-20,Tilled,suspended (t/ha),0.91,0,-0.91
+Wallumbilla,R64,1995-11-19,Tilled,runoff (mm),8.7,6.672,-2.028
+Wallumbilla,R65,1995-11-20,Tilled,runoff (mm),6.3,0,-6.3
+Wallumbilla,R66,1995-11-21,Tilled,runoff (mm),7.3,0,-7.3
+Wallumbilla,R67,1996-01-05,Tilled,runoff (mm),10,15.08,5.085
+Wallumbilla,R68,1996-01-11,Tilled,runoff (mm),0,52.75,52.75
+Wallumbilla,R69,1996-05-03,Tilled,runoff (mm),3.8,39.22,35.42
+Wallumbilla,R1,1983-05-04,Min till,runoff (mm),26.21,27.86,1.651
+Wallumbilla,R1,1983-05-04,Min till,soil movement (t/ha),0.665,4.12,3.455
+Wallumbilla,R1,1983-05-04,Min till,suspended (t/ha),0.49,2.366,1.876
+Wallumbilla,R2,1983-05-24,Min till,runoff (mm),19.04,8.001,-11.04
+Wallumbilla,R2,1983-05-24,Min till,soil movement (t/ha),3.554,2.185,-1.369
+Wallumbilla,R2,1983-05-24,Min till,suspended (t/ha),2.01,1.002,-1.008
+Wallumbilla,R3,1983-05-29,Min till,runoff (mm),27.76,13.57,-14.19
+Wallumbilla,R3,1983-05-29,Min till,soil movement (t/ha),5.186,2.793,-2.393
+Wallumbilla,R3,1983-05-29,Min till,suspended (t/ha),1.68,1.421,-0.2592
+Wallumbilla,R4,1983-06-22,Min till,runoff (mm),41.32,22.99,-18.33
+Wallumbilla,R4,1983-06-22,Min till,soil movement (t/ha),1.915,2.922,1.007
+Wallumbilla,R4,1983-06-22,Min till,suspended (t/ha),1.07,1.774,0.7041
+Wallumbilla,R5,1983-11-21,Min till,runoff (mm),0.61,0.02357,-0.5864
+Wallumbilla,R5,1983-11-21,Min till,soil movement (t/ha),0.02,0,-0.02
+Wallumbilla,R5,1983-11-21,Min till,suspended (t/ha),0.02,0,-0.02
+Wallumbilla,R6,1983-11-29,Min till,runoff (mm),14.5,4.128,-10.37
+Wallumbilla,R6,1983-11-29,Min till,soil movement (t/ha),0.22,0.06067,-0.1593
+Wallumbilla,R6,1983-11-29,Min till,suspended (t/ha),0.22,0.08053,-0.1395
+Wallumbilla,R7,1983-12-30,Min till,runoff (mm),19,10.43,-8.567
+Wallumbilla,R7,1983-12-30,Min till,soil movement (t/ha),2.538,0.3121,-2.226
+Wallumbilla,R7,1983-12-30,Min till,suspended (t/ha),2.538,0.3221,-2.216
+Wallumbilla,R8,1984-01-02,Min till,runoff (mm),23.49,12.47,-11.02
+Wallumbilla,R8,1984-01-02,Min till,soil movement (t/ha),0.6502,0.3885,-0.2617
+Wallumbilla,R8,1984-01-02,Min till,suspended (t/ha),0.6502,0.395,-0.2552
+Wallumbilla,R9,1984-01-31,Min till,runoff (mm),27.96,29.06,1.104
+Wallumbilla,R9,1984-01-31,Min till,soil movement (t/ha),2,1.522,-0.4775
+Wallumbilla,R9,1984-01-31,Min till,suspended (t/ha),1.215,1.279,0.06438
+Wallumbilla,R10,1984-07-16,Min till,runoff (mm),10.66,2.5,-8.16
+Wallumbilla,R10,1984-07-16,Min till,soil movement (t/ha),0.2951,0.1104,-0.1847
+Wallumbilla,R10,1984-07-16,Min till,suspended (t/ha),0.3,0.09877,-0.2012
+Wallumbilla,R11,1984-07-24,Min till,runoff (mm),1.875,1.478,-0.3967
+Wallumbilla,R11,1984-07-24,Min till,soil movement (t/ha),0.02975,0.04199,0.01224
+Wallumbilla,R12,1984-07-25,Min till,runoff (mm),8.225,2.614,-5.611
+Wallumbilla,R12,1984-07-25,Min till,soil movement (t/ha),0.1649,0.07027,-0.09463
+Wallumbilla,R13,1984-07-26,Min till,runoff (mm),18.67,24.59,5.915
+Wallumbilla,R13,1984-07-26,Min till,soil movement (t/ha),0.3597,0.6254,0.2657
+Wallumbilla,R13/R14,1984-07-27,Min till,runoff (mm),12.51,9.407,-3.103
+Wallumbilla,R13/R14,1984-07-27,Min till,soil movement (t/ha),0.2487,0.2265,-0.02225
+Wallumbilla,R15,1984-07-28,Min till,runoff (mm),30.67,37.39,6.721
+Wallumbilla,R15,1984-07-28,Min till,soil movement (t/ha),1.248,0.8518,-0.3962
+Wallumbilla,R16,1984-12-13,Min till,runoff (mm),0.2,0.1204,-0.0796
+Wallumbilla,R17,1984-12-16,Min till,runoff (mm),0.04,2.949,2.909
+Wallumbilla,R18,1984-12-20,Min till,runoff (mm),9.45,9.126,-0.3237
+Wallumbilla,R18,1984-12-20,Min till,soil movement (t/ha),0.16,0.2237,0.06369
+Wallumbilla,R18,1984-12-20,Min till,suspended (t/ha),0.16,0.2483,0.08834
+Wallumbilla,R19,1984-12-29,Min till,runoff (mm),3.45,0.8617,-2.588
+Wallumbilla,R19,1984-12-29,Min till,soil movement (t/ha),0.06,0,-0.06
+Wallumbilla,R19,1984-12-29,Min till,suspended (t/ha),0.06,0,-0.06
+Wallumbilla,R20,1984-12-31,Min till,runoff (mm),10.54,0.241,-10.3
+Wallumbilla,R21,1985-01-10,Min till,runoff (mm),3.66,3.164,-0.4959
+Wallumbilla,R21,1985-01-10,Min till,soil movement (t/ha),0.45,0.1138,-0.3362
+Wallumbilla,R22,1985-07-09,Min till,runoff (mm),1.14,4.944,3.804
+Wallumbilla,R22,1985-07-09,Min till,soil movement (t/ha),0.041,0.3394,0.2984
+Wallumbilla,R22,1985-07-09,Min till,suspended (t/ha),0.041,0.2583,0.2173
+Wallumbilla,R23,1986-02-13,Min till,runoff (mm),0.03571,4.637,4.601
+Wallumbilla,R23,1986-02-13,Min till,soil movement (t/ha),0.0004762,0.2434,0.2429
+Wallumbilla,R23/R24,1986-02-14,Min till,runoff (mm),7.044,0.8847,-6.159
+Wallumbilla,R23/R24,1986-02-14,Min till,soil movement (t/ha),0.1095,0,-0.1095
+Wallumbilla,R25,1986-11-14,Min till,runoff (mm),0.105,0.3925,0.2875
+Wallumbilla,R25,1986-11-14,Min till,soil movement (t/ha),0.1,0,-0.1
+Wallumbilla,R26,1986-11-19,Min till,runoff (mm),0.455,0.0009063,-0.4541
+Wallumbilla,R26,1986-11-19,Min till,soil movement (t/ha),0.1,0,-0.1
+Wallumbilla,R27,1987-01-08,Min till,runoff (mm),0,0.09185,0.09185
+Wallumbilla,R29,1987-01-29,Min till,runoff (mm),0.83,0,-0.83
+Wallumbilla,R29,1987-01-29,Min till,soil movement (t/ha),0.1,0,-0.1
+Wallumbilla,R32,1988-01-05,Min till,runoff (mm),2.6,2.584,-0.01561
+Wallumbilla,R32,1988-01-05,Min till,soil movement (t/ha),1.71,0.08495,-1.625
+Wallumbilla,R32,1988-01-05,Min till,suspended (t/ha),0.52,0.08469,-0.4353
+Wallumbilla,R33,1988-01-23,Min till,runoff (mm),15.47,3.179,-12.29
+Wallumbilla,R33,1988-01-23,Min till,soil movement (t/ha),2.645,0.1445,-2.501
+Wallumbilla,R33,1988-01-23,Min till,suspended (t/ha),2.645,0.1279,-2.517
+Wallumbilla,R34,1988-01-25,Min till,runoff (mm),8.725,1.841,-6.884
+Wallumbilla,R34,1988-01-25,Min till,soil movement (t/ha),0.915,0.08676,-0.8282
+Wallumbilla,R34,1988-01-25,Min till,suspended (t/ha),0.9,0.0758,-0.8242
+Wallumbilla,R35,1988-02-09,Min till,runoff (mm),4.585,0,-4.585
+Wallumbilla,R35,1988-02-09,Min till,soil movement (t/ha),0.504,0,-0.504
+Wallumbilla,R35,1988-02-09,Min till,suspended (t/ha),0.479,0,-0.479
+Wallumbilla,R36,1988-02-15,Min till,runoff (mm),27.02,12.63,-14.39
+Wallumbilla,R36,1988-02-15,Min till,soil movement (t/ha),2.914,0.6631,-2.251
+Wallumbilla,R36,1988-02-15,Min till,suspended (t/ha),2.914,0.5568,-2.357
+Wallumbilla,R37,1988-03-03,Min till,runoff (mm),0.295,0.778,0.483
+Wallumbilla,R37,1988-03-03,Min till,soil movement (t/ha),0.1,0,-0.1
+Wallumbilla,R38,1988-03-05,Min till,runoff (mm),1.385,3.004,1.619
+Wallumbilla,R38,1988-03-05,Min till,soil movement (t/ha),0.1,0.1577,0.05766
+Wallumbilla,R39,1988-04-08,Min till,runoff (mm),10.55,5.522,-5.028
+Wallumbilla,R39,1988-04-08,Min till,soil movement (t/ha),1.185,0.374,-0.811
+Wallumbilla,R39,1988-04-08,Min till,suspended (t/ha),1.185,0.2839,-0.9011
+Wallumbilla,R40,1988-04-09,Min till,runoff (mm),8.33,0.08415,-8.246
+Wallumbilla,R40,1988-04-09,Min till,soil movement (t/ha),1.725,0,-1.725
+Wallumbilla,R40,1988-04-09,Min till,suspended (t/ha),0.9115,0,-0.9115
+Wallumbilla,R41,1989-01-25,Min till,runoff (mm),0.06,1.052,0.9923
+Wallumbilla,R41,1989-01-25,Min till,soil movement (t/ha),0.1,0.04958,-0.05042
+Wallumbilla,R42,1989-04-01,Min till,runoff (mm),4.39,6.931,2.541
+Wallumbilla,R42,1989-04-01,Min till,soil movement (t/ha),0.3,0.3751,0.07511
+Wallumbilla,R42,1989-04-01,Min till,suspended (t/ha),0.17,0.3115,0.1415
+Wallumbilla,R43,1989-04-22,Min till,runoff (mm),3.775,4.74,0.9651
+Wallumbilla,R44,1989-04-26,Min till,runoff (mm),19.73,19.33,-0.4024
+Wallumbilla,R44,1989-04-26,Min till,soil movement (t/ha),0.9429,2.245,1.302
+Wallumbilla,R44,1989-04-26,Min till,suspended (t/ha),0.9429,1.409,0.4658
+Wallumbilla,R44/R45,1989-04-27,Min till,runoff (mm),6.669,0,-6.669
+Wallumbilla,R44/R45,1989-04-27,Min till,soil movement (t/ha),1.307,0,-1.307
+Wallumbilla,R44/R45,1989-04-27,Min till,suspended (t/ha),0.3171,0,-0.3171
+Wallumbilla,R55,1992-01-02,Min till,runoff (mm),21.77,11.03,-10.74
+Wallumbilla,R55,1992-01-02,Min till,soil movement (t/ha),1.45,0.3437,-1.106
+Wallumbilla,R55,1992-01-02,Min till,suspended (t/ha),1.45,0.3495,-1.101
+Wallumbilla,R56,1992-01-09,Min till,runoff (mm),13.63,2.194,-11.44
+Wallumbilla,R64,1995-11-19,Min till,runoff (mm),3.095,5.532,2.437
+Wallumbilla,R65,1995-11-20,Min till,runoff (mm),6.905,0,-6.905
+Wallumbilla,R66,1995-11-21,Min till,runoff (mm),5,0,-5
+Wallumbilla,R67,1996-01-05,Min till,runoff (mm),11.7,12.33,0.6348
+Wallumbilla,R68,1996-01-11,Min till,runoff (mm),4.6,50.56,45.96
+Wallumbilla,R69,1996-05-03,Min till,runoff (mm),2.3,40.99,38.69

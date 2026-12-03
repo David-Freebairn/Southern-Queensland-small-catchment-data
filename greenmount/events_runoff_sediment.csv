@@ -1,264 +1,380 @@
-date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha
-1976-04-25,Burnt,0,0,0,0
-1976-10-26,Burnt,52,2.5,1,0
-1976-10-31,Burnt,72.8,5.2,1,0
-1976-11-09,Burnt,29.7,0.3,,
-1977-05-14,Burnt,35.9,2,1,0
-1977-05-15,Burnt,16.7,1.9,,
-1978-03-28,Burnt,24.9,0.2,,
-1978-12-23,Burnt,53.5,0.4,0.1,0
-1978-12-29,Burnt,36.6,6.9,4.4,0.4
-1979-03-03,Burnt,57.7,1,,
-1979-03-04,Burnt,16.5,4,1.2,0
-1979-03-15,Burnt,68.2,15.3,29.4,3.3
-1979-06-21,Burnt,5.1,0.5,,
-1980-01-27,Burnt,51.2,16.7,20.6,2.1
-1980-01-28,Burnt,5.3,0.6,0,0
-1980-02-05,Burnt,95.5,45.4,98.8,8.2
-1981-02-05,Burnt,85.9,25.6,35.4,3.3
-1981-02-06,Burnt,27,9.5,,
-1981-02-07,Burnt,87.2,79.2,51,7
-1981-02-09,Burnt,14.6,3.3,0.1,0
-1981-04-01,Burnt,53.5,2.5,0,0
-1981-04-04,Burnt,26.7,7.4,5,0.2
-1981-04-05,Burnt,1.7,0.3,,
-1981-04-07,Burnt,11.2,1,0.1,0.1
-1981-12-03,Burnt,69.6,28.9,2,1.3
-1981-12-20,Burnt,28.4,1,0,0
-1981-12-23,Burnt,27.8,4.4,1,0.1
-1982-02-24,Burnt,53.9,2.3,0,
-1982-02-25,Burnt,7,0.7,,
-1982-03-01,Burnt,13.4,4.4,0.2,0.1
-1982-03-04,Burnt,24.2,10.7,5.1,0.4
-1982-03-06,Burnt,27.2,13.5,0.1,
-1982-03-07,Burnt,9,6.5,0,
-1982-03-10,Burnt,29.6,6.3,11,0
-1982-03-11,Burnt,3.3,1.1,,
-1982-04-27,Burnt,25.4,4.8,10.6,0
-1983-05-01,Burnt,55,14.8,0.4,0.4
-1983-05-02,Burnt,70.8,58,57.3,7.4
-1983-05-03,Burnt,0,0.3,,
-1983-05-27,Burnt,51.9,7,0.5,0
-1983-06-21,Burnt,76.5,47.4,10.4,1.1
-1983-06-22,Burnt,17.6,25.2,,
-1984-03-09,Burnt,27.6,6.1,16.1,1.5
-1984-04-07,Burnt,52.7,3.3,,
-1984-04-08,Burnt,51.2,39.6,3.7,0.4
-1984-07-25,Burnt,10.8,0,,
-1984-07-26,Burnt,39.7,16.3,0,0
-1984-07-27,Burnt,0.9,5.7,,
-1984-12-18,Burnt,32.9,4,4.3,0.1
-1986-01-07,Burnt,0,9.4,,
-1986-01-24,Burnt,62.5,2.4,0.5,0
-1986-02-07,Burnt,40,9.4,13.3,2.4
-1986-02-24,Burnt,26.1,6.6,3.5,0.5
-1987-01-19,Burnt,24.2,4.2,5.2,0.8
-1987-12-01,Burnt,26.6,12.9,6.7,1.7
-1987-12-10,Burnt,25.8,6.6,2.6,1.1
-1988-01-19,Burnt,39.5,0.5,1,0
-1988-02-12,Burnt,67.6,11.7,0.5,0.5
-1988-02-13,Burnt,19.3,6.8,10.4,0.4
-1988-03-31,Burnt,111.7,76.8,50.7,7
-1988-04-03,Burnt,90.3,65.6,51,6
-1988-04-04,Burnt,10.8,3.7,0,
-1988-04-05,Burnt,27.5,12.3,,
-1988-04-06,Burnt,6.1,0.3,0,
-1988-04-07,Burnt,5.4,,0,
-1988-04-10,Burnt,19.4,42,17,2.3
-1988-06-04,Burnt,2,0.2,1,0.2
-1988-06-05,Burnt,0,0.8,,
-1990-01-15,Burnt,54.1,8.1,6.8,1.8
-1990-04-20,Burnt,42.5,1.4,1,0.1
-1990-05-22,Burnt,41.7,6.9,2.5,0.5
-1990-05-27,Burnt,21.9,6.7,0.5,0
-1993-09-17,Burnt,0,0,0,0
-1976-04-25,Incorporated,0,0,0,0
-1976-10-26,Incorporated,52,0.2,0.1,0
-1976-10-31,Incorporated,72.8,14.9,16,0
-1976-11-09,Incorporated,29.7,1.3,0,
-1976-11-10,Incorporated,10.9,0.4,0,
-1976-11-14,Incorporated,25,5.1,4,0
-1976-11-21,Incorporated,18.2,0,0,
-1977-01-16,Incorporated,62.9,12.4,1.5,0
-1977-05-14,Incorporated,35.9,0.5,0,
-1978-03-28,Incorporated,24.9,0,0,
-1978-07-02,Incorporated,29.2,0.6,0,
-1978-07-09,Incorporated,20,0.1,0,
-1978-09-06,Incorporated,20.1,3.1,0,
-1978-12-23,Incorporated,53.5,0,0,
-1978-12-29,Incorporated,36.6,0.7,0.1,0.03
-1979-03-04,Incorporated,16.5,0.1,0,
-1979-03-15,Incorporated,68.2,7.9,6.8,0.5
-1979-06-20,Incorporated,53.6,0.1,0,
-1979-12-21,Incorporated,36.5,0,0,
-1980-01-27,Incorporated,51.2,0,0,
-1980-01-28,Incorporated,5.3,0,0,
-1980-02-05,Incorporated,95.5,35,4.9,1.7
-1981-02-05,Incorporated,85.9,23.8,36.1,2.7
-1981-02-06,Incorporated,27,71.6,18.7,4.7
-1981-02-09,Incorporated,14.6,3.5,0.1,0
-1981-04-01,Incorporated,53.5,4.9,0.1,0.1
-1981-04-04,Incorporated,26.7,7.9,10.4,0.4
-1981-04-07,Incorporated,11.2,2.9,0.1,0.1
-1981-09-20,Incorporated,37.9,0,0,
-1981-11-03,Incorporated,9.9,0,0,
-1981-12-02,Incorporated,30.2,0,0,
-1981-12-03,Incorporated,69.6,14.5,0.9,0.1
-1981-12-20,Incorporated,28.4,0,0,
-1981-12-23,Incorporated,27.8,3.2,0,0
-1982-02-01,Incorporated,23.8,0,0,
-1982-02-24,Incorporated,53.9,0,0,
-1982-02-27,Incorporated,11.3,0,0,
-1982-02-28,Incorporated,9.9,0,0,
-1982-03-01,Incorporated,13.4,0.1,0.1,0
-1982-03-04,Incorporated,24.2,7.2,0.1,0.1
-1982-03-05,Incorporated,2,0.1,0,
-1982-03-06,Incorporated,27.2,10,0,
-1982-03-07,Incorporated,9,2.3,0,
-1982-03-10,Incorporated,29.6,4.5,0,
-1982-04-27,Incorporated,25.4,2.2,5.2,0
-1982-10-31,Incorporated,22.2,0,0,
-1983-05-01,Incorporated,55,6.2,0.1,0.1
-1983-05-02,Incorporated,70.8,57.9,27.4,2.4
-1983-05-27,Incorporated,51.9,6.4,0.1,0
-1983-06-21,Incorporated,76.5,53.2,1.5,0.1
-1984-02-15,Incorporated,17.9,0,0,
-1984-03-09,Incorporated,27.6,0.1,0.3,0
-1984-04-07,Incorporated,52.7,28.5,0.1,0.1
-1984-04-21,Incorporated,6.5,0,0,
-1984-07-25,Incorporated,10.8,16.9,0,0
-1986-11-12,Incorporated,48.6,0,0,
-1987-01-19,Incorporated,24.2,0.58,0.56,0.1
-1987-12-01,Incorporated,26.6,10,1,0.2
-1987-12-10,Incorporated,25.8,2,0.5,
-1988-01-19,Incorporated,39.5,0.01,0.01,
-1988-02-12,Incorporated,67.6,15.32,2.1,0.4
-1988-02-13,Incorporated,19.3,3.01,,
-1988-03-31,Incorporated,111.7,71.8,9.5,1.4
-1988-04-03,Incorporated,90.3,69.72,24,3.4
-1988-04-04,Incorporated,10.8,17,,
-1988-04-06,Incorporated,6.1,2.5,,
-1988-04-07,Incorporated,5.4,0.48,,
-1988-04-10,Incorporated,19.4,37,10,0.75
-1988-04-12,Incorporated,10.3,0.175,0.1,
-1988-06-04,Incorporated,2,4,0.01,
-1989-01-07,Incorporated,28.9,0.2,0.5,0
-1989-04-25,Incorporated,42.7,10,0.1,
-1990-01-15,Incorporated,54.1,1.7,0,
-1990-04-20,Incorporated,42.5,12.4,0.1,0.1
-1990-05-22,Incorporated,41.7,25,1.7,0.7
-1990-05-27,Incorporated,21.9,8.4,0.1,0
-1991-02-07,Incorporated,90.4,27,0.5,
-1993-09-17,Incorporated,0,0,0,0
-1978-09-06,Mulch,20.1,0.1,0,
-1978-12-23,Mulch,53.5,0,0,
-1978-12-29,Mulch,36.6,0.73,0,
-1979-03-04,Mulch,16.5,0.1,0,
-1979-03-15,Mulch,68.2,4.59,1,0.0996489
-1979-06-20,Mulch,53.6,0.1,0,
-1979-12-21,Mulch,36.5,0,0,
-1980-01-27,Mulch,51.2,0,0,
-1980-01-28,Mulch,5.3,0,0,
-1980-02-05,Mulch,95.5,30.3,1.85,0.606
-1981-02-05,Mulch,85.9,5.61,0.74,0.0777546
-1981-02-06,Mulch,27,45.36,11.12,2.12421
-1981-02-09,Mulch,14.6,0.49,0.1,0
-1981-04-01,Mulch,53.5,5.54,0.02,0.0170632
-1981-04-04,Mulch,26.7,7.99,0.1,0.0376329
-1981-04-07,Mulch,11.2,1.49,0.01,0.0050511
-1981-09-20,Mulch,37.9,0,0,
-1981-11-03,Mulch,9.9,0,0,
-1981-12-02,Mulch,30.2,0,0,
-1981-12-03,Mulch,69.6,29.07,2.02,1.28286
-1981-12-20,Mulch,28.4,0,0,
-1981-12-23,Mulch,27.8,0.1,0,
-1982-02-01,Mulch,23.8,0,0,
-1982-02-24,Mulch,53.9,3.47,0,
-1982-02-27,Mulch,11.3,0.1,0,
-1982-02-28,Mulch,9.9,0.1,0,
-1982-03-01,Mulch,13.4,0.1,0.1,0.00406
-1982-03-04,Mulch,24.2,6.28,0.24,0.254968
-1982-03-05,Mulch,2,0.1,0,
-1982-03-06,Mulch,27.2,9.7,0,
-1982-03-07,Mulch,9,2.27,0,
-1982-03-10,Mulch,29.6,8.53,0,
-1982-04-27,Mulch,25.4,0.1,0,
-1982-10-31,Mulch,22.2,0,0,
-1983-05-01,Mulch,55,6.52,0.037,0.03586
-1983-05-02,Mulch,70.8,50.47,11.68,1.69832
-1983-05-27,Mulch,51.9,7.42,0.05,0.0432586
-1983-06-21,Mulch,76.5,68.04,2.62,0.523908
-1984-02-15,Mulch,17.9,0,0,
-1984-03-09,Mulch,27.6,0.2,0.22,0.04055
-1984-04-07,Mulch,52.7,36.61,0.16,0.0640675
-1984-04-21,Mulch,6.5,0,0,
-1984-07-25,Mulch,10.8,27.8,0.001,0.01807
-1986-11-12,Mulch,48.6,0,0,
-1987-01-19,Mulch,24.2,0,0,
-1987-12-01,Mulch,26.6,5.895,0.48,0.127527
-1987-12-10,Mulch,25.8,0,0,
-1988-01-19,Mulch,39.5,0,0,
-1988-02-12,Mulch,67.6,12.595,0.375,0.392237
-1988-02-13,Mulch,19.3,3.375,2.1,0.109776
-1988-03-31,Mulch,111.7,40.8995,10.7,0.831766
-1988-04-03,Mulch,90.3,67.375,24,0
-1988-04-04,Mulch,10.8,17.565,0,
-1988-04-06,Mulch,6.1,2.44,0,
-1988-04-07,Mulch,5.4,0.475,0,
-1988-04-10,Mulch,19.4,37.215,10.035,0.842161
-1988-04-12,Mulch,10.3,0.175,0,
-1988-06-04,Mulch,2,2.505,0,
-1989-01-07,Mulch,28.9,0,0,
-1989-03-28,Mulch,12.5,0.1,0,
-1989-04-25,Mulch,42.7,7.945,0.27,0.0821935
-1990-01-15,Mulch,54.1,0.69,0,
-1990-04-20,Mulch,42.5,7.69,0.06,0.13073
-1990-05-22,Mulch,41.7,15.23,1.2,0.699057
-1990-05-27,Mulch,21.9,10,0,
-1979-12-21,Zero till,36.5,0,0,
-1980-01-27,Zero till,51.2,0,0,
-1980-01-28,Zero till,5.3,0,0,
-1980-02-05,Zero till,95.5,21.13,1,0
-1981-02-05,Zero till,85.9,12.11,1,0.115651
-1981-02-06,Zero till,27,60.43,2.86,0.320279
-1981-02-09,Zero till,14.6,0.78,0.1,0
-1981-04-01,Zero till,53.5,13.86,0.09,0.0821898
-1981-04-04,Zero till,26.7,10.35,0.1,0.065619
-1981-04-07,Zero till,11.2,1.78,0.01,0.0133678
-1981-09-20,Zero till,37.9,0,0,
-1981-11-03,Zero till,9.9,0,0,
-1981-12-02,Zero till,30.2,0,0,
-1981-12-03,Zero till,69.6,32.05,1.05,0.276912
-1981-12-20,Zero till,28.4,2.78,0.01,0.0121486
-1981-12-23,Zero till,27.8,3.15,0.02,0.0215775
-1982-02-01,Zero till,23.8,0,0,
-1982-02-24,Zero till,53.9,10.86,0,
-1982-02-27,Zero till,11.3,0,0,
-1982-02-28,Zero till,9.9,0.1,0,
-1982-03-01,Zero till,13.4,0.1,0.05,0.000277
-1982-03-04,Zero till,24.2,7.12,0.02,0.0197224
-1982-03-05,Zero till,2,0.1,0,
-1982-03-06,Zero till,27.2,12.24,0,
-1982-03-07,Zero till,9,3.02,0,
-1982-03-10,Zero till,29.6,6.54,0,
-1982-04-27,Zero till,25.4,0.1,0,
-1982-10-31,Zero till,22.2,0,0,
-1983-05-01,Zero till,55,12.235,0.055,0.106444
-1983-05-02,Zero till,70.8,52.93,4.49,1.00038
-1983-05-27,Zero till,51.9,13.82,0.05,0.064263
-1983-06-21,Zero till,76.5,65.03,1.8,0.500731
-1984-02-15,Zero till,17.9,2.31,0.04,0.0459228
-1984-03-09,Zero till,27.6,4.34,0.59,0.14539
-1984-04-07,Zero till,52.7,41.32,0.03,0.024792
-1984-04-21,Zero till,6.5,1.18,0.01,0.0015694
-1984-07-25,Zero till,10.8,20,0.002,0.03
-1986-11-12,Zero till,48.6,0,0,
-1987-01-19,Zero till,24.2,0,0,
-1989-01-07,Zero till,28.9,0.51,0.55,0.128092
-1989-03-28,Zero till,12.5,0.39,0,
-1989-04-25,Zero till,42.7,12.22,0.02,0.020774
-1990-01-15,Zero till,54.1,4.27,1,0.055937
-1990-04-20,Zero till,42.5,19.43,0.9,0.773314
-1990-05-22,Zero till,41.7,16.53,1,0.967005
-1990-05-27,Zero till,21.9,8.49,0,
-1991-02-07,Zero till,90.4,27.57,0.5,0
+date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,event_code,n_bays,source
+1976-10-26,Burnt,52,2.58,1,,G1,1,event sheet
+1976-10-26,Incorporated,52,0.22,0.1,,G1,1,event sheet
+1976-10-31,Burnt,72.8,5.23,1,,G2,1,event sheet
+1976-10-31,Incorporated,72.8,14.6,16,,G2,1,event sheet
+1976-11-09,Burnt,29.7,0.25,,,G3,1,event sheet
+1976-11-09,Incorporated,29.7,0.8871,,,G3,1,event sheet
+1976-11-10,Burnt,10.9,0,,,G4,1,event sheet
+1976-11-10,Incorporated,10.9,0.6729,,,G3+G4,1,event sheet
+1976-11-14,Burnt,25,0.71,,,G5,1,event sheet; days from hydrograph
+1976-11-14,Incorporated,25,5.04,3.5,3.5,G5,1,event sheet; days from hydrograph
+1976-11-21,Burnt,18.2,0,,,G6,1,event sheet
+1976-11-21,Incorporated,18.2,0,,,G6,1,event sheet
+1977-01-16,Incorporated,62.9,12.37,1.5,,G7,1,event sheet; days from hydrograph
+1977-05-14,Burnt,35.9,2.71,0.6825,,G8,1,event sheet
+1977-05-14,Incorporated,35.9,0.3071,,,G8,1,event sheet
+1977-05-15,Burnt,16.7,1.26,0.3175,,G8,1,event sheet
+1977-05-15,Incorporated,16.7,0.1429,,,G8,1,event sheet
+1978-03-28,Burnt,24.9,0.18,,,G9,1,event sheet
+1978-03-28,Incorporated,24.9,0,,,G9,1,event sheet
+1978-07-02,Burnt,29.2,0,,,G10,1,event sheet
+1978-07-02,Incorporated,29.2,0.57,,,G10,1,event sheet
+1978-07-09,Burnt,20,0,,,G11,1,event sheet
+1978-07-09,Incorporated,20,0.1,,,G11,1,event sheet
+1978-09-06,Burnt,20.1,0.1,,,G12,1,event sheet
+1978-09-06,Incorporated,20.1,2.96,,,G12,1,event sheet
+1978-12-23,Burnt,53.5,0.42,0.05,0.05,G13,1,event sheet
+1978-12-23,Incorporated,53.5,0,,,G13,1,event sheet
+1978-12-23,Mulch,53.5,0,,,G13,1,event sheet
+1978-12-23,Summer crop,53.5,0,,,G13,1,event sheet
+1978-12-29,Burnt,36.6,6.87,4,0.41,G14,1,event sheet; days from hydrograph
+1978-12-29,Incorporated,36.6,0.7,0.1,0.03,G14,1,event sheet; days from hydrograph
+1978-12-29,Mulch,36.6,0.69,0.1,0.01,G14,1,event sheet; days from hydrograph
+1978-12-29,Summer crop,36.6,1.86,0.1,0.05,G14,1,event sheet; days from hydrograph
+1979-03-03,Burnt,57.7,1,,,,,package only
+1979-03-04,Burnt,16.5,3.95,1.2,,G15,1,event sheet
+1979-03-04,Incorporated,16.5,0.1,0.1,,G15,1,event sheet
+1979-03-04,Mulch,16.5,0.1,0.1,,G15,1,event sheet
+1979-03-04,Summer crop,16.5,0,0.1,,G15,1,event sheet
+1979-03-15,Burnt,68.2,15.28,25.35,3.237,G16,1,event sheet; days from hydrograph
+1979-03-15,Incorporated,68.2,7.74,6,0.5168,G16,1,event sheet; days from hydrograph
+1979-03-15,Mulch,68.2,4.42,1,0.096,G16,1,event sheet; days from hydrograph
+1979-03-15,Summer crop,68.2,2.39,0.1,,G16,1,event sheet; days from hydrograph
+1979-03-15,Zero till,68.2,,0.1,,G16,1,event sheet
+1979-06-20,Burnt,53.6,0.4109,,,G17,1,event sheet
+1979-06-20,Incorporated,53.6,0.09131,,,G17,1,event sheet
+1979-06-20,Mulch,53.6,0.09131,,,G17,1,event sheet
+1979-06-20,Summer crop,53.6,0,,,G17,1,event sheet
+1979-06-21,Burnt,5.1,0.0391,,,G17,1,event sheet
+1979-06-21,Incorporated,5.1,0.008688,,,G17,1,event sheet
+1979-06-21,Mulch,5.1,0.008688,,,G17,1,event sheet
+1979-06-21,Summer crop,5.1,0,,,G17,1,event sheet
+1979-12-21,Burnt,36.5,0.1,4.6,,G18,1,event sheet
+1979-12-21,Incorporated,36.5,,,,G18,1,event sheet
+1979-12-21,Mulch,36.5,,,,G18,1,event sheet
+1979-12-21,Summer crop,36.5,,,,G18,1,event sheet
+1979-12-21,Zero till,36.5,,,,G18,1,event sheet
+1980-01-27,Burnt,51.2,16.75,20,2.08,G19,1,event sheet
+1980-01-27,Incorporated,51.2,0,,,G19,1,event sheet
+1980-01-27,Mulch,51.2,0,,,G19,1,event sheet
+1980-01-27,Summer crop,51.2,0,,,G19,1,event sheet
+1980-01-27,Zero till,51.2,0,,,G19,1,event sheet
+1980-01-28,Burnt,5.3,0.58,0.02,0.02,G20,1,event sheet
+1980-01-28,Incorporated,5.3,0,,,G20,1,event sheet
+1980-01-28,Mulch,5.3,0,,,G20,1,event sheet
+1980-01-28,Summer crop,5.3,0,,,G20,1,event sheet
+1980-01-28,Zero till,5.3,0,,,G20,1,event sheet
+1980-02-05,Burnt,95.5,45.44,100,8.179,G21,1,event sheet; days from hydrograph
+1980-02-05,Incorporated,95.5,34.89,5,1.85,G21,1,event sheet; days from hydrograph
+1980-02-05,Mulch,95.5,29.93,2,0.5986,G21,1,event sheet; days from hydrograph
+1980-02-05,Summer crop,95.5,13.84,1,0.28,G21,1,event sheet; days from hydrograph
+1980-02-05,Zero till,95.5,20.83,1,,G21,1,event sheet; days from hydrograph
+1981-02-05,Burnt,85.9,25.55,36,3.4,G22,1,event sheet; days from hydrograph
+1981-02-05,Incorporated,85.9,23.51,35.88,2.685,G22,1,event sheet; days from hydrograph
+1981-02-05,Mulch,85.9,4.53,0.06279,0.06279,G22,1,event sheet; days from hydrograph
+1981-02-05,Summer crop,85.9,0.08,0.8,0.8,G22,1,event sheet; days from hydrograph
+1981-02-05,Zero till,85.9,11.85,0.1193,0.1193,G22,1,event sheet; days from hydrograph
+1981-02-06,Burnt,27,9.539,5.373,0.7513,G23,1,event sheet; days from hydrograph
+1981-02-06,Incorporated,27,6.81,2.014,0.4517,G22+G23,1,event sheet; days from hydrograph
+1981-02-06,Mulch,27,2.04,0.3204,0.06995,G22+G23,1,event sheet; days from hydrograph
+1981-02-06,Zero till,27,1.18,0.05604,0.007345,G22+G23,1,event sheet; days from hydrograph
+1981-02-07,Burnt,87.2,79.21,44.62,6.239,G23,1,event sheet; days from hydrograph
+1981-02-07,Incorporated,87.2,64.43,18.11,4.237,G23,1,event sheet; days from hydrograph
+1981-02-07,Mulch,87.2,43.91,10.79,2.061,G23,1,event sheet; days from hydrograph
+1981-02-07,Summer crop,87.2,55.22,17,1.6,G23,1,event sheet; days from hydrograph
+1981-02-07,Zero till,87.2,59.07,2.945,0.3534,G23,1,event sheet; days from hydrograph
+1981-02-09,Burnt,14.6,3.32,0.1,,G24,1,event sheet; days from hydrograph
+1981-02-09,Incorporated,14.6,3.41,0.1,,G24,1,event sheet; days from hydrograph
+1981-02-09,Mulch,14.6,0.44,0.01,,G24,1,event sheet; days from hydrograph
+1981-02-09,Summer crop,14.6,1.09,,,G24,1,event sheet; days from hydrograph
+1981-02-09,Zero till,14.6,0.8,,,G24,1,event sheet; days from hydrograph
+1981-04-01,Burnt,53.5,2.46,0.02,0.02,G25,1,event sheet
+1981-04-01,Incorporated,53.5,4.42,0.11,0.11,G25,1,event sheet
+1981-04-01,Mulch,53.5,5.02,0.02,0.02,G25,1,event sheet
+1981-04-01,Summer crop,53.5,3.44,0.02,0.02,G25,1,event sheet
+1981-04-01,Zero till,53.5,13.31,0.1,0.09,G25,1,event sheet
+1981-04-04,Burnt,26.7,7.41,4.787,0.1723,G26,1,event sheet; days from hydrograph
+1981-04-04,Incorporated,26.7,7.55,9.987,0.4095,G26,1,event sheet; days from hydrograph
+1981-04-04,Mulch,26.7,7.48,0.09934,0.03973,G26,1,event sheet; days from hydrograph
+1981-04-04,Summer crop,26.7,6.84,0.1,0.09,G26,1,event sheet; days from hydrograph
+1981-04-04,Zero till,26.7,10.14,0.1,0.07,G26,1,event sheet; days from hydrograph
+1981-04-05,Burnt,1.7,0.6296,0.2129,0.007665,G26,1,package only
+1981-04-05,Incorporated,1.7,0.01,0.01323,0.0005423,G26,1,event sheet; days from hydrograph
+1981-04-05,Mulch,1.7,0.05,0.000664,0.0002656,G26,1,event sheet; days from hydrograph
+1981-04-07,Burnt,11.2,1.57,0.1,0.1,G27,1,event sheet; days from hydrograph
+1981-04-07,Incorporated,11.2,2.71,0.14,0.14,G27,1,event sheet; days from hydrograph
+1981-04-07,Mulch,11.2,1.35,0.0046,0.0046,G27,1,event sheet; days from hydrograph
+1981-04-07,Summer crop,11.2,0.63,,,G27,1,event sheet; days from hydrograph
+1981-04-07,Zero till,11.2,1.64,0.1,0.01,G27,1,event sheet; days from hydrograph
+1981-09-20,Burnt,37.9,,,,G28,1,event sheet
+1981-09-20,Incorporated,37.9,,,,G28,1,event sheet
+1981-09-20,Mulch,37.9,,,,G28,1,event sheet
+1981-09-20,Summer crop,37.9,10.21,16.5,3.93,G28,1,event sheet
+1981-09-20,Zero till,37.9,,,,G28,1,event sheet
+1981-11-03,Burnt,9.9,,,,G29,1,event sheet
+1981-11-03,Incorporated,9.9,,,,G29,1,event sheet
+1981-11-03,Mulch,9.9,,,,G29,1,event sheet
+1981-11-03,Summer crop,9.9,2.06,,,G29,1,event sheet
+1981-11-03,Zero till,9.9,,,,G29,1,event sheet
+1981-12-03,Burnt,69.6,28.87,2,1.27,G30+G31,1,event sheet
+1981-12-03,Incorporated,69.6,23.15,1,0.18,G30+G31,1,event sheet
+1981-12-03,Mulch,69.6,14.2,1,0.14,G30+G31,1,event sheet
+1981-12-03,Summer crop,69.6,48.27,80,6.7,G30+G31,1,event sheet
+1981-12-03,Zero till,69.6,32.06,1,0.3,G30+G31,1,event sheet
+1981-12-20,Burnt,28.4,1.03,0.03,0.03,G32,1,event sheet; days from hydrograph
+1981-12-20,Summer crop,28.4,2.71,3.2,0.39,G32,1,event sheet; days from hydrograph
+1981-12-20,Zero till,28.4,2.59,0.01,0.01,G32,1,event sheet; days from hydrograph
+1981-12-23,Burnt,27.8,4.43,0.11,0.11,G33,1,event sheet; days from hydrograph
+1981-12-23,Incorporated,27.8,3.2,0.03,0.03,G33,1,event sheet; days from hydrograph
+1981-12-23,Mulch,27.8,0.1,,,G33,1,event sheet
+1981-12-23,Summer crop,27.8,4.53,4,0.45,G33,1,event sheet; days from hydrograph
+1981-12-23,Zero till,27.8,2.99,0.02,0.02,G33,1,event sheet; days from hydrograph
+1982-02-01,Burnt,23.8,,0.4,,G34,1,event sheet
+1982-02-01,Incorporated,23.8,,,,G34,1,event sheet
+1982-02-01,Mulch,23.8,,,,G34,1,event sheet
+1982-02-01,Summer crop,23.8,0.08,,,G34,1,event sheet
+1982-02-01,Zero till,23.8,,,,G34,1,event sheet
+1982-02-24,Burnt,53.9,2.249,,,G35,1,event sheet; days from hydrograph
+1982-02-24,Mulch,53.9,2.91,,,G35,1,event sheet; days from hydrograph
+1982-02-24,Zero till,53.9,10.51,0.009804,,G35,1,event sheet; days from hydrograph
+1982-02-25,Burnt,7,0.6498,,,G35,1,event sheet; days from hydrograph
+1982-02-25,Mulch,7,0.3,,,G35,1,event sheet; days from hydrograph
+1982-02-25,Zero till,7,0.21,0.0001959,,G35,1,event sheet; days from hydrograph
+1982-02-27,Burnt,11.3,0.1,,,G36,1,event sheet
+1982-02-27,Incorporated,11.3,,,,G36,1,event sheet
+1982-02-27,Mulch,11.3,0.1,,,G36,1,event sheet
+1982-02-27,Summer crop,11.3,,,,G36,1,event sheet
+1982-02-27,Zero till,11.3,,,,G36,1,event sheet
+1982-02-28,Burnt,9.9,,,,G37,1,event sheet
+1982-02-28,Incorporated,9.9,0.1,,,G37,1,event sheet
+1982-02-28,Mulch,9.9,0.1,,,G37,1,event sheet
+1982-02-28,Summer crop,9.9,,,,G37,1,event sheet
+1982-02-28,Zero till,9.9,0.1,,,G37,1,event sheet
+1982-03-01,Burnt,13.4,4.42,1.522,0.16,G38,1,event sheet
+1982-03-01,Incorporated,13.4,0.1,0.0012,0.0012,G38,1,event sheet
+1982-03-01,Mulch,13.4,0.1,0.0041,0.0041,G38,1,event sheet
+1982-03-01,Summer crop,13.4,0.1,0.0049,,G38,1,event sheet
+1982-03-01,Zero till,13.4,0.1,0.0003,0.0003,G38,1,event sheet
+1982-03-04,Burnt,24.2,10.68,3.678,0.4,G39,1,event sheet
+1982-03-04,Incorporated,24.2,6.776,0.0789,0.0789,G39,1,event sheet
+1982-03-04,Mulch,24.2,5.916,0.2362,0.2362,G39,1,event sheet
+1982-03-04,Summer crop,24.2,1.929,0.09407,,G39,1,event sheet
+1982-03-04,Zero till,24.2,6.864,0.01972,0.01972,G39,1,event sheet
+1982-03-05,Burnt,2,0.1,0.0453,,G40,1,event sheet
+1982-03-05,Incorporated,2,0.1941,0.003496,0.001096,G39+G40,1,event sheet
+1982-03-05,Mulch,2,0.1942,0.005762,0.003762,G39+G40,1,event sheet
+1982-03-05,Summer crop,2,0.02107,0.001028,,G39+G40,1,event sheet
+1982-03-05,Zero till,2,0.1964,0.000777,0.000277,G39+G40,1,event sheet
+1982-03-06,Burnt,27.2,13.5,6.119,,G41,1,event sheet; days from hydrograph
+1982-03-06,Incorporated,27.2,9.69,0.2368,,G41,1,event sheet; days from hydrograph
+1982-03-06,Mulch,27.2,9.45,0.1901,,G41,1,event sheet; days from hydrograph
+1982-03-06,Summer crop,27.2,2.57,0.2538,,G41,1,event sheet; days from hydrograph
+1982-03-06,Zero till,27.2,12.13,0.0561,,G41,1,event sheet; days from hydrograph
+1982-03-07,Burnt,9,3.24,1.468,,G42,1,event sheet
+1982-03-07,Incorporated,9,2.33,0.0569,,G42,1,event sheet
+1982-03-07,Mulch,9,2.27,0.0457,,G42,1,event sheet
+1982-03-07,Summer crop,9,0.62,0.0612,,G42,1,event sheet
+1982-03-07,Zero till,9,3.02,0.014,,G42,1,event sheet
+1982-03-10,Burnt,29.6,6.3,2.856,,G43,1,event sheet; days from hydrograph
+1982-03-10,Incorporated,29.6,3.669,0.0896,,G43,1,event sheet; days from hydrograph
+1982-03-10,Mulch,29.6,6.472,0.1302,,G43,1,event sheet; days from hydrograph
+1982-03-10,Summer crop,29.6,0.82,0.08095,,G43,1,event sheet; days from hydrograph
+1982-03-10,Zero till,29.6,5.56,0.0257,,G43,1,event sheet; days from hydrograph
+1982-03-11,Burnt,3.3,1.13,0.5122,,G43,1,event sheet; days from hydrograph
+1982-03-11,Incorporated,3.3,0.5814,0.0142,,G43,1,event sheet; days from hydrograph
+1982-03-11,Mulch,3.3,1.588,0.03195,,G43,1,event sheet; days from hydrograph
+1982-03-11,Summer crop,3.3,0.04,0.003949,,G43,1,event sheet; days from hydrograph
+1982-03-11,Zero till,3.3,0.8,0.003698,,G43,1,event sheet; days from hydrograph
+1982-04-27,Burnt,25.4,4.77,10.6,,G45,1,event sheet; days from hydrograph
+1982-04-27,Incorporated,25.4,2.11,5.2,,G45,1,event sheet; days from hydrograph
+1982-04-27,Mulch,25.4,0.1,,,G45,1,event sheet
+1982-04-27,Zero till,25.4,0.1,,,G45,1,event sheet
+1982-10-31,Burnt,22.2,,,,G46,1,event sheet
+1982-10-31,Incorporated,22.2,,,,G46,1,event sheet
+1982-10-31,Mulch,22.2,,,,G46,1,event sheet
+1982-10-31,Summer crop,22.2,2.75,3.5,0.87,G46,1,event sheet
+1982-10-31,Zero till,22.2,,,,G46,1,event sheet
+1983-04-30,Zero till,15.5,0.01,8.697e-05,8.697e-05,G47A,1,event sheet; days from hydrograph
+1983-05-01,Burnt,55,15.06,0.6873,0.6873,G47A+G47B,1,event sheet; days from hydrograph
+1983-05-01,Incorporated,55,9.76,0.09023,0.09023,G47A+G47B,1,event sheet; days from hydrograph
+1983-05-01,Mulch,55,10.33,0.1562,0.06022,G47A+G47B,1,event sheet; days from hydrograph
+1983-05-01,Summer crop,55,1.844,0.05572,0.003678,G47B,1,event sheet; days from hydrograph
+1983-05-01,Zero till,55,23.08,0.1977,0.1977,G47A+G47B,1,event sheet; days from hydrograph
+1983-05-02,Burnt,70.8,57.73,56.77,7.379,G47B+G48,1,event sheet; days from hydrograph
+1983-05-02,Incorporated,70.8,59.06,26.8,2.38,G47B+G48,1,event sheet; days from hydrograph
+1983-05-02,Mulch,70.8,52.24,11.97,1.688,G47B+G48,1,event sheet; days from hydrograph
+1983-05-02,Summer crop,70.8,45.4,5.018,0.7391,G47B+G48,1,event sheet; days from hydrograph
+1983-05-02,Zero till,70.8,53.37,4.985,0.9948,G47B+G48,1,event sheet; days from hydrograph
+1983-05-03,Burnt,0,0.33,0.3373,0.04331,G48,1,event sheet; days from hydrograph
+1983-05-03,Incorporated,0,0.47,0.2214,0.01952,G48,1,event sheet; days from hydrograph
+1983-05-03,Mulch,0,0.18,0.04314,0.00604,G48,1,event sheet; days from hydrograph
+1983-05-03,Summer crop,0,0.23,0.02604,0.003854,G48,1,event sheet; days from hydrograph
+1983-05-03,Zero till,0,0.26,0.02477,0.004905,G48,1,event sheet; days from hydrograph
+1983-05-27,Burnt,51.9,7,0.05,0.05,G49,1,event sheet
+1983-05-27,Incorporated,51.9,6.37,0.05,0.05,G49,1,event sheet
+1983-05-27,Mulch,51.9,6.88,0.04636,0.04636,G49,1,event sheet; days from hydrograph
+1983-05-27,Summer crop,51.9,7,0.05,0.0117,G49,1,event sheet
+1983-05-27,Zero till,51.9,13.05,0.04722,0.04722,G49,1,event sheet; days from hydrograph
+1983-05-28,Mulch,0,0.54,0.003639,0.003639,G49,1,event sheet; days from hydrograph
+1983-05-28,Zero till,0,0.7694,0.002784,0.002784,G49,1,event sheet; days from hydrograph
+1983-06-21,Burnt,76.5,47.34,7.183,0.7248,G50,1,event sheet; days from hydrograph
+1983-06-21,Incorporated,76.5,33.85,1.275,0.08286,G50,1,event sheet; days from hydrograph
+1983-06-21,Mulch,76.5,42.84,1.906,0.3303,G50,1,event sheet; days from hydrograph
+1983-06-21,Summer crop,76.5,36.43,0.6133,0.1656,G50,1,event sheet; days from hydrograph
+1983-06-21,Zero till,76.5,43.05,1.325,0.3311,G50,1,event sheet; days from hydrograph
+1983-06-22,Burnt,17.6,25.15,3.817,0.3852,G50,1,event sheet; days from hydrograph
+1983-06-22,Incorporated,17.6,19.26,0.7253,0.04715,G50,1,event sheet; days from hydrograph
+1983-06-22,Mulch,17.6,24.61,1.094,0.1897,G50,1,event sheet; days from hydrograph
+1983-06-22,Summer crop,17.6,22.97,0.3866,0.1044,G50,1,event sheet; days from hydrograph
+1983-06-22,Zero till,17.6,21.92,0.6743,0.1686,G50,1,event sheet; days from hydrograph
+1983-06-23,Zero till,0,0.03999,0.00123,0.0003076,G50,1,event sheet; days from hydrograph
+1984-02-15,Burnt,17.9,0.1,0.5,,G52,1,event sheet
+1984-02-15,Incorporated,17.9,,,,G52,1,event sheet
+1984-02-15,Mulch,17.9,,,,G52,1,event sheet
+1984-02-15,Summer crop,17.9,,,,G52,1,event sheet
+1984-02-15,Zero till,17.9,2.28,0.047,0.0453,G52,1,event sheet
+1984-03-09,Burnt,27.6,6.13,16.1,1.52,G53,1,event sheet; days from hydrograph
+1984-03-09,Incorporated,27.6,0.1,0.3,,G53,1,event sheet
+1984-03-09,Mulch,27.6,0.19,0.2,0.04,G53,1,event sheet; days from hydrograph
+1984-03-09,Zero till,27.6,4.28,0.6,0.14,G53,1,event sheet; days from hydrograph
+1984-04-07,Burnt,52.7,21.76,,,G54,1,event sheet
+1984-04-07,Incorporated,52.7,14.2,,,G54,1,event sheet
+1984-04-07,Mulch,52.7,18.4,,,G54,1,event sheet
+1984-04-07,Summer crop,52.7,10.04,,,G54,1,event sheet
+1984-04-07,Zero till,52.7,20.9,,,G54,1,event sheet
+1984-04-08,Burnt,51.2,21.14,,,G54,1,event sheet
+1984-04-08,Incorporated,51.2,13.8,,,G54,1,event sheet
+1984-04-08,Mulch,51.2,17.87,,,G54,1,event sheet
+1984-04-08,Summer crop,51.2,9.757,,,G54,1,event sheet
+1984-04-08,Zero till,51.2,20.31,,,G54,1,event sheet
+1984-04-21,Burnt,6.5,0.1,0.1,,G55,1,event sheet
+1984-04-21,Incorporated,6.5,,0.1,,G55,1,event sheet
+1984-04-21,Mulch,6.5,,0.1,,G55,1,event sheet
+1984-04-21,Summer crop,6.5,,0.1,,G55,1,event sheet
+1984-04-21,Zero till,6.5,1.12,0.1,0.0015,G55,1,event sheet
+1984-07-25,Burnt,10.8,4.714,0.02139,0.004705,G56,1,event sheet
+1984-07-25,Incorporated,10.8,3.512,0.02139,0.004662,G56,1,event sheet
+1984-07-25,Mulch,10.8,5.823,0.02139,0.003785,G56,1,event sheet
+1984-07-25,Summer crop,10.8,6.185,0.02139,0.006801,G56,1,event sheet
+1984-07-25,Zero till,10.8,4.232,0.02139,0.006352,G56,1,event sheet
+1984-07-26,Burnt,39.7,17.33,0.07861,0.0173,G56,1,event sheet
+1984-07-26,Incorporated,39.7,12.91,0.07861,0.01714,G56,1,event sheet
+1984-07-26,Mulch,39.7,21.41,0.07861,0.01391,G56,1,event sheet
+1984-07-26,Summer crop,39.7,22.74,0.07861,0.025,G56,1,event sheet
+1984-07-26,Zero till,39.7,15.56,0.07861,0.02335,G56,1,event sheet
+1984-07-27,Burnt,0.9,5.7,,,,,package only
+1984-12-14,Summer crop,23.6,1.387,0.01,,G57,3,event sheet; days from hydrograph
+1984-12-18,Burnt,32.9,3.93,4.3,0.34,G58,1,event sheet; days from hydrograph
+1984-12-18,Summer crop,32.9,8.817,4.467,1.133,G58,3,event sheet; days from hydrograph
+1986-01-07,Burnt,0,9.4,,,,,package only
+1986-01-24,Burnt,62.5,2.42,0.5,0.0261,G59,1,event sheet
+1986-01-24,Summer crop,62.5,,,,G59,4,event sheet
+1986-02-07,Burnt,40,9.38,13.3,2.31,G60,1,event sheet; days from hydrograph
+1986-02-07,Summer crop,40,5.055,1.275,0.505,G60,4,event sheet; days from hydrograph
+1986-02-24,Burnt,26.1,6.64,3.5,0.5305,G61,1,event sheet; days from hydrograph
+1986-02-24,Summer crop,26.1,1.23,1.3,0.0297,G61,4,event sheet; days from hydrograph
+1986-11-12,Burnt,48.6,,,,G62,1,event sheet
+1986-11-12,Pasture,48.6,0.49,0,,G62,1,event sheet
+1986-11-12,Summer crop,48.6,,,,G62,3,event sheet
+1987-01-19,Burnt,24.2,4.17,5.2,0.7,G63,1,event sheet
+1987-01-19,Incorporated,24.2,0.58,0.56,0.06,G63,1,event sheet
+1987-01-19,Pasture,24.2,,,,G63,1,event sheet
+1987-01-19,Zero till,24.2,,,,G63,2,event sheet
+1987-12-01,Burnt,26.6,12.88,6.7,1.7,G64,1,event sheet
+1987-12-01,Incorporated,26.6,1.97,0.21,0.01,G64,1,event sheet
+1987-12-01,Mulch,26.6,9.82,0.75,0.25,G64,1,event sheet
+1987-12-01,Pasture,26.6,0,,,G64,1,event sheet
+1987-12-10,Burnt,25.8,6.56,2.6,1.12,G65,1,event sheet; days from hydrograph
+1988-01-19,Burnt,39.5,0.49,1,,G66,1,event sheet
+1988-01-19,Incorporated,39.5,,0.1,,G66,1,event sheet
+1988-01-19,Mulch,39.5,,0.1,,G66,1,event sheet
+1988-01-19,Pasture,39.5,,0.1,,G66,1,event sheet
+1988-02-12,Burnt,67.6,12.86,0.4342,0.3908,G67,1,event sheet; days from hydrograph
+1988-02-12,Incorporated,67.6,9.097,0.3226,0.3226,G67,1,event sheet; days from hydrograph
+1988-02-12,Mulch,67.6,15.32,0.4,0.4,G67,1,event sheet
+1988-02-13,Burnt,19.3,10.06,0.4713,0.4647,G67+G68,1,event sheet
+1988-02-13,Incorporated,19.3,4.513,0.1633,0.1633,G67+G68,1,event sheet
+1988-02-13,Mulch,19.3,3.01,0.1,0.0837,G68,1,event sheet
+1988-02-13,Pasture,19.3,,,,G68,1,event sheet
+1988-03-31,Burnt,111.7,76.81,44.5,4.4,G69,1,event sheet
+1988-03-31,Incorporated,111.7,70,12,2,G69,1,event sheet
+1988-03-31,Mulch,111.7,71.8,9.5,1.4,G69,1,event sheet
+1988-03-31,Pasture,111.7,13.5,1,0.4,G69,1,event sheet
+1988-04-03,Burnt,90.3,72.92,30.46,,G70,1,event sheet; days from hydrograph
+1988-04-03,Incorporated,90.3,64.59,16.77,,G70,1,event sheet; days from hydrograph
+1988-04-03,Mulch,90.3,69.66,19.99,,G70,1,event sheet; days from hydrograph
+1988-04-03,Pasture,90.3,51.8,1.188,,G70,1,event sheet; days from hydrograph
+1988-04-04,Burnt,10.8,2.898,1.211,,G70+G71,1,event sheet; days from hydrograph
+1988-04-04,Incorporated,10.8,3.461,0.8984,,G70+G71,1,event sheet; days from hydrograph
+1988-04-04,Mulch,10.8,0.9134,0.2622,,G70+G71,1,event sheet; days from hydrograph
+1988-04-04,Pasture,10.8,0.153,0.003511,,G70+G71,1,event sheet; days from hydrograph
+1988-04-05,Burnt,27.5,19.75,8.253,,G71,1,event sheet; days from hydrograph
+1988-04-05,Incorporated,27.5,15.77,4.095,,G71,1,event sheet; days from hydrograph
+1988-04-05,Mulch,27.5,15.29,4.388,,G71,1,event sheet; days from hydrograph
+1988-04-05,Pasture,27.5,13.15,0.3017,,G71,1,event sheet; days from hydrograph
+1988-04-06,Burnt,6.1,3.32,1.387,,G71+G72,1,event sheet
+1988-04-06,Incorporated,6.1,3.644,0.9457,,G71+G72,1,event sheet
+1988-04-06,Mulch,6.1,0.6425,0.1844,,G71+G72,1,event sheet
+1988-04-06,Pasture,6.1,0.1856,0.004259,,G71+G72,1,event sheet
+1988-04-07,Burnt,5.4,1.63,0.6811,,G73,1,event sheet
+1988-04-07,Incorporated,5.4,1.138,0.2955,,G72+G73,1,event sheet
+1988-04-07,Mulch,5.4,0.599,0.1719,,G72+G73,1,event sheet
+1988-04-07,Pasture,5.4,0.1,0.0023,,G72+G73,1,event sheet
+1988-04-10,Burnt,19.4,0.5552,0.1835,0.01966,G74,1,event sheet; days from hydrograph
+1988-04-10,Incorporated,19.4,0.12,0.03546,0.003723,G74,1,event sheet; days from hydrograph
+1988-04-10,Mulch,19.4,0.254,0.06256,0.003879,G74,1,event sheet; days from hydrograph
+1988-04-11,Burnt,54.8,41.81,13.82,1.48,G74,1,event sheet; days from hydrograph
+1988-04-11,Incorporated,54.8,33.71,9.965,1.046,G74,1,event sheet; days from hydrograph
+1988-04-11,Mulch,54.8,40.35,9.937,0.6161,G74,1,event sheet; days from hydrograph
+1988-04-11,Pasture,54.8,38.58,1.5,0.35,G74,1,event sheet; days from hydrograph
+1988-04-12,Burnt,10.3,1.29,0.1,,G75,1,event sheet
+1988-04-12,Incorporated,10.3,0.17,,,G75,1,event sheet
+1988-04-12,Mulch,10.3,0.18,,,G75,1,event sheet
+1988-04-12,Pasture,10.3,,,,G75,1,event sheet
+1988-06-03,Burnt,39.7,7.48,1.04,0.3815,G76,1,event sheet
+1988-06-03,Incorporated,39.7,1.08,0.1,,G76,1,event sheet
+1988-06-03,Mulch,39.7,3.93,0.1,,G76,1,event sheet
+1988-06-03,Pasture,39.7,8.28,0.0166,0.0166,G76,1,event sheet
+1989-01-07,Incorporated,28.9,0.17,0.53,0.03,G77,1,event sheet
+1989-01-07,Mulch,28.9,,,,G77,1,event sheet
+1989-01-07,Pasture,28.9,,,,G77,1,event sheet
+1989-01-07,Zero till,28.9,1.02,1.1,0.1,G77,2,event sheet
+1989-03-28,Incorporated,12.5,,,,G78,1,event sheet
+1989-03-28,Mulch,12.5,0.1,0.1,,G78,1,event sheet
+1989-03-28,Pasture,12.5,,,,G78,1,event sheet
+1989-03-28,Zero till,12.5,0.76,0.1,,G78,2,event sheet
+1989-04-25,Incorporated,42.7,1.16,0.1,,G79,1,event sheet
+1989-04-25,Mulch,42.7,9.24,0.1,0.04,G79,1,event sheet
+1989-04-25,Pasture,42.7,0,0,,G79,1,event sheet
+1989-04-25,Zero till,42.7,9.355,0.3,0.075,G79,2,event sheet
+1990-01-15,Burnt,54.1,8.07,1.829,1.829,G80,1,event sheet
+1990-01-15,Incorporated,54.1,1.74,0.01,0.01,G80,1,event sheet
+1990-01-15,Mulch,54.1,0.69,0.01,0.01,G80,1,event sheet
+1990-01-15,Pasture,54.1,0.17,0.01,0.01,G80,1,event sheet
+1990-01-15,Zero till,54.1,4.27,0.0559,0.0559,G80,1,event sheet
+1990-04-20,Burnt,42.5,1.38,1,,G81,1,event sheet; days from hydrograph
+1990-04-20,Incorporated,42.5,11.98,0.1054,0.1054,G81,1,event sheet; days from hydrograph
+1990-04-20,Mulch,42.5,7.69,0.1307,0.1307,G81,1,event sheet; days from hydrograph
+1990-04-20,Pasture,42.5,0.34,0.1,,G81,1,event sheet; days from hydrograph
+1990-04-20,Zero till,42.5,19.43,0.9,0.7733,G81,1,event sheet
+1990-04-21,Incorporated,0,0.4388,0.003861,0.003861,G81,1,event sheet; days from hydrograph
+1990-05-22,Burnt,41.7,6.711,2.421,0.4745,G82,1,event sheet; days from hydrograph
+1990-05-22,Incorporated,41.7,23.51,1.553,0.6119,G82,1,event sheet; days from hydrograph
+1990-05-22,Mulch,41.7,15.07,1.186,0.6921,G82,1,event sheet; days from hydrograph
+1990-05-22,Pasture,41.7,0.1,0.1,0.002,G82,1,event sheet
+1990-05-22,Zero till,41.7,16.51,0.9987,0.9588,G82,1,event sheet; days from hydrograph
+1990-05-23,Burnt,1,0.2189,0.07898,0.01548,G82,1,event sheet; days from hydrograph
+1990-05-23,Incorporated,1,1.465,0.09677,0.03812,G82,1,event sheet; days from hydrograph
+1990-05-23,Mulch,1,0.1725,0.01358,0.007924,G82,1,event sheet; days from hydrograph
+1990-05-23,Zero till,1,0.02122,0.001284,0.001232,G82,1,event sheet; days from hydrograph
+1990-05-27,Burnt,21.9,6.629,0.4932,,G83,1,event sheet; days from hydrograph
+1990-05-27,Incorporated,21.9,8.299,0.09939,,G83,1,event sheet; days from hydrograph
+1990-05-27,Mulch,21.9,10,0.1,,G83,1,event sheet; days from hydrograph
+1990-05-27,Pasture,21.9,1.31,0.1,,G83,1,event sheet; days from hydrograph
+1990-05-27,Zero till,21.9,8.311,0.09789,,G83,1,event sheet; days from hydrograph
+1990-05-28,Burnt,0,0.0915,0.006808,,G83,1,event sheet; days from hydrograph
+1990-05-28,Incorporated,0,0.0511,0.000612,,G83,1,event sheet; days from hydrograph
+1990-05-28,Zero till,0,0.1792,0.00211,,G83,1,event sheet; days from hydrograph
+1991-02-07,Incorporated,90.4,27.64,0.5,,G84,4,event sheet
+1991-02-07,Pasture,90.4,15,0.1,,G84,1,event sheet

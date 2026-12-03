@@ -1,0 +1,32 @@
+{
+ "Greenmount_Black_earth_2026.soil": {
+  "CN": 76.2,
+  "Cona": 6.99,
+  "K": 0.594,
+  "SedCoverCoef": 0.06
+ },
+ "Greenmount_Black_earth_2026_zero_till.soil": {
+  "CN": 83.4,
+  "Cona": 6.99,
+  "K": 0.594,
+  "SedCoverCoef": 0.06
+ },
+ "Greenwood_Grey_clay_2026.soil": {
+  "CN": 82.1,
+  "Cona": 6.41,
+  "K": 0.457,
+  "SedCoverCoef": 0.06
+ },
+ "Greenwood_Grey_clay_2026_zero_till.soil": {
+  "CN": 89.6,
+  "Cona": 6.41,
+  "K": 0.457,
+  "SedCoverCoef": 0.06
+ },
+ "Wallumbilla_Brown_sodosol_2026.soil": {
+  "CN": 80.2,
+  "Cona": 6.17,
+  "K": 0.479,
+  "SedCoverCoef": 0.06
+ }
+}

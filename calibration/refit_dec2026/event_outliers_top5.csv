@@ -1,0 +1,46 @@
+site,variable,event,date,treatment,observed,predicted,error,P:O
+Greenmount,runoff (mm),G23,1981-02-06,Burnt,88.8,48.2,-40.6,0.543
+Greenmount,runoff (mm),G47B/G48,1983-05-02,Incorporated,67.4,27.2,-40.2,0.404
+Greenmount,runoff (mm),G47B/G48,1983-05-02,Burnt,68.9,29.1,-39.8,0.422
+Greenmount,runoff (mm),G47B/G48,1983-05-02,Zero till,64.4,25.4,-38.9,0.395
+Greenmount,runoff (mm),G50,1983-06-21,Burnt,72.5,36.5,-36,0.504
+Greenmount,soil movement (t/ha),G21,1980-02-05,Burnt,100,40.1,-59.9,0.401
+Greenmount,soil movement (t/ha),G22,1981-02-05,Incorporated,36,6.15,-29.9,0.171
+Greenmount,soil movement (t/ha),G47B/G48,1983-05-02,Burnt,57.6,30.3,-27.3,0.527
+Greenmount,soil movement (t/ha),G47A,1983-05-01,Burnt,0.2,19.7,19.5,98.5
+Greenmount,soil movement (t/ha),G15,1979-03-04,Burnt,1.2,19.5,18.3,16.3
+Greenmount,suspended (t/ha),G47B/G48,1983-05-02,Burnt,7.91,3.01,-4.9,0.381
+Greenmount,suspended (t/ha),G21,1980-02-05,Burnt,8.18,4.07,-4.11,0.497
+Greenmount,suspended (t/ha),G5,1976-11-14,Incorporated,3.5,0,-3.5,0
+Greenmount,suspended (t/ha),G23,1981-02-06,Incorporated,4.68,1.51,-3.17,0.322
+Greenmount,suspended (t/ha),G23,1981-02-06,Burnt,6.99,4.8,-2.19,0.686
+Greenwood,runoff (mm),A15,1981-02-07,Incorporated,104,69,-34.8,0.665
+Greenwood,runoff (mm),A15,1981-02-07,Mulch,92.4,57.8,-34.6,0.626
+Greenwood,runoff (mm),A38,1983-06-21,Mulch,66.5,36.8,-29.7,0.553
+Greenwood,runoff (mm),A15,1981-02-07,Burnt,111,81.6,-29,0.737
+Greenwood,runoff (mm),A38,1983-06-21,Incorporated,68.1,39.6,-28.5,0.582
+Greenwood,soil movement (t/ha),A15,1981-02-07,Burnt,74.9,34.8,-40.1,0.465
+Greenwood,soil movement (t/ha),A10,1980-02-06,Burnt,30,10.2,-19.8,0.341
+Greenwood,soil movement (t/ha),A47,1984-04-08,Burnt,0.17,16.3,16.1,96
+Greenwood,soil movement (t/ha),A15,1981-02-07,Incorporated,23,7.41,-15.6,0.323
+Greenwood,soil movement (t/ha),A16,1981-02-09,Burnt,18.3,4.71,-13.6,0.257
+Greenwood,suspended (t/ha),A15,1981-02-07,Burnt,18.3,7.55,-10.7,0.413
+Greenwood,suspended (t/ha),A15,1981-02-07,Incorporated,9.18,2.66,-6.52,0.29
+Greenwood,suspended (t/ha),A15,1981-02-07,Zero till,5.67,1.56,-4.11,0.275
+Greenwood,suspended (t/ha),A15,1981-02-07,Mulch,4.76,0.932,-3.83,0.196
+Greenwood,suspended (t/ha),A47,1984-04-08,Burnt,0.17,3.43,3.26,20.2
+Wallumbilla,runoff (mm),R68,1996-01-11,Tilled,0,52.8,52.8,
+Wallumbilla,runoff (mm),R68,1996-01-11,Min till,4.6,50.6,46,11
+Wallumbilla,runoff (mm),R69,1996-05-03,Min till,2.3,41,38.7,17.8
+Wallumbilla,runoff (mm),R69,1996-05-03,Tilled,3.8,39.2,35.4,10.3
+Wallumbilla,runoff (mm),R4,1983-06-22,Tilled,45.4,22.3,-23.1,0.491
+Wallumbilla,soil movement (t/ha),R3,1983-05-29,Tilled,10.6,4.01,-6.58,0.379
+Wallumbilla,soil movement (t/ha),R1,1983-05-04,Tilled,3.2,7.35,4.15,2.3
+Wallumbilla,soil movement (t/ha),R9,1984-01-31,Tilled,6.5,2.5,-4,0.385
+Wallumbilla,soil movement (t/ha),R60,1994-03-10,Tilled,3.8,7.77,3.97,2.04
+Wallumbilla,soil movement (t/ha),R44,1989-04-26,Tilled,0.317,4.27,3.95,13.5
+Wallumbilla,suspended (t/ha),R62,1995-02-16,Tilled,5.05,1.58,-3.47,0.314
+Wallumbilla,suspended (t/ha),R33,1988-01-23,Tilled,3.58,0.255,-3.33,0.0712
+Wallumbilla,suspended (t/ha),R36,1988-02-15,Tilled,3.99,1.16,-2.83,0.29
+Wallumbilla,suspended (t/ha),R1,1983-05-04,Tilled,0.85,3.59,2.74,4.23
+Wallumbilla,suspended (t/ha),R33,1988-01-23,Min till,2.65,0.128,-2.52,0.0484
