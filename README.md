@@ -59,4 +59,6 @@ CHANGELOG.md            changes between versions
 - Ghahramani A, Freebairn DM, Sena DR, Cutajar JL, Silburn DM (2020) A pragmatic parameterisation and calibration approach to model hydrology and water quality of agricultural landscapes and catchments. Environ Model Softw 130, 104733.
 
 ## Version
+**Cite:** Freebairn, D.M. and Wockner, G.H. (2026). Queensland contour bay catchment benchmark data: Greenmount, Greenwood and Wallumbilla, version 1.1. Zenodo. [doi:10.5281/zenodo.24772739](https://doi.org/10.5281/zenodo.24772739). All versions: [doi:10.5281/zenodo.24772738](https://doi.org/10.5281/zenodo.24772738).
+
 Version 1.1, December 2026. Compiled by David Freebairn. Runoff and sediment rebuilt from the event summary sheets, and the reference calibration refitted; see `CHANGELOG.md`. Version 1.0 was released in October 2026.
