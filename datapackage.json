@@ -1946,8 +1946,8 @@
   "spatial": [
     {
       "site": "Greenmount",
-      "latitude": -27.7667,
-      "longitude": 151.9167
+      "latitude": -27.7787,
+      "longitude": 151.9157
     },
     {
       "site": "Greenwood",
@@ -1956,8 +1956,8 @@
     },
     {
       "site": "Wallumbilla",
-      "latitude": -26.4667,
-      "longitude": 149.1
+      "latitude": -26.4828,
+      "longitude": 149.1014
     }
   ]
 }

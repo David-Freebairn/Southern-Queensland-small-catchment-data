@@ -5,7 +5,7 @@ Full description, photographs, methods and related documents: `docs/Wallumbilla_
 ## Site
 | | |
 |---|---|
-| Location | "Fairlands", Wallumbilla, 45 km east-north-east of Roma, Maranoa region, Queensland. 26°28′S, 149°06′E (−26.4667, 149.1000). The climate file header gives −26.28, 149.06, which is degrees.minutes, not decimal degrees |
+| Location | "Fairlands", Wallumbilla, 45 km east-north-east of Roma, Maranoa region, Queensland. 26°28′57.9″S, 149°06′05.2″E (−26.4828, 149.1014). The climate file header gives −26.28, 149.06, which is degrees.minutes, not decimal degrees |
 | Soil | Brown clay (brigalow brown clay; brown sodosol in the model files), from glauconitic lithic sandstone. Hard-setting surface that seals quickly |
 | Catchments | Four contour bay catchments, 2.4–5.9 ha |
 | Slope / slope length | 1–3 % / 60–140 m |

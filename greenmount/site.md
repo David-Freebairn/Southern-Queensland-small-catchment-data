@@ -5,7 +5,7 @@ Project code SMPG. Full description, photographs and methods: `docs/Greenmount_b
 ## Site
 | | |
 |---|---|
-| Location | "Marylands", 1.3 km north-east of Greenmount, Queensland. 27°46′S, 151°55′E (−27.7667, 151.9167). 500 m elevation, northerly aspect |
+| Location | "Marylands", 1.3 km north-east of Greenmount, Queensland. 27°46′43.4″S, 151°54′56.5″E (−27.7787, 151.9157). 500 m elevation, northerly aspect |
 | Soil | Black earth (Ug 5.15), Irving clay association, from basalt. Strongly self-mulching, gross cracking when dry |
 | Catchments | Five contour bay catchments, 0.71–1.44 ha (gauging stations AB42204–AB42208) |
 | Slope / slope length | 6–7 % / 60–65 m (LS ≈ 1) |

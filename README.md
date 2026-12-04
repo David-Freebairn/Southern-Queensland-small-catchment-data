@@ -4,9 +4,9 @@ These are long-term records from small contour bay catchments on cracking clay s
 
 | Site | Lat, Long (decimal °) | Years | Soil | Catchments | Slope | Treatments | Rain (mm/yr) |
 |---|---|---|---|---|---|---|---|
-| Greenmount | −27.7667, 151.9167 | 1976–1993 | Black earth (Irving clay), basalt | 5 × 0.7–1.4 ha | 6–7 % | Stubble burnt, incorporated, mulch, zero till; pasture | ~730 |
+| Greenmount | −27.7787, 151.9157 | 1976–1993 | Black earth (Irving clay), basalt | 5 × 0.7–1.4 ha | 6–7 % | Stubble burnt, incorporated, mulch, zero till; pasture | ~730 |
 | Greenwood (Acland) | −27.3150, 151.7353 | 1978–1984 | Grey clay (Moola clay) | 5 × 0.7–1.0 ha | 4–5 % | Stubble burnt, incorporated, mulch, zero till; summer crop | ~680 |
-| Wallumbilla | −26.4667, 149.1000 | 1982–2000 | Brown clay (brown sodosol) | 4 × 2.4–5.9 ha | 1–3 % | Tilled, minimum till; pasture | ~580 |
+| Wallumbilla | −26.4828, 149.1014 | 1982–2000 | Brown clay (brown sodosol) | 4 × 2.4–5.9 ha | 1–3 % | Tilled, minimum till; pasture | ~580 |
 
 ## Layout
 ```

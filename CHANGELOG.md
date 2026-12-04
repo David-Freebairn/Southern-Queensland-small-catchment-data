@@ -14,6 +14,8 @@ Wallumbilla runoff hydrographs and rain records added, and the RRUMS runoff valu
 - Wallumbilla: R11, R12, R19, R29, R49–R50, R51–R52 and R61 split over days from the hydrographs; 29 other events were already on the hydrograph days. R29 moves from 29 to 31 Jan 1987, onto the +2-day convention below.
 - Wallumbilla's climate file is confirmed to carry the 'moved for modelling' shift: rain is labelled 2 days after the day the 9am-to-9am period starts (checked against the pluviographs in every year 1983–95). The runoff file follows the same days. Documented, not changed.
 
+- Site coordinates corrected (D. Freebairn): Greenmount 27°46′43.4″S 151°54′56.5″E; Wallumbilla 26°28′57.9″S 149°06′05.2″E (Greenwood unchanged).
+
 **Found, not changed (for checking)**
 - Many sheets carry the plain sum of the stored values, about 1.2–1.5 % below the hydrograph total: Greenmount G1–G74 (most), Greenwood A1–A47, Wallumbilla R1–R29.
 - Greenmount G42: a single-value placeholder after a pluviograph fault; RRUMS halved the values given in the label (6.04 mm on bay 0) and the sheet carries the halved values (3.02 mm).
