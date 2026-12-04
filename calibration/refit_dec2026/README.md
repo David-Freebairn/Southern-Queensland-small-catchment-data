@@ -19,18 +19,18 @@ Shared: b = 0.060, bs = 0.038.
 
 **Fit.** Pooled 3-day NSE is 0.76 for runoff, 0.62 for soil movement and 0.55 for suspended load. Annual R² over 75 treatment-years is 0.73, 0.61 and 0.52.
 
-The fit was made before 15 Greenmount events were split over days from the runoff hydrographs (3 Dec 2026). With the same parameters, Greenmount 3-day NSE moves from 0.754 to 0.758 for runoff, 0.646 to 0.635 for soil movement and 0.659 to 0.649 for suspended load.
+The fit was made before the hydrograph day splits (versions 1.1–1.2: 13 Greenmount events, 2 Greenwood). With the same parameters on the version 1.2 data, pooled daily runoff NSE is 0.73 and 3-day NSE 0.78.
 
-## Original model on original data vs 2026 model on cleaned data
+## Original model on original data vs 2026 model on cleaned data (version 1.2)
 Pooled over the ten catchments, on the days present in both data versions (`original_vs_2026_model_and_data.csv`). The original model is the packaged HowLeaky-era soil files with capped AMC, no-stress fraction 0.2 and the PERFECT sediment curve, run with the 2026 vege files, through the 19 Nov 2026 engine (`scripts/original_model_runs.py`).
 
 | | Original model, v1.0 data | Original model, v1.1 data | 2026 model, v1.0 data | 2026 model, v1.1 data |
 |---|---|---|---|---|
 | Runoff P:O | 1.19 | 1.19 | 0.97 | 0.97 |
-| Runoff NSE, daily | 0.46 | 0.62 | 0.55 | 0.72 |
+| Runoff NSE, daily | 0.46 | 0.62 | 0.55 | 0.73 |
 | Runoff NSE, 3-day | 0.67 | 0.71 | 0.74 | 0.78 |
-| Soil movement NSE, daily | 0.52 | 0.54 | 0.54 | 0.56 |
-| Suspended load NSE, daily | 0.44 | 0.46 | 0.46 | 0.50 |
+| Soil movement NSE, daily | 0.53 | 0.55 | 0.55 | 0.57 |
+| Suspended load NSE, daily | 0.45 | 0.47 | 0.47 | 0.51 |
 | PAW RMSE (mm) | 52 | 52 | 36 | 36 |
 
 The 2026 model was fitted to the v1.1 data, so its P:O near 1 is partly built in; NSE and PAW are the fairer comparison.
@@ -41,6 +41,7 @@ The 2026 model was fitted to the v1.1 data, so its P:O near 1 is partly built in
 - `annual_obs_pred*.csv`, `annual_obs_vs_pred.png`: annual observed vs predicted.
 - `event_obs_pred_all.csv`, `event_outliers_top5.csv`: event-scale results and the five largest outliers per site.
 - `cumulative_*.png`: cumulative runoff and sediment.
+- `monthly_obs_pred.csv`, `monthly_stats.csv`: monthly observed vs predicted by treatment, and their statistics (version 1.2 data).
 - `soils/`: Watbal2026 soil files with the refitted values.
 - `*.json`: parameters.
 - `scripts/`: the code, with `cal_harness.py` as the entry point.

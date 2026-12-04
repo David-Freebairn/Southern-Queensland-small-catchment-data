@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.2 — December 2026
+Greenwood runoff hydrographs and pluviograph records added; the hydrograph day-split rule tightened at both sites. Event totals are unchanged.
+
+**Added**
+- `greenwood/hydrographs/`: the Acland RRUMS point-break files for runoff (194 bay-events, Dec 1978 – Feb 1992) and rain (1,083 records, 1978–92), as readable tables (`hydrograph_events.csv`, `hydrographs.csv`, `rain_events.csv` with I30, `rain_breakpoints.csv`) and an Excel workbook that plots any event's hydrographs with the rain.
+- `greenwood/event_sheets/events_by_bay.csv`: a `series` column naming the treatment each bay's values went to (as at Greenmount).
+- `scripts/hydrographs/rrums_rain.py`, `build_rain_tables.py`.
+
+**Changed**
+- A multi-day event is split over days from the hydrographs only if no day then has more runoff than the climate-file rain. Where a hydrograph's recession runs past 9am, the runoff belongs to the rain day for a daily model. Greenmount G50 and G82 therefore keep the rain split (version 1.1 split them from the hydrographs).
+- Greenwood: A12 and A45 split over days from the hydrographs; all other Greenwood events were already on the hydrograph days, or their clocks could not be checked.
+- Greenmount: five zero-runoff rows dropped by the version 1.1 rebooking restored.
+- Greenwood's climate file labels each 9am-to-9am day by the day it ends (the pluviograph's daily totals match it with r = 0.96, against 0.26 for start-day labels); Greenmount's by the day it starts.
+
+**Effect.** With parameters fitted to version 1.0, daily runoff NSE is 0.55 on the version 1.0 data and 0.73 on version 1.2 (3-day 0.74 and 0.78); soil movement 0.53 and 0.55; suspended load 0.46 and 0.49.
+
 ## 1.1 — December 2026
 Runoff, soil movement and suspended sediment for all three sites are rebuilt from the event summary sheets (one sheet per event, by bay), which are now the authority. Climate, cover, soil water, crops and soils are unchanged.
 

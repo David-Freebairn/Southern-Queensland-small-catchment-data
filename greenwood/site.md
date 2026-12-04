@@ -31,6 +31,7 @@ Four bays in winter wheat with a summer fallow, one bay in summer crop. Fallow t
 | `daily_climate.csv` | Site rainfall (pluviograph, 1978–84) with SILO Oakey Aero (−27.33, 151.62) for other variables and outside the study period | 1977–1984 |
 | `events_runoff_sediment.csv` | Event rain, runoff, soil movement, sediment concentration, suspended load, by treatment, from the event summary sheets (version 1.1) | Sep 1978 – Apr 1984 (Zero till from Nov 1980) |
 | `event_sheets/` | Event summary sheets A1–A47 and the event × bay table they were built from (see below) | 1978–1984 |
+| `hydrographs/` | Runoff hydrographs and pluviograph rain from the digitised charts (RRUMS point-break files), as readable tables (see below) | Dec 1978 – Feb 1992 |
 | `cover.csv` | Total cover, 27 dates | Sep 1978 – Apr 1984 |
 | `soil_water.csv` | Adjusted PAW 0–150 cm, 18 dates | Dec 1978 – Mar 1984 |
 | `crops.csv` | Wheat plant, harvest, yield (one site value per season) | 1979–1984 |
@@ -61,8 +62,25 @@ Greenwood specifics:
 - The storm total of 26.8 mm on A2–A29 is a template carry-over in the sheets and is not used.
 - Bays to treatments: bay 4 is the summer-crop bay throughout; crop-phase bays take the next fallow layout (checked against the version 1.0 records).
 - `source_consistency_check.xlsx` compares the sheets with the earlier Hydstra-based record and the event statistics summary (29 Nov 2026).
-- `model_files/Greenwood_runoff_sediment_2026.sim` is the version 1.1 record in `.sim` format; the original files are unchanged.
+- `model_files/Greenwood_runoff_sediment_2026.sim` is the current record (version 1.2) in `.sim` format; the original files are unchanged.
 
+
+## Runoff hydrographs and pluviograph rain (version 1.2, Dec 2026)
+The Acland RRUMS point-break files hold the runoff hydrographs digitised from the water-level recorder charts (194 bay-events, Dec 1978 – Feb 1992) and the pluviograph rain (1,083 records, 1978–92). The event sheet runoff is the sum of each hydrograph (120 of 125 matched bay-events within 0.02 mm).
+
+| File | Content |
+|---|---|
+| `ACLD_point_break_runoff_RRUMS.DAT` | Original runoff extract. Card 4: event header (date, run and bay, start time, total, duration); card 5: break points (runoff mm, step minutes; −1.00 ends); card 6: surface (crop, cover %, residue, last operation, days since, roughness) |
+| `ACLD_point_break_rain_RRUMS.DAT` | Original rain extract. Card 1: header (date, run and gauge, start time, total, duration); card 2: break points (rain mm, step minutes). Gauge 0 = main pluviograph, B = bottom pluviograph, O = other. 'Additional rain' records have a total and duration only |
+| `hydrograph_events.csv`, `hydrographs.csv` | Runoff: one row per bay and event, and one row per break point (as at Greenmount) |
+| `rain_events.csv`, `rain_breakpoints.csv` | Rain: one row per record (total, duration, I30 where there are break points), and one row per break point (intensity, cumulative rain) |
+| `Greenwood_hydrographs.xlsx` | Plot sheet: pick an event and the rate and cumulative runoff of every bay redraw, with the main pluviograph's rain |
+| `rebook_log.csv` | Which events were split over days from the hydrographs, and why the rest were not |
+
+- Bays 1–5 are the treatment bays; bay B is the bottom catchment (labelled ACLAND BOTTOM), not part of the trial. Records after April 1984, and Bosses bay (1986–92), have no event sheets.
+- The main pluviograph's daily totals match `daily_climate.csv` when each 9am-to-9am day is labelled by the day it ends (r = 0.96; 0.26 with start-day labels). The climate file is the pluviograph record.
+- Pluviograph I30 agrees with the sheet I30 within 10 % for 38 of 44 events checked.
+- Multi-day events are split over days from the hydrographs where the bays' clocks agree (peak times within 3 h) and no day would then have more runoff than rain: A12 and A45. The other events were already on the hydrograph days or keep the rain split. A38 (21–23 June 1983) keeps the rain split: its recession runs past 9am on 22 June.
 
 ## Conventions and known issues
 - Days not listed in `events_runoff_sediment.csv` within the measured period had no runoff.

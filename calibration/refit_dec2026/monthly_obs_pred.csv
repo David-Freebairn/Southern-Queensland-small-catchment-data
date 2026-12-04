@@ -1,0 +1,2448 @@
+site,treatment,month,variable,observed,predicted
+Greenmount,Burnt,1976-10,runoff_mm,7.8100000000000005,7.765807767103008
+Greenmount,Burnt,1976-11,runoff_mm,0.96,0.0
+Greenmount,Burnt,1976-12,runoff_mm,0.0,1.8435318275154
+Greenmount,Burnt,1977-01,runoff_mm,0.0,18.393613581244946
+Greenmount,Burnt,1977-02,runoff_mm,0.0,0.0
+Greenmount,Burnt,1977-03,runoff_mm,0.0,16.13536121673004
+Greenmount,Burnt,1977-04,runoff_mm,0.0,1.7751677852348993
+Greenmount,Burnt,1977-05,runoff_mm,3.9699999999999998,18.94539871268849
+Greenmount,Burnt,1977-06,runoff_mm,0.0,0.0
+Greenmount,Burnt,1977-07,runoff_mm,0.0,0.0
+Greenmount,Burnt,1977-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1977-09,runoff_mm,0.0,0.0
+Greenmount,Burnt,1977-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1977-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1977-12,runoff_mm,0.0,0.0
+Greenmount,Burnt,1978-01,runoff_mm,0.0,0.6363724539282253
+Greenmount,Burnt,1978-02,runoff_mm,0.0,0.0
+Greenmount,Burnt,1978-03,runoff_mm,0.18,2.0260733964312485
+Greenmount,Burnt,1978-04,runoff_mm,0.0,0.38764209580979836
+Greenmount,Burnt,1978-05,runoff_mm,0.0,0.0
+Greenmount,Burnt,1978-06,runoff_mm,0.0,0.00013315579227696312
+Greenmount,Burnt,1978-07,runoff_mm,0.0,3.053151230616019
+Greenmount,Burnt,1978-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1978-09,runoff_mm,0.1,0.0
+Greenmount,Burnt,1978-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1978-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1978-12,runoff_mm,7.29,16.469076745742626
+Greenmount,Burnt,1979-01,runoff_mm,0.0,3.91142857142857
+Greenmount,Burnt,1979-02,runoff_mm,0.0,7.414165657973854
+Greenmount,Burnt,1979-03,runoff_mm,20.229999999999997,48.25509426522142
+Greenmount,Burnt,1979-04,runoff_mm,0.0,0.0
+Greenmount,Burnt,1979-05,runoff_mm,0.0,1.0352941176470587
+Greenmount,Burnt,1979-06,runoff_mm,0.45,14.559191176470586
+Greenmount,Burnt,1979-07,runoff_mm,0.0,0.29523269012485787
+Greenmount,Burnt,1979-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1979-09,runoff_mm,0.0,0.0
+Greenmount,Burnt,1979-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1979-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1979-12,runoff_mm,0.1,1.4182879377431907
+Greenmount,Burnt,1980-01,runoff_mm,17.33,12.249040254469673
+Greenmount,Burnt,1980-02,runoff_mm,45.44,40.84029280712922
+Greenmount,Burnt,1980-03,runoff_mm,0.0,0.09504563233376788
+Greenmount,Burnt,1980-04,runoff_mm,0.0,0.0
+Greenmount,Burnt,1980-05,runoff_mm,0.0,0.8991313789359389
+Greenmount,Burnt,1980-06,runoff_mm,0.0,0.0
+Greenmount,Burnt,1980-07,runoff_mm,0.0,0.26888888888888857
+Greenmount,Burnt,1980-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1980-09,runoff_mm,0.0,0.0
+Greenmount,Burnt,1980-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1980-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1980-12,runoff_mm,0.0,1.496896551724137
+Greenmount,Burnt,1981-01,runoff_mm,0.0,0.0
+Greenmount,Burnt,1981-02,runoff_mm,117.61899999999999,87.27757484585534
+Greenmount,Burnt,1981-03,runoff_mm,0.0,0.992702072583695
+Greenmount,Burnt,1981-04,runoff_mm,12.069600000000001,21.87117327142277
+Greenmount,Burnt,1981-05,runoff_mm,0.0,0.28136925136199065
+Greenmount,Burnt,1981-06,runoff_mm,0.0,0.00018148820326678637
+Greenmount,Burnt,1981-07,runoff_mm,0.0,0.5607773851590103
+Greenmount,Burnt,1981-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1981-09,runoff_mm,0.0,0.004357181280258189
+Greenmount,Burnt,1981-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1981-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1981-12,runoff_mm,34.33,19.54742586073825
+Greenmount,Burnt,1982-01,runoff_mm,0.0,5.972764078027237
+Greenmount,Burnt,1982-02,runoff_mm,2.9988,18.882133616353226
+Greenmount,Burnt,1982-03,runoff_mm,39.37,13.34790063432351
+Greenmount,Burnt,1982-04,runoff_mm,4.77,2.2533333333333325
+Greenmount,Burnt,1982-05,runoff_mm,0.0,0.0
+Greenmount,Burnt,1982-06,runoff_mm,0.0,0.0
+Greenmount,Burnt,1982-07,runoff_mm,0.0,0.0
+Greenmount,Burnt,1982-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1982-09,runoff_mm,0.0,0.014333706606942914
+Greenmount,Burnt,1982-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1982-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1982-12,runoff_mm,0.0,1.7033045176267476
+Greenmount,Burnt,1983-01,runoff_mm,0.0,2.433205004812319
+Greenmount,Burnt,1983-02,runoff_mm,0.0,0.0
+Greenmount,Burnt,1983-03,runoff_mm,0.0,4.169659614292382
+Greenmount,Burnt,1983-04,runoff_mm,0.0,1.7992119177705952
+Greenmount,Burnt,1983-05,runoff_mm,80.12,62.827671977715454
+Greenmount,Burnt,1983-06,runoff_mm,72.49,36.50787387417064
+Greenmount,Burnt,1983-07,runoff_mm,0.0,1.8837541163556528
+Greenmount,Burnt,1983-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1983-09,runoff_mm,0.0,0.0
+Greenmount,Burnt,1983-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1983-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1983-12,runoff_mm,0.0,0.09151251360174092
+Greenmount,Burnt,1984-01,runoff_mm,0.0,0.9572243399934508
+Greenmount,Burnt,1984-02,runoff_mm,0.1,3.7883065180531412
+Greenmount,Burnt,1984-03,runoff_mm,6.13,2.3000000000000003
+Greenmount,Burnt,1984-04,runoff_mm,43.0,31.28577627042401
+Greenmount,Burnt,1984-05,runoff_mm,0.0,0.0
+Greenmount,Burnt,1984-06,runoff_mm,0.0,0.0
+Greenmount,Burnt,1984-07,runoff_mm,27.743999999999996,10.227097851335659
+Greenmount,Burnt,1984-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1984-09,runoff_mm,0.0,0.0
+Greenmount,Burnt,1984-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1984-11,runoff_mm,0.0,0.0
+Greenmount,Burnt,1984-12,runoff_mm,3.93,0.7847077662129701
+Greenmount,Burnt,1986-01,runoff_mm,11.82,20.631047146857636
+Greenmount,Burnt,1986-02,runoff_mm,16.02,8.359125475285172
+Greenmount,Burnt,1986-03,runoff_mm,0.0,0.0
+Greenmount,Burnt,1986-04,runoff_mm,0.0,0.010960757780784808
+Greenmount,Burnt,1986-05,runoff_mm,0.0,2.216323226404217
+Greenmount,Burnt,1986-06,runoff_mm,0.0,0.0
+Greenmount,Burnt,1986-07,runoff_mm,0.0,0.7037134764056903
+Greenmount,Burnt,1986-08,runoff_mm,0.0,0.0
+Greenmount,Burnt,1986-09,runoff_mm,0.0,0.0
+Greenmount,Burnt,1986-10,runoff_mm,0.0,0.0
+Greenmount,Burnt,1986-11,runoff_mm,0.0,0.6080402010050251
+Greenmount,Burnt,1986-12,runoff_mm,0.0,0.3044985941893154
+Greenmount,Burnt,1976-10,soil_movement_t_ha,2.0,0.027122073431951704
+Greenmount,Burnt,1976-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1976-12,soil_movement_t_ha,0.0,0.7611908583916811
+Greenmount,Burnt,1977-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-03,soil_movement_t_ha,0.0,16.148282459397237
+Greenmount,Burnt,1977-04,soil_movement_t_ha,0.0,1.8502866795165538
+Greenmount,Burnt,1977-05,soil_movement_t_ha,1.0,19.35545825496783
+Greenmount,Burnt,1977-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1977-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1978-12,soil_movement_t_ha,4.05,8.32174178445302
+Greenmount,Burnt,1979-01,soil_movement_t_ha,0.0,3.5514228089227506
+Greenmount,Burnt,1979-02,soil_movement_t_ha,0.0,7.277868945230597
+Greenmount,Burnt,1979-03,soil_movement_t_ha,26.55,27.854982762177798
+Greenmount,Burnt,1979-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1979-05,soil_movement_t_ha,0.0,1.0791041450826666
+Greenmount,Burnt,1979-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1979-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1979-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1979-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1979-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1979-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1979-12,soil_movement_t_ha,4.6,0.43644020965777647
+Greenmount,Burnt,1980-01,soil_movement_t_ha,20.02,11.730163428987034
+Greenmount,Burnt,1980-02,soil_movement_t_ha,100.0,40.08951410675081
+Greenmount,Burnt,1980-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1980-12,soil_movement_t_ha,0.0,0.9343457493851248
+Greenmount,Burnt,1981-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-02,soil_movement_t_ha,86.09299999999999,85.54859768008725
+Greenmount,Burnt,1981-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-04,soil_movement_t_ha,5.1198999999999995,22.675525750226477
+Greenmount,Burnt,1981-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1981-12,soil_movement_t_ha,2.14,2.3886978071703466
+Greenmount,Burnt,1982-01,soil_movement_t_ha,0.0,5.067201804532434
+Greenmount,Burnt,1982-02,soil_movement_t_ha,0.4,1.8193711474938183
+Greenmount,Burnt,1982-03,soil_movement_t_ha,16.200499999999998,12.891328060442493
+Greenmount,Burnt,1982-04,soil_movement_t_ha,10.6,2.3486865218352273
+Greenmount,Burnt,1982-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1982-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1982-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1982-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1982-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1982-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1982-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1982-12,soil_movement_t_ha,0.0,0.39298768031619435
+Greenmount,Burnt,1983-01,soil_movement_t_ha,0.0,2.0070278857845087
+Greenmount,Burnt,1983-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1983-03,soil_movement_t_ha,0.0,3.993163101116086
+Greenmount,Burnt,1983-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1983-05,soil_movement_t_ha,57.84460000000001,65.48631939601117
+Greenmount,Burnt,1983-06,soil_movement_t_ha,11.0,27.61874978327877
+Greenmount,Burnt,1983-07,soil_movement_t_ha,0.0,0.4443236235353587
+Greenmount,Burnt,1983-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1983-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1983-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1983-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1983-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-02,soil_movement_t_ha,0.5,3.15759037983445
+Greenmount,Burnt,1984-03,soil_movement_t_ha,16.1,2.3018418464721906
+Greenmount,Burnt,1984-04,soil_movement_t_ha,0.1,0.0
+Greenmount,Burnt,1984-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-07,soil_movement_t_ha,0.09999999999999999,2.626582315476202
+Greenmount,Burnt,1984-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1984-12,soil_movement_t_ha,4.3,0.0
+Greenmount,Burnt,1986-01,soil_movement_t_ha,0.5,19.20463682216977
+Greenmount,Burnt,1986-02,soil_movement_t_ha,16.8,8.205457297873402
+Greenmount,Burnt,1986-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-05,soil_movement_t_ha,0.0,1.64308109784964
+Greenmount,Burnt,1986-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1986-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Burnt,1976-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1976-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1976-12,suspended_t_ha,0.0,0.10609447323065471
+Greenmount,Burnt,1977-01,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-02,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-03,suspended_t_ha,0.0,1.626823621898478
+Greenmount,Burnt,1977-04,suspended_t_ha,0.0,0.18364570090667928
+Greenmount,Burnt,1977-05,suspended_t_ha,0.0,1.0067570240869776
+Greenmount,Burnt,1977-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-07,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1977-12,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-01,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-02,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-03,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-04,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-05,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-07,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1978-12,suspended_t_ha,0.45999999999999996,1.066054188147222
+Greenmount,Burnt,1979-01,suspended_t_ha,0.0,0.3707826672056636
+Greenmount,Burnt,1979-02,suspended_t_ha,0.0,0.7384149030586595
+Greenmount,Burnt,1979-03,suspended_t_ha,3.237,2.7962499003884806
+Greenmount,Burnt,1979-04,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1979-05,suspended_t_ha,0.0,0.10710385545594925
+Greenmount,Burnt,1979-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1979-07,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1979-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1979-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1979-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1979-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1979-12,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-01,suspended_t_ha,2.1,1.2009863490654988
+Greenmount,Burnt,1980-02,suspended_t_ha,8.179,4.067494880105623
+Greenmount,Burnt,1980-03,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-04,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-05,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-07,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1980-12,suspended_t_ha,0.0,0.10497186682687511
+Greenmount,Burnt,1981-01,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-02,suspended_t_ha,10.3903,8.679787989881747
+Greenmount,Burnt,1981-03,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-04,suspended_t_ha,0.29996500000000004,2.250604117690477
+Greenmount,Burnt,1981-05,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-07,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1981-12,suspended_t_ha,1.41,0.4682597034806874
+Greenmount,Burnt,1982-01,suspended_t_ha,0.0,0.5290360234307869
+Greenmount,Burnt,1982-02,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-03,suspended_t_ha,0.56,0.36916480904654486
+Greenmount,Burnt,1982-04,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-05,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-07,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1982-12,suspended_t_ha,0.0,0.06555508348359212
+Greenmount,Burnt,1983-01,suspended_t_ha,0.0,0.21704891390067732
+Greenmount,Burnt,1983-02,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1983-03,suspended_t_ha,0.0,0.3994377364871123
+Greenmount,Burnt,1983-04,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1983-05,suspended_t_ha,8.15961,6.499685242516789
+Greenmount,Burnt,1983-06,suspended_t_ha,1.1099999999999999,3.0691460917756967
+Greenmount,Burnt,1983-07,suspended_t_ha,0.0,0.07604315085879022
+Greenmount,Burnt,1983-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1983-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1983-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1983-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1983-12,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-01,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-02,suspended_t_ha,0.0,0.32037012644372853
+Greenmount,Burnt,1984-03,suspended_t_ha,1.52,0.23189405431388196
+Greenmount,Burnt,1984-04,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-05,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-07,suspended_t_ha,0.022005,0.43472505589288635
+Greenmount,Burnt,1984-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1984-12,suspended_t_ha,0.34,0.0
+Greenmount,Burnt,1986-01,suspended_t_ha,0.0261,1.986594701303593
+Greenmount,Burnt,1986-02,suspended_t_ha,2.8405,0.8325283129935748
+Greenmount,Burnt,1986-03,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-04,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-05,suspended_t_ha,0.0,0.16308001522226473
+Greenmount,Burnt,1986-06,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-07,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-08,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-09,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-10,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-11,suspended_t_ha,0.0,0.0
+Greenmount,Burnt,1986-12,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1976-10,runoff_mm,14.82,7.866030534351142
+Greenmount,Incorporated,1976-11,runoff_mm,6.6000000000000005,0.0
+Greenmount,Incorporated,1976-12,runoff_mm,0.0,0.45107084019769333
+Greenmount,Incorporated,1977-01,runoff_mm,12.37,11.951055139550714
+Greenmount,Incorporated,1977-02,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1977-03,runoff_mm,0.0,11.820735785953174
+Greenmount,Incorporated,1977-04,runoff_mm,0.0,1.4044585987261147
+Greenmount,Incorporated,1977-05,runoff_mm,0.44999999999999996,17.206553955433748
+Greenmount,Incorporated,1977-06,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1977-07,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1977-08,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1977-09,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1977-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1977-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1977-12,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-01,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-02,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-03,runoff_mm,0.0,0.7690804258556057
+Greenmount,Incorporated,1978-04,runoff_mm,0.0,0.042152633927437705
+Greenmount,Incorporated,1978-05,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-06,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-07,runoff_mm,0.6699999999999999,2.7458333333333327
+Greenmount,Incorporated,1978-08,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-09,runoff_mm,2.96,0.0
+Greenmount,Incorporated,1978-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1978-12,runoff_mm,0.7,8.595639306047975
+Greenmount,Incorporated,1979-01,runoff_mm,0.0,2.10408958130477
+Greenmount,Incorporated,1979-02,runoff_mm,0.0,5.921083772872442
+Greenmount,Incorporated,1979-03,runoff_mm,7.84,38.640193220140745
+Greenmount,Incorporated,1979-04,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1979-05,runoff_mm,0.0,0.4186046511627907
+Greenmount,Incorporated,1979-06,runoff_mm,0.099998,11.813851351351355
+Greenmount,Incorporated,1979-07,runoff_mm,0.0,0.24626532887402444
+Greenmount,Incorporated,1979-08,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1979-09,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1979-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1979-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1979-12,runoff_mm,0.0,0.26996805111821087
+Greenmount,Incorporated,1980-01,runoff_mm,0.0,7.158716301023996
+Greenmount,Incorporated,1980-02,runoff_mm,34.89,33.12714203565268
+Greenmount,Incorporated,1980-03,runoff_mm,0.0,0.0029239766081871343
+Greenmount,Incorporated,1980-04,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1980-05,runoff_mm,0.0,0.5710659898477157
+Greenmount,Incorporated,1980-06,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1980-07,runoff_mm,0.0,0.38940092165898577
+Greenmount,Incorporated,1980-08,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1980-09,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1980-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1980-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1980-12,runoff_mm,0.0,0.16351263508572325
+Greenmount,Incorporated,1981-01,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1981-02,runoff_mm,98.16,72.44944073448386
+Greenmount,Incorporated,1981-03,runoff_mm,0.0,0.1974790555035785
+Greenmount,Incorporated,1981-04,runoff_mm,14.69,16.883017429398123
+Greenmount,Incorporated,1981-05,runoff_mm,0.0,0.029801324503311258
+Greenmount,Incorporated,1981-06,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1981-07,runoff_mm,0.0,0.4223609534619747
+Greenmount,Incorporated,1981-08,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1981-09,runoff_mm,0.0,0.0026245313336903807
+Greenmount,Incorporated,1981-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1981-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1981-12,runoff_mm,26.349999999999998,16.17177716520567
+Greenmount,Incorporated,1982-01,runoff_mm,0.0,2.5178279314855794
+Greenmount,Incorporated,1982-02,runoff_mm,0.1,14.021057996023934
+Greenmount,Incorporated,1982-03,runoff_mm,23.3405,8.916308429331288
+Greenmount,Incorporated,1982-04,runoff_mm,2.11,1.3918854415274458
+Greenmount,Incorporated,1982-05,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1982-06,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1982-07,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1982-08,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1982-09,runoff_mm,0.0,0.014333706606942914
+Greenmount,Incorporated,1982-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1982-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1982-12,runoff_mm,0.0,0.5004780606764003
+Greenmount,Incorporated,1983-01,runoff_mm,0.0,0.4592347314201617
+Greenmount,Incorporated,1983-02,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1983-03,runoff_mm,0.0,2.3023468522732333
+Greenmount,Incorporated,1983-04,runoff_mm,0.0,0.9562560281082727
+Greenmount,Incorporated,1983-05,runoff_mm,75.66,56.65101284173623
+Greenmount,Incorporated,1983-06,runoff_mm,53.115,34.60673075103602
+Greenmount,Incorporated,1983-07,runoff_mm,0.0,1.8837541163556528
+Greenmount,Incorporated,1983-08,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1983-09,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1983-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1983-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1983-12,runoff_mm,0.0,0.004865938430983108
+Greenmount,Incorporated,1984-01,runoff_mm,0.0,0.0003696857670979641
+Greenmount,Incorporated,1984-02,runoff_mm,0.0,1.7953232944907676
+Greenmount,Incorporated,1984-03,runoff_mm,0.1,1.4689956331877734
+Greenmount,Incorporated,1984-04,runoff_mm,28.0,26.091576613362903
+Greenmount,Incorporated,1984-05,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1984-06,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1984-07,runoff_mm,16.422,10.13238631287412
+Greenmount,Incorporated,1984-08,runoff_mm,0.0,0.00010193679918450126
+Greenmount,Incorporated,1984-09,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1984-10,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1984-11,runoff_mm,0.0,0.0
+Greenmount,Incorporated,1984-12,runoff_mm,0.0,0.10214909335124236
+Greenmount,Incorporated,1976-10,soil_movement_t_ha,16.1,0.027536283171779724
+Greenmount,Incorporated,1976-11,soil_movement_t_ha,3.5,0.0
+Greenmount,Incorporated,1976-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-01,soil_movement_t_ha,1.5,1.1644690293313247
+Greenmount,Incorporated,1977-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-03,soil_movement_t_ha,0.0,3.563188327320482
+Greenmount,Incorporated,1977-04,soil_movement_t_ha,0.0,0.5741282550152753
+Greenmount,Incorporated,1977-05,soil_movement_t_ha,0.0,4.011448334873187
+Greenmount,Incorporated,1977-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-12,soil_movement_t_ha,0.1,0.19753908855517496
+Greenmount,Incorporated,1979-01,soil_movement_t_ha,0.0,0.22298038172210838
+Greenmount,Incorporated,1979-02,soil_movement_t_ha,0.0,1.2171822941998627
+Greenmount,Incorporated,1979-03,soil_movement_t_ha,6.1,11.560427397660867
+Greenmount,Incorporated,1979-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-02,soil_movement_t_ha,5.0,6.602925951584135
+Greenmount,Incorporated,1980-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-02,soil_movement_t_ha,56.104,14.523210067981205
+Greenmount,Incorporated,1981-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-04,soil_movement_t_ha,10.25023,5.403369906196572
+Greenmount,Incorporated,1981-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-12,soil_movement_t_ha,1.03,0.6094314950920529
+Greenmount,Incorporated,1982-01,soil_movement_t_ha,0.0,0.2643727678879892
+Greenmount,Incorporated,1982-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-03,soil_movement_t_ha,0.481096,2.6538458741229647
+Greenmount,Incorporated,1982-04,soil_movement_t_ha,5.2,0.604172759915517
+Greenmount,Incorporated,1982-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-03,soil_movement_t_ha,0.0,0.6943537861420647
+Greenmount,Incorporated,1983-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-05,soil_movement_t_ha,27.16163,25.4917663014067
+Greenmount,Incorporated,1983-06,soil_movement_t_ha,2.0000999999999998,14.114602142933032
+Greenmount,Incorporated,1983-07,soil_movement_t_ha,0.0,0.4462418987035114
+Greenmount,Incorporated,1983-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-02,soil_movement_t_ha,0.0,0.3733516541297065
+Greenmount,Incorporated,1984-03,soil_movement_t_ha,0.3,0.44280729963353654
+Greenmount,Incorporated,1984-04,soil_movement_t_ha,0.1,0.0
+Greenmount,Incorporated,1984-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-07,soil_movement_t_ha,0.09999999999999999,2.2155081380363626
+Greenmount,Incorporated,1984-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Incorporated,1976-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1976-11,suspended_t_ha,3.5,0.0
+Greenmount,Incorporated,1976-12,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-01,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-02,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-03,suspended_t_ha,0.0,0.5573685781386657
+Greenmount,Incorporated,1977-04,suspended_t_ha,0.0,0.08031571512808258
+Greenmount,Incorporated,1977-05,suspended_t_ha,0.0,0.5417583919341336
+Greenmount,Incorporated,1977-06,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-07,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1977-12,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-01,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-02,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-03,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-04,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-05,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-06,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-07,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1978-12,suspended_t_ha,0.03,0.059333988855214896
+Greenmount,Incorporated,1979-01,suspended_t_ha,0.0,0.0511721934639382
+Greenmount,Incorporated,1979-02,suspended_t_ha,0.0,0.21905604463563905
+Greenmount,Incorporated,1979-03,suspended_t_ha,0.5168,1.8078700754580161
+Greenmount,Incorporated,1979-04,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-05,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-06,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-07,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1979-12,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-01,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-02,suspended_t_ha,1.85,1.202011976915512
+Greenmount,Incorporated,1980-03,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-04,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-05,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-06,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-07,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1980-12,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-01,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-02,suspended_t_ha,7.3737,2.6253410364790017
+Greenmount,Incorporated,1981-03,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-04,suspended_t_ha,0.6600423,0.8268315937931806
+Greenmount,Incorporated,1981-05,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-06,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-07,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1981-12,suspended_t_ha,0.21,0.19943739533692445
+Greenmount,Incorporated,1982-01,suspended_t_ha,0.0,0.06067141118190878
+Greenmount,Incorporated,1982-02,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-03,suspended_t_ha,0.081196,0.12469628232304146
+Greenmount,Incorporated,1982-04,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-05,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-06,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-07,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1982-12,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-01,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-02,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-03,suspended_t_ha,0.0,0.10784559792810876
+Greenmount,Incorporated,1983-04,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-05,suspended_t_ha,2.5397499999999997,3.4427411663142893
+Greenmount,Incorporated,1983-06,suspended_t_ha,0.13001000000000001,1.9691350183325713
+Greenmount,Incorporated,1983-07,suspended_t_ha,0.0,0.07625091028812386
+Greenmount,Incorporated,1983-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1983-12,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-01,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-02,suspended_t_ha,0.0,0.06463260191705683
+Greenmount,Incorporated,1984-03,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-04,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-05,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-06,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-07,suspended_t_ha,0.021802,0.3758589269551063
+Greenmount,Incorporated,1984-08,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-09,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-10,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-11,suspended_t_ha,0.0,0.0
+Greenmount,Incorporated,1984-12,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1978-12,runoff_mm,0.69,7.2469832854635134
+Greenmount,Mulch,1979-01,runoff_mm,0.0,1.5729605866177805
+Greenmount,Mulch,1979-02,runoff_mm,0.0,5.0606298431255805
+Greenmount,Mulch,1979-03,runoff_mm,4.52,34.1678272457503
+Greenmount,Mulch,1979-04,runoff_mm,0.0,0.0
+Greenmount,Mulch,1979-05,runoff_mm,0.0,0.2095238095238094
+Greenmount,Mulch,1979-06,runoff_mm,0.099998,10.451612903225806
+Greenmount,Mulch,1979-07,runoff_mm,0.0,0.18251900108577612
+Greenmount,Mulch,1979-08,runoff_mm,0.0,0.0
+Greenmount,Mulch,1979-09,runoff_mm,0.0,0.0
+Greenmount,Mulch,1979-10,runoff_mm,0.0,0.0
+Greenmount,Mulch,1979-11,runoff_mm,0.0,0.0
+Greenmount,Mulch,1979-12,runoff_mm,0.0,0.11185722928009664
+Greenmount,Mulch,1980-01,runoff_mm,0.0,5.736774415200312
+Greenmount,Mulch,1980-02,runoff_mm,29.93,30.319215902816122
+Greenmount,Mulch,1980-03,runoff_mm,0.0,0.0
+Greenmount,Mulch,1980-04,runoff_mm,0.0,0.0
+Greenmount,Mulch,1980-05,runoff_mm,0.0,0.3842207163601158
+Greenmount,Mulch,1980-06,runoff_mm,0.0,0.0
+Greenmount,Mulch,1980-07,runoff_mm,0.0,0.31388638412984654
+Greenmount,Mulch,1980-08,runoff_mm,0.0,0.0
+Greenmount,Mulch,1980-09,runoff_mm,0.0,0.0
+Greenmount,Mulch,1980-10,runoff_mm,0.0,0.0
+Greenmount,Mulch,1980-11,runoff_mm,0.0,0.0
+Greenmount,Mulch,1980-12,runoff_mm,0.0,0.025635439360929425
+Greenmount,Mulch,1981-01,runoff_mm,0.0,0.0
+Greenmount,Mulch,1981-02,runoff_mm,50.919999999999995,67.27214663627716
+Greenmount,Mulch,1981-03,runoff_mm,0.0,0.005717619603267199
+Greenmount,Mulch,1981-04,runoff_mm,13.9,14.27814107627984
+Greenmount,Mulch,1981-05,runoff_mm,0.0,0.0011207970112079755
+Greenmount,Mulch,1981-06,runoff_mm,0.0,0.0
+Greenmount,Mulch,1981-07,runoff_mm,0.0,0.30766703176341736
+Greenmount,Mulch,1981-08,runoff_mm,0.0,0.0
+Greenmount,Mulch,1981-09,runoff_mm,0.0,0.0013333333333333333
+Greenmount,Mulch,1981-10,runoff_mm,0.0,0.0
+Greenmount,Mulch,1981-11,runoff_mm,0.0,0.0
+Greenmount,Mulch,1981-12,runoff_mm,14.299999999999999,13.799197692569168
+Greenmount,Mulch,1982-01,runoff_mm,0.0,1.9100358422939063
+Greenmount,Mulch,1982-02,runoff_mm,3.41,11.944117775736096
+Greenmount,Mulch,1982-03,runoff_mm,25.9902,7.15578283560028
+Greenmount,Mulch,1982-04,runoff_mm,0.1,1.0401805869074487
+Greenmount,Mulch,1982-05,runoff_mm,0.0,0.0
+Greenmount,Mulch,1982-06,runoff_mm,0.0,0.0
+Greenmount,Mulch,1982-07,runoff_mm,0.0,0.0
+Greenmount,Mulch,1982-08,runoff_mm,0.0,0.0
+Greenmount,Mulch,1982-09,runoff_mm,0.0,0.010925306577480467
+Greenmount,Mulch,1982-10,runoff_mm,0.0,0.0
+Greenmount,Mulch,1982-11,runoff_mm,0.0,0.0
+Greenmount,Mulch,1982-12,runoff_mm,0.0,0.22932234889462128
+Greenmount,Mulch,1983-01,runoff_mm,0.0,0.27891777933942347
+Greenmount,Mulch,1983-02,runoff_mm,0.0,0.0
+Greenmount,Mulch,1983-03,runoff_mm,0.0,1.6427307377081781
+Greenmount,Mulch,1983-04,runoff_mm,0.0,0.638552636426505
+Greenmount,Mulch,1983-05,runoff_mm,70.17,53.86941707024184
+Greenmount,Mulch,1983-06,runoff_mm,67.45,34.63949408892931
+Greenmount,Mulch,1983-07,runoff_mm,0.0,1.6711229946524064
+Greenmount,Mulch,1983-08,runoff_mm,0.0,0.0
+Greenmount,Mulch,1983-09,runoff_mm,0.0,0.0
+Greenmount,Mulch,1983-10,runoff_mm,0.0,0.0
+Greenmount,Mulch,1983-11,runoff_mm,0.0,0.0
+Greenmount,Mulch,1983-12,runoff_mm,0.0,0.0
+Greenmount,Mulch,1984-01,runoff_mm,0.0,0.0
+Greenmount,Mulch,1984-02,runoff_mm,0.0,1.3088489103407919
+Greenmount,Mulch,1984-03,runoff_mm,0.19,1.1753138075313811
+Greenmount,Mulch,1984-04,runoff_mm,36.269999999999996,24.293734857637713
+Greenmount,Mulch,1984-05,runoff_mm,0.0,0.0
+Greenmount,Mulch,1984-06,runoff_mm,0.0,0.0
+Greenmount,Mulch,1984-07,runoff_mm,27.233,9.7879885271291
+Greenmount,Mulch,1984-08,runoff_mm,0.0,0.00010193679918450126
+Greenmount,Mulch,1984-09,runoff_mm,0.0,0.0
+Greenmount,Mulch,1984-10,runoff_mm,0.0,0.0
+Greenmount,Mulch,1984-11,runoff_mm,0.0,0.0
+Greenmount,Mulch,1984-12,runoff_mm,0.0,0.01832593532022819
+Greenmount,Mulch,1978-12,soil_movement_t_ha,0.1,0.10450658110319233
+Greenmount,Mulch,1979-01,soil_movement_t_ha,0.0,0.08702195909440258
+Greenmount,Mulch,1979-02,soil_movement_t_ha,0.0,0.4845403866186654
+Greenmount,Mulch,1979-03,soil_movement_t_ha,1.1,5.433525835949627
+Greenmount,Mulch,1979-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1979-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-02,soil_movement_t_ha,2.0,2.800102195130791
+Greenmount,Mulch,1980-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1980-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-02,soil_movement_t_ha,11.18319,6.299346017767017
+Greenmount,Mulch,1981-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-04,soil_movement_t_ha,0.124604,2.839143320375128
+Greenmount,Mulch,1981-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1981-12,soil_movement_t_ha,1.0,0.22751721760538493
+Greenmount,Mulch,1982-01,soil_movement_t_ha,0.0,0.10567020073550788
+Greenmount,Mulch,1982-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-03,soil_movement_t_ha,0.6440119999999999,1.1060264285780992
+Greenmount,Mulch,1982-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1982-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-03,soil_movement_t_ha,0.0,0.28575011474424894
+Greenmount,Mulch,1983-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-05,soil_movement_t_ha,12.219339000000002,16.14190146248218
+Greenmount,Mulch,1983-06,soil_movement_t_ha,3.0001,10.29203067083789
+Greenmount,Mulch,1983-07,soil_movement_t_ha,0.0,0.3314910381217089
+Greenmount,Mulch,1983-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1983-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-02,soil_movement_t_ha,0.0,0.13257101067632698
+Greenmount,Mulch,1984-03,soil_movement_t_ha,0.2,0.1863283236156698
+Greenmount,Mulch,1984-04,soil_movement_t_ha,0.1,0.0
+Greenmount,Mulch,1984-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-07,soil_movement_t_ha,0.09999999999999999,1.8062213100012348
+Greenmount,Mulch,1984-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1984-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Mulch,1978-12,suspended_t_ha,0.01,0.037651113970716854
+Greenmount,Mulch,1979-01,suspended_t_ha,0.0,0.025345629741277874
+Greenmount,Mulch,1979-02,suspended_t_ha,0.0,0.11539426174583668
+Greenmount,Mulch,1979-03,suspended_t_ha,0.096,1.0725658879224063
+Greenmount,Mulch,1979-04,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-05,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-06,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-07,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-08,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-09,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-10,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-11,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1979-12,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-01,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-02,suspended_t_ha,0.5986,0.6758468828715344
+Greenmount,Mulch,1980-03,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-04,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-05,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-06,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-07,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-08,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-09,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-10,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-11,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1980-12,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-01,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-02,suspended_t_ha,2.19374,1.5082334497681922
+Greenmount,Mulch,1981-03,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-04,suspended_t_ha,0.0645956,0.5172785446874675
+Greenmount,Mulch,1981-05,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-06,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-07,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-08,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-09,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-10,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-11,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1981-12,suspended_t_ha,0.14,0.09731356680122108
+Greenmount,Mulch,1982-01,suspended_t_ha,0.0,0.030777033870534452
+Greenmount,Mulch,1982-02,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-03,suspended_t_ha,0.24406199999999997,0.06515210560454307
+Greenmount,Mulch,1982-04,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-05,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-06,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-07,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-08,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-09,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-10,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-11,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1982-12,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-01,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-02,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-03,suspended_t_ha,0.0,0.05460156018458946
+Greenmount,Mulch,1983-04,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-05,suspended_t_ha,1.8042589999999998,2.530378830740811
+Greenmount,Mulch,1983-06,suspended_t_ha,0.51996,1.6121398071723982
+Greenmount,Mulch,1983-07,suspended_t_ha,0.0,0.060451927946509845
+Greenmount,Mulch,1983-08,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-09,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-10,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-11,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1983-12,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-01,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-02,suspended_t_ha,0.0,0.030238089001791178
+Greenmount,Mulch,1984-03,suspended_t_ha,0.04,0.0368899413679517
+Greenmount,Mulch,1984-04,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-05,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-06,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-07,suspended_t_ha,0.017695000000000002,0.3274153547387712
+Greenmount,Mulch,1984-08,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-09,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-10,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-11,suspended_t_ha,0.0,0.0
+Greenmount,Mulch,1984-12,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1978-12,runoff_mm,0.0,5.094736842105263
+Greenmount,Zero till,1979-01,runoff_mm,0.0,2.1787046123650624
+Greenmount,Zero till,1979-02,runoff_mm,0.0,6.247164187721463
+Greenmount,Zero till,1979-03,runoff_mm,0.0,38.13232919515072
+Greenmount,Zero till,1979-04,runoff_mm,0.0,0.0
+Greenmount,Zero till,1979-05,runoff_mm,0.0,0.3031390134529147
+Greenmount,Zero till,1979-06,runoff_mm,0.0,11.813851351351355
+Greenmount,Zero till,1979-07,runoff_mm,0.0,0.9697986577181205
+Greenmount,Zero till,1979-08,runoff_mm,0.0,0.0
+Greenmount,Zero till,1979-09,runoff_mm,0.0,0.0
+Greenmount,Zero till,1979-10,runoff_mm,0.0,0.0
+Greenmount,Zero till,1979-11,runoff_mm,0.0,0.0
+Greenmount,Zero till,1979-12,runoff_mm,0.0,0.7508138711960364
+Greenmount,Zero till,1980-01,runoff_mm,0.0,7.835849177635799
+Greenmount,Zero till,1980-02,runoff_mm,20.83,34.463327475102524
+Greenmount,Zero till,1980-03,runoff_mm,0.0,0.014560770156437971
+Greenmount,Zero till,1980-04,runoff_mm,0.0,0.0
+Greenmount,Zero till,1980-05,runoff_mm,0.0,0.5035964035964033
+Greenmount,Zero till,1980-06,runoff_mm,0.0,0.0
+Greenmount,Zero till,1980-07,runoff_mm,0.0,1.3070407040704066
+Greenmount,Zero till,1980-08,runoff_mm,0.0,0.0
+Greenmount,Zero till,1980-09,runoff_mm,0.0,0.0
+Greenmount,Zero till,1980-10,runoff_mm,0.0,0.31075268817204305
+Greenmount,Zero till,1980-11,runoff_mm,0.0,0.0
+Greenmount,Zero till,1980-12,runoff_mm,0.0,0.7717338734054768
+Greenmount,Zero till,1981-01,runoff_mm,0.0,0.0
+Greenmount,Zero till,1981-02,runoff_mm,72.9,75.68719666655676
+Greenmount,Zero till,1981-03,runoff_mm,0.0,0.10438797101759026
+Greenmount,Zero till,1981-04,runoff_mm,25.09,16.09815043065682
+Greenmount,Zero till,1981-05,runoff_mm,0.0,0.0031446540880503146
+Greenmount,Zero till,1981-06,runoff_mm,0.0,0.0
+Greenmount,Zero till,1981-07,runoff_mm,0.0,1.0300390117035108
+Greenmount,Zero till,1981-08,runoff_mm,0.0,0.0
+Greenmount,Zero till,1981-09,runoff_mm,0.0,0.5408883082952316
+Greenmount,Zero till,1981-10,runoff_mm,0.0,0.0
+Greenmount,Zero till,1981-11,runoff_mm,0.0,0.0
+Greenmount,Zero till,1981-12,runoff_mm,37.64,21.64717142580903
+Greenmount,Zero till,1982-01,runoff_mm,0.0,2.955241982207001
+Greenmount,Zero till,1982-02,runoff_mm,10.82,14.44618871920113
+Greenmount,Zero till,1982-03,runoff_mm,28.6704,9.287107941116236
+Greenmount,Zero till,1982-04,runoff_mm,0.1,1.0938496583143502
+Greenmount,Zero till,1982-05,runoff_mm,0.0,0.0
+Greenmount,Zero till,1982-06,runoff_mm,0.0,0.0
+Greenmount,Zero till,1982-07,runoff_mm,0.0,0.0
+Greenmount,Zero till,1982-08,runoff_mm,0.0,0.0
+Greenmount,Zero till,1982-09,runoff_mm,0.0,0.6286493860845837
+Greenmount,Zero till,1982-10,runoff_mm,0.0,0.0
+Greenmount,Zero till,1982-11,runoff_mm,0.0,0.0
+Greenmount,Zero till,1982-12,runoff_mm,0.0,1.4992739441538907
+Greenmount,Zero till,1983-01,runoff_mm,0.0,1.1341342170671085
+Greenmount,Zero till,1983-02,runoff_mm,0.0,0.0
+Greenmount,Zero till,1983-03,runoff_mm,0.0,2.1754265999385294
+Greenmount,Zero till,1983-04,runoff_mm,0.01,0.8032003949176606
+Greenmount,Zero till,1983-05,runoff_mm,90.5294,53.457860888132515
+Greenmount,Zero till,1983-06,runoff_mm,65.01,37.09133187751237
+Greenmount,Zero till,1983-07,runoff_mm,0.0,3.054399008674101
+Greenmount,Zero till,1983-08,runoff_mm,0.0,0.0
+Greenmount,Zero till,1983-09,runoff_mm,0.0,0.0
+Greenmount,Zero till,1983-10,runoff_mm,0.0,0.03829787234042549
+Greenmount,Zero till,1983-11,runoff_mm,0.0,0.00500782472613455
+Greenmount,Zero till,1983-12,runoff_mm,0.0,0.19299655568312263
+Greenmount,Zero till,1984-01,runoff_mm,0.0,0.15174511281549236
+Greenmount,Zero till,1984-02,runoff_mm,2.28,2.860360795316045
+Greenmount,Zero till,1984-03,runoff_mm,4.28,1.8875576036866364
+Greenmount,Zero till,1984-04,runoff_mm,42.33,27.661581016540808
+Greenmount,Zero till,1984-05,runoff_mm,0.0,0.0
+Greenmount,Zero till,1984-06,runoff_mm,0.0,0.0
+Greenmount,Zero till,1984-07,runoff_mm,19.792,13.78573066722875
+Greenmount,Zero till,1984-08,runoff_mm,0.0,0.14497041420118342
+Greenmount,Zero till,1984-09,runoff_mm,0.0,0.0
+Greenmount,Zero till,1984-10,runoff_mm,0.0,0.0
+Greenmount,Zero till,1984-11,runoff_mm,0.0,0.0
+Greenmount,Zero till,1984-12,runoff_mm,0.0,0.4434554973821985
+Greenmount,Zero till,1978-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-01,soil_movement_t_ha,0.0,0.036449633673306156
+Greenmount,Zero till,1979-02,soil_movement_t_ha,0.0,0.12962884308470968
+Greenmount,Zero till,1979-03,soil_movement_t_ha,0.1,1.2905323583654522
+Greenmount,Zero till,1979-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-06,soil_movement_t_ha,0.0,0.5470056924310926
+Greenmount,Zero till,1979-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1979-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-02,soil_movement_t_ha,1.0,0.6833135640710613
+Greenmount,Zero till,1980-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-07,soil_movement_t_ha,0.0,0.13123196728282635
+Greenmount,Zero till,1980-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1980-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-02,soil_movement_t_ha,3.1203399999999997,1.5206800176019004
+Greenmount,Zero till,1981-03,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-04,soil_movement_t_ha,0.30000000000000004,0.5488939798991962
+Greenmount,Zero till,1981-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-07,soil_movement_t_ha,0.0,0.09404351489604411
+Greenmount,Zero till,1981-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1981-12,soil_movement_t_ha,1.03,0.2550917431957502
+Greenmount,Zero till,1982-01,soil_movement_t_ha,0.0,0.048907019459131326
+Greenmount,Zero till,1982-02,soil_movement_t_ha,0.0099999,0.426746595684045
+Greenmount,Zero till,1982-03,soil_movement_t_ha,0.120295,0.3143481923697395
+Greenmount,Zero till,1982-04,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-07,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1982-12,soil_movement_t_ha,0.0,0.014739043941961244
+Greenmount,Zero till,1983-01,soil_movement_t_ha,0.0,0.017797722116375182
+Greenmount,Zero till,1983-02,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1983-03,soil_movement_t_ha,0.0,0.07238499926696643
+Greenmount,Zero till,1983-04,soil_movement_t_ha,8.697e-05,0.0
+Greenmount,Zero till,1983-05,soil_movement_t_ha,5.257474,1.8227372235201202
+Greenmount,Zero till,1983-06,soil_movement_t_ha,2.0000999999999998,1.7443809267762993
+Greenmount,Zero till,1983-07,soil_movement_t_ha,0.0,0.2999519130717471
+Greenmount,Zero till,1983-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1983-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1983-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1983-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1983-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-01,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-02,soil_movement_t_ha,0.047,0.05863576281636349
+Greenmount,Zero till,1984-03,soil_movement_t_ha,0.6,0.0643595057605804
+Greenmount,Zero till,1984-04,soil_movement_t_ha,0.1,0.0
+Greenmount,Zero till,1984-05,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-06,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-07,soil_movement_t_ha,0.09999999999999999,1.3061944401396728
+Greenmount,Zero till,1984-08,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-09,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-10,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-11,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1984-12,soil_movement_t_ha,0.0,0.0
+Greenmount,Zero till,1978-12,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-01,suspended_t_ha,0.0,0.01645962758954886
+Greenmount,Zero till,1979-02,suspended_t_ha,0.0,0.05407847598472973
+Greenmount,Zero till,1979-03,suspended_t_ha,0.0,0.17221114543993873
+Greenmount,Zero till,1979-04,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-05,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-06,suspended_t_ha,0.0,0.17006436514016485
+Greenmount,Zero till,1979-07,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-08,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-09,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-10,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-11,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1979-12,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-01,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-02,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-03,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-04,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-05,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-06,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-07,suspended_t_ha,0.0,0.030718927475393322
+Greenmount,Zero till,1980-08,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-09,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-10,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-11,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1980-12,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-01,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-02,suspended_t_ha,0.480045,0.639064070797166
+Greenmount,Zero till,1981-03,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-04,suspended_t_ha,0.17,0.19091299539644763
+Greenmount,Zero till,1981-05,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-06,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-07,suspended_t_ha,0.0,0.022794473003290783
+Greenmount,Zero till,1981-08,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-09,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-10,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-11,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1981-12,suspended_t_ha,0.32999999999999996,0.12887140161825952
+Greenmount,Zero till,1982-01,suspended_t_ha,0.0,0.022085032020545525
+Greenmount,Zero till,1982-02,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-03,suspended_t_ha,0.020297000000000003,0.03159433440282097
+Greenmount,Zero till,1982-04,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-05,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-06,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-07,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-08,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-09,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-10,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-11,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1982-12,suspended_t_ha,0.0,0.007130722188791957
+Greenmount,Zero till,1983-01,suspended_t_ha,0.0,0.008227780599351042
+Greenmount,Zero till,1983-02,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1983-03,suspended_t_ha,0.0,0.025176514113643793
+Greenmount,Zero till,1983-04,suspended_t_ha,8.697e-05,0.0
+Greenmount,Zero till,1983-05,suspended_t_ha,1.247409,0.6339734737603379
+Greenmount,Zero till,1983-06,suspended_t_ha,0.50002,0.5362044349238185
+Greenmount,Zero till,1983-07,suspended_t_ha,0.0,0.07078595369690778
+Greenmount,Zero till,1983-08,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1983-09,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1983-10,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1983-11,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1983-12,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-01,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-02,suspended_t_ha,0.0453,0.023217357090574767
+Greenmount,Zero till,1984-03,suspended_t_ha,0.14,0.02238513533933063
+Greenmount,Zero till,1984-04,suspended_t_ha,0.0015,0.0
+Greenmount,Zero till,1984-05,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-06,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-07,suspended_t_ha,0.029702,0.31186188507598545
+Greenmount,Zero till,1984-08,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-09,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-10,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-11,suspended_t_ha,0.0,0.0
+Greenmount,Zero till,1984-12,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-01,runoff_mm,0.0,0.0
+Greenwood,Burnt,1979-02,runoff_mm,0.0,0.07658227848101261
+Greenwood,Burnt,1979-03,runoff_mm,13.4,15.321278492206796
+Greenwood,Burnt,1979-04,runoff_mm,0.0,1.92063492063492
+Greenwood,Burnt,1979-05,runoff_mm,0.0,0.13587097149021254
+Greenwood,Burnt,1979-06,runoff_mm,0.6,20.814985308521056
+Greenwood,Burnt,1979-07,runoff_mm,0.0,1.4613259668508287
+Greenwood,Burnt,1979-08,runoff_mm,0.0,0.0
+Greenwood,Burnt,1979-09,runoff_mm,0.0,0.0
+Greenwood,Burnt,1979-10,runoff_mm,0.0,0.0
+Greenwood,Burnt,1979-11,runoff_mm,0.0,0.0
+Greenwood,Burnt,1979-12,runoff_mm,0.0,5.5795477903391575
+Greenwood,Burnt,1980-01,runoff_mm,16.38,23.22967604947077
+Greenwood,Burnt,1980-02,runoff_mm,29.35,24.01823153503826
+Greenwood,Burnt,1980-03,runoff_mm,0.0,0.16808565098105072
+Greenwood,Burnt,1980-04,runoff_mm,0.0,0.0
+Greenwood,Burnt,1980-05,runoff_mm,0.0,2.351554814436185
+Greenwood,Burnt,1980-06,runoff_mm,0.0,0.0
+Greenwood,Burnt,1980-07,runoff_mm,0.0,1.0461873638344221
+Greenwood,Burnt,1980-08,runoff_mm,0.0,0.0
+Greenwood,Burnt,1980-09,runoff_mm,0.0,0.0
+Greenwood,Burnt,1980-10,runoff_mm,0.0,0.0
+Greenwood,Burnt,1980-11,runoff_mm,8.37,11.755555555555556
+Greenwood,Burnt,1980-12,runoff_mm,4.48,3.7539143325123385
+Greenwood,Burnt,1981-01,runoff_mm,0.0,2.863157894736842
+Greenwood,Burnt,1981-02,runoff_mm,144.73000000000002,109.09584157331136
+Greenwood,Burnt,1981-03,runoff_mm,0.0,0.00019193857965450918
+Greenwood,Burnt,1981-04,runoff_mm,10.469999999999999,20.42265399503377
+Greenwood,Burnt,1981-05,runoff_mm,0.0,0.40745936062623184
+Greenwood,Burnt,1981-06,runoff_mm,2.84,7.313445665296157
+Greenwood,Burnt,1981-07,runoff_mm,0.0,2.512401055408971
+Greenwood,Burnt,1981-08,runoff_mm,0.0,0.0
+Greenwood,Burnt,1981-09,runoff_mm,0.0,0.0
+Greenwood,Burnt,1981-10,runoff_mm,0.0,0.0
+Greenwood,Burnt,1981-11,runoff_mm,0.0,0.0
+Greenwood,Burnt,1981-12,runoff_mm,21.46,15.22227210510674
+Greenwood,Burnt,1982-01,runoff_mm,0.22,2.1749281391217057
+Greenwood,Burnt,1982-02,runoff_mm,0.0,2.4963800904977376
+Greenwood,Burnt,1982-03,runoff_mm,0.0,5.1958038802827495
+Greenwood,Burnt,1982-04,runoff_mm,0.0,1.6748890142148567
+Greenwood,Burnt,1982-05,runoff_mm,0.0,0.0
+Greenwood,Burnt,1982-06,runoff_mm,0.0,0.0
+Greenwood,Burnt,1982-07,runoff_mm,0.0,0.0
+Greenwood,Burnt,1982-08,runoff_mm,0.0,0.0
+Greenwood,Burnt,1982-09,runoff_mm,0.0,0.0
+Greenwood,Burnt,1982-10,runoff_mm,0.0,0.0
+Greenwood,Burnt,1982-11,runoff_mm,0.0,0.0
+Greenwood,Burnt,1982-12,runoff_mm,24.22,11.060357674887833
+Greenwood,Burnt,1983-01,runoff_mm,0.0,2.8850102941770133
+Greenwood,Burnt,1983-02,runoff_mm,0.0,0.0
+Greenwood,Burnt,1983-03,runoff_mm,0.0,3.8253450908326476
+Greenwood,Burnt,1983-04,runoff_mm,2.9,14.75536386219669
+Greenwood,Burnt,1983-05,runoff_mm,48.449999999999996,37.081097228884005
+Greenwood,Burnt,1983-06,runoff_mm,58.93,39.92714875753903
+Greenwood,Burnt,1983-07,runoff_mm,0.0,0.0
+Greenwood,Burnt,1983-08,runoff_mm,0.0,0.0
+Greenwood,Burnt,1983-09,runoff_mm,0.0,0.0
+Greenwood,Burnt,1983-10,runoff_mm,0.0,0.0
+Greenwood,Burnt,1983-11,runoff_mm,1.1,1.7730627306273063
+Greenwood,Burnt,1983-12,runoff_mm,1.1,1.5929133858267717
+Greenwood,Burnt,1984-01,runoff_mm,0.0,0.31311437996638924
+Greenwood,Burnt,1984-02,runoff_mm,0.0,0.0
+Greenwood,Burnt,1984-03,runoff_mm,11.21,6.943822308506993
+Greenwood,Burnt,1984-04,runoff_mm,27.41,35.37217848437923
+Greenwood,Burnt,1979-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1979-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1979-03,soil_movement_t_ha,4.0,1.46508798419918
+Greenwood,Burnt,1979-04,soil_movement_t_ha,0.0,0.8867809945969525
+Greenwood,Burnt,1979-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1979-06,soil_movement_t_ha,0.1,7.043182465041619
+Greenwood,Burnt,1979-07,soil_movement_t_ha,0.0,0.12490662359339191
+Greenwood,Burnt,1979-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1979-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1979-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1979-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1979-12,soil_movement_t_ha,0.0,1.4452678675248127
+Greenwood,Burnt,1980-01,soil_movement_t_ha,19.22,9.643561186245867
+Greenwood,Burnt,1980-02,soil_movement_t_ha,30.0,10.223632974615231
+Greenwood,Burnt,1980-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1980-04,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1980-05,soil_movement_t_ha,0.0,1.0512744434722854
+Greenwood,Burnt,1980-06,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1980-07,soil_movement_t_ha,0.0,0.07777127289063798
+Greenwood,Burnt,1980-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1980-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1980-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1980-11,soil_movement_t_ha,8.0,0.17305131498972665
+Greenwood,Burnt,1980-12,soil_movement_t_ha,6.998600000000001,1.4385433686475446
+Greenwood,Burnt,1981-01,soil_movement_t_ha,0.0,1.222761863350413
+Greenwood,Burnt,1981-02,soil_movement_t_ha,95.27,46.32382286310167
+Greenwood,Burnt,1981-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1981-04,soil_movement_t_ha,1.21,9.32271472744031
+Greenwood,Burnt,1981-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1981-06,soil_movement_t_ha,0.1,3.1935739461274704
+Greenwood,Burnt,1981-07,soil_movement_t_ha,0.0,0.28477549088332
+Greenwood,Burnt,1981-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1981-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1981-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1981-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1981-12,soil_movement_t_ha,5.17,3.7674798579165403
+Greenwood,Burnt,1982-01,soil_movement_t_ha,0.1,0.7341573896583914
+Greenwood,Burnt,1982-02,soil_movement_t_ha,0.0,0.8048580986844135
+Greenwood,Burnt,1982-03,soil_movement_t_ha,0.0,1.8132184790143302
+Greenwood,Burnt,1982-04,soil_movement_t_ha,0.0,0.4659561268575591
+Greenwood,Burnt,1982-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1982-06,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1982-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1982-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1982-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1982-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1982-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1982-12,soil_movement_t_ha,6.23,0.14447175203314525
+Greenwood,Burnt,1983-01,soil_movement_t_ha,0.0,1.2095307813024223
+Greenwood,Burnt,1983-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1983-03,soil_movement_t_ha,0.0,1.5421758415754796
+Greenwood,Burnt,1983-04,soil_movement_t_ha,0.02,7.014599781100914
+Greenwood,Burnt,1983-05,soil_movement_t_ha,5.5304,17.855191012932462
+Greenwood,Burnt,1983-06,soil_movement_t_ha,1.9103,13.10419641779808
+Greenwood,Burnt,1983-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1983-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1983-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1983-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1983-11,soil_movement_t_ha,0.1,0.00432170774029777
+Greenwood,Burnt,1983-12,soil_movement_t_ha,0.1,0.2502616284829489
+Greenwood,Burnt,1984-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1984-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Burnt,1984-03,soil_movement_t_ha,9.0,2.9806829397491557
+Greenwood,Burnt,1984-04,soil_movement_t_ha,0.16998000000000002,16.31370015451573
+Greenwood,Burnt,1979-01,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-02,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-03,suspended_t_ha,0.66,0.31421026443125905
+Greenwood,Burnt,1979-04,suspended_t_ha,0.0,0.18668177016153112
+Greenwood,Burnt,1979-05,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-06,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-07,suspended_t_ha,0.0,0.0488052458591227
+Greenwood,Burnt,1979-08,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-09,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-10,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-11,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1979-12,suspended_t_ha,0.0,0.3760757739116764
+Greenwood,Burnt,1980-01,suspended_t_ha,3.96,2.0890257633526867
+Greenwood,Burnt,1980-02,suspended_t_ha,3.1,2.2146831721765117
+Greenwood,Burnt,1980-03,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1980-04,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1980-05,suspended_t_ha,0.0,0.2179282369148949
+Greenwood,Burnt,1980-06,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1980-07,suspended_t_ha,0.0,0.03198385007180023
+Greenwood,Burnt,1980-08,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1980-09,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1980-10,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1980-11,suspended_t_ha,1.17,0.12887095131541076
+Greenwood,Burnt,1980-12,suspended_t_ha,0.42003,0.3116228642890745
+Greenwood,Burnt,1981-01,suspended_t_ha,0.0,0.26487943464571334
+Greenwood,Burnt,1981-02,suspended_t_ha,21.409,10.034846831897143
+Greenwood,Burnt,1981-03,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1981-04,suspended_t_ha,0.42,1.9706776103667956
+Greenwood,Burnt,1981-05,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1981-06,suspended_t_ha,0.01,0.662024977262991
+Greenwood,Burnt,1981-07,suspended_t_ha,0.0,0.10033197881835325
+Greenwood,Burnt,1981-08,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1981-09,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1981-10,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1981-11,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1981-12,suspended_t_ha,2.13,0.9231214936246216
+Greenwood,Burnt,1982-01,suspended_t_ha,0.002,0.15903603157924062
+Greenwood,Burnt,1982-02,suspended_t_ha,0.0,0.17435149438288963
+Greenwood,Burnt,1982-03,suspended_t_ha,0.0,0.39111749093721854
+Greenwood,Burnt,1982-04,suspended_t_ha,0.0,0.0986684761931392
+Greenwood,Burnt,1982-05,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1982-06,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1982-07,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1982-08,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1982-09,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1982-10,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1982-11,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1982-12,suspended_t_ha,1.19,0.05134108752808975
+Greenwood,Burnt,1983-01,suspended_t_ha,0.0,0.26201326614825954
+Greenwood,Burnt,1983-02,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1983-03,suspended_t_ha,0.0,0.32913029765193286
+Greenwood,Burnt,1983-04,suspended_t_ha,0.02,1.4562544352850142
+Greenwood,Burnt,1983-05,suspended_t_ha,0.9583,3.7013648732626407
+Greenwood,Burnt,1983-06,suspended_t_ha,0.6100000000000001,3.1263307784046783
+Greenwood,Burnt,1983-07,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1983-08,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1983-09,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1983-10,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1983-11,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1983-12,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1984-01,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1984-02,suspended_t_ha,0.0,0.0
+Greenwood,Burnt,1984-03,suspended_t_ha,0.86,0.6406662390075943
+Greenwood,Burnt,1984-04,suspended_t_ha,0.16998000000000002,3.433391226135834
+Greenwood,Incorporated,1979-01,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1979-02,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1979-03,runoff_mm,2.72,9.902431309292357
+Greenwood,Incorporated,1979-04,runoff_mm,0.0,1.5716012084592137
+Greenwood,Incorporated,1979-05,runoff_mm,0.0,0.15143041204965318
+Greenwood,Incorporated,1979-06,runoff_mm,0.0,21.16179664363277
+Greenwood,Incorporated,1979-07,runoff_mm,0.0,1.7329896907216498
+Greenwood,Incorporated,1979-08,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1979-09,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1979-10,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1979-11,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1979-12,runoff_mm,0.0,3.197283085013147
+Greenwood,Incorporated,1980-01,runoff_mm,0.0,17.986591807671832
+Greenwood,Incorporated,1980-02,runoff_mm,21.83,16.913153724247227
+Greenwood,Incorporated,1980-03,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1980-04,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1980-05,runoff_mm,0.0,1.8750599157082217
+Greenwood,Incorporated,1980-06,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1980-07,runoff_mm,0.0,1.0461873638344221
+Greenwood,Incorporated,1980-08,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1980-09,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1980-10,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1980-11,runoff_mm,7.24,10.02616033755274
+Greenwood,Incorporated,1980-12,runoff_mm,3.62,1.5420977011494255
+Greenwood,Incorporated,1981-01,runoff_mm,0.0,1.5387862796833776
+Greenwood,Incorporated,1981-02,runoff_mm,133.96,87.94695852874251
+Greenwood,Incorporated,1981-03,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1981-04,runoff_mm,8.45,16.66643408113996
+Greenwood,Incorporated,1981-05,runoff_mm,0.0,0.3315068493150683
+Greenwood,Incorporated,1981-06,runoff_mm,1.94,6.730522387868484
+Greenwood,Incorporated,1981-07,runoff_mm,0.0,2.512401055408971
+Greenwood,Incorporated,1981-08,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1981-09,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1981-10,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1981-11,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1981-12,runoff_mm,6.55,8.742044640732416
+Greenwood,Incorporated,1982-01,runoff_mm,0.0,0.597833977286032
+Greenwood,Incorporated,1982-02,runoff_mm,0.0,0.8335263260345492
+Greenwood,Incorporated,1982-03,runoff_mm,0.0,3.1721586575133487
+Greenwood,Incorporated,1982-04,runoff_mm,0.0,1.3099019490772068
+Greenwood,Incorporated,1982-05,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1982-06,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1982-07,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1982-08,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1982-09,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1982-10,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1982-11,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1982-12,runoff_mm,21.0,6.817475147435378
+Greenwood,Incorporated,1983-01,runoff_mm,0.0,1.2987012987012982
+Greenwood,Incorporated,1983-02,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1983-03,runoff_mm,0.0,2.5229534195051437
+Greenwood,Incorporated,1983-04,runoff_mm,1.55,13.762463675798875
+Greenwood,Incorporated,1983-05,runoff_mm,33.7,36.44352023565936
+Greenwood,Incorporated,1983-06,runoff_mm,68.23,39.62875160715035
+Greenwood,Incorporated,1983-07,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1983-08,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1983-09,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1983-10,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1983-11,runoff_mm,2.2704,1.6630926331145146
+Greenwood,Incorporated,1983-12,runoff_mm,1.34,0.7048780487804878
+Greenwood,Incorporated,1984-01,runoff_mm,0.0,0.004958677685950408
+Greenwood,Incorporated,1984-02,runoff_mm,0.0,0.0
+Greenwood,Incorporated,1984-03,runoff_mm,8.66,5.026582278481012
+Greenwood,Incorporated,1984-04,runoff_mm,41.74,32.90169197361051
+Greenwood,Incorporated,1979-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-03,soil_movement_t_ha,0.15,0.21531260942515607
+Greenwood,Incorporated,1979-04,soil_movement_t_ha,0.0,0.3750416942672297
+Greenwood,Incorporated,1979-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-06,soil_movement_t_ha,0.0,6.616883302178873
+Greenwood,Incorporated,1979-07,soil_movement_t_ha,0.0,0.1541442247927292
+Greenwood,Incorporated,1979-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-12,soil_movement_t_ha,0.0,0.212564110663309
+Greenwood,Incorporated,1980-01,soil_movement_t_ha,0.0,1.916025727183128
+Greenwood,Incorporated,1980-02,soil_movement_t_ha,5.0,1.8171668165010062
+Greenwood,Incorporated,1980-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-04,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-05,soil_movement_t_ha,0.0,0.7641998691795997
+Greenwood,Incorporated,1980-06,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-07,soil_movement_t_ha,0.0,0.0810209370862103
+Greenwood,Incorporated,1980-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-11,soil_movement_t_ha,1.0,0.08170375304825464
+Greenwood,Incorporated,1980-12,soil_movement_t_ha,0.199929,0.1429785544333753
+Greenwood,Incorporated,1981-01,soil_movement_t_ha,0.0,0.165328797379693
+Greenwood,Incorporated,1981-02,soil_movement_t_ha,29.227,9.440101456789591
+Greenwood,Incorporated,1981-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-04,soil_movement_t_ha,0.18,3.520935043294437
+Greenwood,Incorporated,1981-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-06,soil_movement_t_ha,0.1,2.6080209091838293
+Greenwood,Incorporated,1981-07,soil_movement_t_ha,0.0,0.2907638769983259
+Greenwood,Incorporated,1981-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-12,soil_movement_t_ha,0.3,0.5954336516406288
+Greenwood,Incorporated,1982-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-03,soil_movement_t_ha,0.0,0.3427767682140521
+Greenwood,Incorporated,1982-04,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-06,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-12,soil_movement_t_ha,3.1,0.0
+Greenwood,Incorporated,1983-01,soil_movement_t_ha,0.0,0.1395338174667834
+Greenwood,Incorporated,1983-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-03,soil_movement_t_ha,0.0,0.39468072308511215
+Greenwood,Incorporated,1983-04,soil_movement_t_ha,0.02,4.976051983288615
+Greenwood,Incorporated,1983-05,soil_movement_t_ha,4.211,14.474994169828602
+Greenwood,Incorporated,1983-06,soil_movement_t_ha,1.0999999999999999,12.061220309936868
+Greenwood,Incorporated,1983-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-11,soil_movement_t_ha,0.1,0.003552391817184801
+Greenwood,Incorporated,1983-12,soil_movement_t_ha,0.1,0.0
+Greenwood,Incorporated,1984-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1984-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Incorporated,1984-03,soil_movement_t_ha,3.0,0.6681988028666169
+Greenwood,Incorporated,1984-04,soil_movement_t_ha,0.16,7.915673531045561
+Greenwood,Incorporated,1979-01,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-02,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-03,suspended_t_ha,0.15,0.06712542221897072
+Greenwood,Incorporated,1979-04,suspended_t_ha,0.0,0.1005690505576516
+Greenwood,Incorporated,1979-05,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-06,suspended_t_ha,0.0,1.6069593905859079
+Greenwood,Incorporated,1979-07,suspended_t_ha,0.0,0.05935640094695851
+Greenwood,Incorporated,1979-08,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-09,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-10,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-11,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1979-12,suspended_t_ha,0.0,0.0910720541816718
+Greenwood,Incorporated,1980-01,suspended_t_ha,0.0,0.6884314461068689
+Greenwood,Incorporated,1980-02,suspended_t_ha,1.04,0.6529112639527916
+Greenwood,Incorporated,1980-03,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-04,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-05,suspended_t_ha,0.0,0.16599982283950512
+Greenwood,Incorporated,1980-06,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-07,suspended_t_ha,0.0,0.03282389960659529
+Greenwood,Incorporated,1980-08,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-09,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-10,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1980-11,suspended_t_ha,0.72,0.07557724872116708
+Greenwood,Incorporated,1980-12,suspended_t_ha,0.169934,0.05368330220797804
+Greenwood,Incorporated,1981-01,suspended_t_ha,0.0,0.05940293047658709
+Greenwood,Incorporated,1981-02,suspended_t_ha,10.31,3.3918452164249446
+Greenwood,Incorporated,1981-03,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-04,suspended_t_ha,0.18,0.9870628153615577
+Greenwood,Incorporated,1981-05,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-06,suspended_t_ha,0.01,0.5649596415085796
+Greenwood,Incorporated,1981-07,suspended_t_ha,0.0,0.1016630990325366
+Greenwood,Incorporated,1981-08,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-09,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-10,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-11,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1981-12,suspended_t_ha,0.24,0.24404154217295018
+Greenwood,Incorporated,1982-01,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-02,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-03,suspended_t_ha,0.0,0.11802614006327555
+Greenwood,Incorporated,1982-04,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-05,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-06,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-07,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-08,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-09,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-10,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-11,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1982-12,suspended_t_ha,1.09,0.0
+Greenwood,Incorporated,1983-01,suspended_t_ha,0.0,0.050134748389152765
+Greenwood,Incorporated,1983-02,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-03,suspended_t_ha,0.0,0.1221747309884611
+Greenwood,Incorporated,1983-04,suspended_t_ha,0.02,1.1447399494371222
+Greenwood,Incorporated,1983-05,suspended_t_ha,0.6317,3.219273930676258
+Greenwood,Incorporated,1983-06,suspended_t_ha,0.5999,2.9582197573799585
+Greenwood,Incorporated,1983-07,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-08,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-09,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-10,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-11,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1983-12,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1984-01,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1984-02,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1984-03,suspended_t_ha,0.0,0.0
+Greenwood,Incorporated,1984-04,suspended_t_ha,0.16,2.116273306614192
+Greenwood,Mulch,1979-01,runoff_mm,0.0,0.0
+Greenwood,Mulch,1979-02,runoff_mm,0.0,0.0
+Greenwood,Mulch,1979-03,runoff_mm,0.30000000000000004,6.509580020035924
+Greenwood,Mulch,1979-04,runoff_mm,0.0,0.9061994609164413
+Greenwood,Mulch,1979-05,runoff_mm,0.0,0.0015437392795883253
+Greenwood,Mulch,1979-06,runoff_mm,0.0,20.1397299903568
+Greenwood,Mulch,1979-07,runoff_mm,0.0,1.5929133858267717
+Greenwood,Mulch,1979-08,runoff_mm,0.0,0.0
+Greenwood,Mulch,1979-09,runoff_mm,0.0,0.0
+Greenwood,Mulch,1979-10,runoff_mm,0.0,0.0
+Greenwood,Mulch,1979-11,runoff_mm,0.0,0.0
+Greenwood,Mulch,1979-12,runoff_mm,0.0,1.8104408352668215
+Greenwood,Mulch,1980-01,runoff_mm,0.0,13.256752655538692
+Greenwood,Mulch,1980-02,runoff_mm,6.7,11.610396716826267
+Greenwood,Mulch,1980-03,runoff_mm,0.0,0.0
+Greenwood,Mulch,1980-04,runoff_mm,0.0,0.0
+Greenwood,Mulch,1980-05,runoff_mm,0.0,1.33083451202263
+Greenwood,Mulch,1980-06,runoff_mm,0.0,0.0
+Greenwood,Mulch,1980-07,runoff_mm,0.0,0.8083507306889348
+Greenwood,Mulch,1980-08,runoff_mm,0.0,0.0
+Greenwood,Mulch,1980-09,runoff_mm,0.0,0.0
+Greenwood,Mulch,1980-10,runoff_mm,0.0,0.0
+Greenwood,Mulch,1980-11,runoff_mm,0.0,8.878252032520324
+Greenwood,Mulch,1980-12,runoff_mm,0.0,0.5925925925925926
+Greenwood,Mulch,1981-01,runoff_mm,0.0,0.735632183908046
+Greenwood,Mulch,1981-02,runoff_mm,117.33999999999999,70.79672513865918
+Greenwood,Mulch,1981-03,runoff_mm,0.0,0.0
+Greenwood,Mulch,1981-04,runoff_mm,4.91,10.791404760747206
+Greenwood,Mulch,1981-05,runoff_mm,0.0,0.14062499999999983
+Greenwood,Mulch,1981-06,runoff_mm,1.69,5.993055503531009
+Greenwood,Mulch,1981-07,runoff_mm,0.0,2.4146214099216707
+Greenwood,Mulch,1981-08,runoff_mm,0.0,0.0
+Greenwood,Mulch,1981-09,runoff_mm,0.0,0.0
+Greenwood,Mulch,1981-10,runoff_mm,0.0,0.0
+Greenwood,Mulch,1981-11,runoff_mm,0.0,0.0
+Greenwood,Mulch,1981-12,runoff_mm,5.37,5.4413965467962795
+Greenwood,Mulch,1982-01,runoff_mm,0.0,0.04938271604938271
+Greenwood,Mulch,1982-02,runoff_mm,0.0,0.1090805902383656
+Greenwood,Mulch,1982-03,runoff_mm,0.0,2.355320065477729
+Greenwood,Mulch,1982-04,runoff_mm,0.0,0.19987234585762303
+Greenwood,Mulch,1982-05,runoff_mm,0.0,0.0
+Greenwood,Mulch,1982-06,runoff_mm,0.0,0.0
+Greenwood,Mulch,1982-07,runoff_mm,0.0,0.0
+Greenwood,Mulch,1982-08,runoff_mm,0.0,0.0
+Greenwood,Mulch,1982-09,runoff_mm,0.0,0.0
+Greenwood,Mulch,1982-10,runoff_mm,0.1,0.0
+Greenwood,Mulch,1982-11,runoff_mm,0.0,0.0
+Greenwood,Mulch,1982-12,runoff_mm,14.74,4.4897454989003815
+Greenwood,Mulch,1983-01,runoff_mm,0.0,0.41691973969631224
+Greenwood,Mulch,1983-02,runoff_mm,0.0,0.0
+Greenwood,Mulch,1983-03,runoff_mm,0.0,1.539810426540284
+Greenwood,Mulch,1983-04,runoff_mm,1.8399999999999999,10.445188284518828
+Greenwood,Mulch,1983-05,runoff_mm,47.980000000000004,27.852936498238492
+Greenwood,Mulch,1983-06,runoff_mm,66.61999999999999,36.78438124465743
+Greenwood,Mulch,1983-07,runoff_mm,0.0,0.0
+Greenwood,Mulch,1983-08,runoff_mm,0.0,0.0
+Greenwood,Mulch,1983-09,runoff_mm,0.0,0.0
+Greenwood,Mulch,1983-10,runoff_mm,0.0,0.0
+Greenwood,Mulch,1983-11,runoff_mm,1.3304,1.6099347353154456
+Greenwood,Mulch,1983-12,runoff_mm,1.11,0.3083259521700618
+Greenwood,Mulch,1984-01,runoff_mm,0.0,0.0
+Greenwood,Mulch,1984-02,runoff_mm,0.0,0.0
+Greenwood,Mulch,1984-03,runoff_mm,0.1,3.8768331562167915
+Greenwood,Mulch,1984-04,runoff_mm,34.26,26.22931011516518
+Greenwood,Mulch,1979-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-03,soil_movement_t_ha,0.1,0.0
+Greenwood,Mulch,1979-04,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-06,soil_movement_t_ha,0.0,5.025482295018873
+Greenwood,Mulch,1979-07,soil_movement_t_ha,0.0,0.11960148819965954
+Greenwood,Mulch,1979-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1979-12,soil_movement_t_ha,0.0,0.03927203146191889
+Greenwood,Mulch,1980-01,soil_movement_t_ha,0.0,0.3583281848242069
+Greenwood,Mulch,1980-02,soil_movement_t_ha,0.2,0.31382741224270294
+Greenwood,Mulch,1980-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1980-04,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1980-05,soil_movement_t_ha,0.0,0.41947269105041257
+Greenwood,Mulch,1980-06,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1980-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1980-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1980-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1980-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1980-11,soil_movement_t_ha,0.0,0.04848689658694252
+Greenwood,Mulch,1980-12,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-02,soil_movement_t_ha,15.76,1.9136256570220507
+Greenwood,Mulch,1981-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-04,soil_movement_t_ha,0.11,0.9490172512762245
+Greenwood,Mulch,1981-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-06,soil_movement_t_ha,0.1,1.8389176455365208
+Greenwood,Mulch,1981-07,soil_movement_t_ha,0.0,0.2331903646376698
+Greenwood,Mulch,1981-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1981-12,soil_movement_t_ha,0.2,0.12387574792054383
+Greenwood,Mulch,1982-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-03,soil_movement_t_ha,0.0,0.07802479508891792
+Greenwood,Mulch,1982-04,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-06,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-10,soil_movement_t_ha,0.1,0.0
+Greenwood,Mulch,1982-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1982-12,soil_movement_t_ha,1.1,0.05619789491320944
+Greenwood,Mulch,1983-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1983-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1983-03,soil_movement_t_ha,0.0,0.09009454334575862
+Greenwood,Mulch,1983-04,soil_movement_t_ha,0.02,1.2353179285956077
+Greenwood,Mulch,1983-05,soil_movement_t_ha,5.18,5.684096304883298
+Greenwood,Mulch,1983-06,soil_movement_t_ha,0.8798999999999999,8.94451685530164
+Greenwood,Mulch,1983-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1983-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1983-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1983-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1983-11,soil_movement_t_ha,0.1,0.003339438017624025
+Greenwood,Mulch,1983-12,soil_movement_t_ha,0.09999999999999999,0.0
+Greenwood,Mulch,1984-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1984-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1984-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Mulch,1984-04,soil_movement_t_ha,0.06,2.4805795613927133
+Greenwood,Mulch,1979-01,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-02,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-03,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-04,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-05,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-06,suspended_t_ha,0.0,1.3257267315813985
+Greenwood,Mulch,1979-07,suspended_t_ha,0.0,0.04900706943449379
+Greenwood,Mulch,1979-08,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-09,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-10,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-11,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1979-12,suspended_t_ha,0.0,0.025370488332467044
+Greenwood,Mulch,1980-01,suspended_t_ha,0.0,0.2135469342699922
+Greenwood,Mulch,1980-02,suspended_t_ha,0.19,0.18702654329910498
+Greenwood,Mulch,1980-03,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1980-04,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1980-05,suspended_t_ha,0.0,0.10157330781570288
+Greenwood,Mulch,1980-06,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1980-07,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1980-08,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1980-09,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1980-10,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1980-11,suspended_t_ha,0.0,0.05194024037506197
+Greenwood,Mulch,1980-12,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-01,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-02,suspended_t_ha,5.4,1.019917659087351
+Greenwood,Mulch,1981-03,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-04,suspended_t_ha,0.02,0.3669394680111534
+Greenwood,Mulch,1981-05,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-06,suspended_t_ha,0.01,0.43499728891945744
+Greenwood,Mulch,1981-07,suspended_t_ha,0.0,0.08712640654159441
+Greenwood,Mulch,1981-08,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-09,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-10,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-11,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1981-12,suspended_t_ha,0.16,0.07783261944302883
+Greenwood,Mulch,1982-01,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-02,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-03,suspended_t_ha,0.0,0.0428853721996086
+Greenwood,Mulch,1982-04,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-05,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-06,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-07,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-08,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-09,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-10,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-11,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1982-12,suspended_t_ha,0.96,0.042318315791398484
+Greenwood,Mulch,1983-01,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1983-02,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1983-03,suspended_t_ha,0.0,0.04045157855363841
+Greenwood,Mulch,1983-04,suspended_t_ha,0.02,0.42850011451787673
+Greenwood,Mulch,1983-05,suspended_t_ha,0.08,1.5829810911012223
+Greenwood,Mulch,1983-06,suspended_t_ha,0.6599999999999999,2.382008248339628
+Greenwood,Mulch,1983-07,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1983-08,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1983-09,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1983-10,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1983-11,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1983-12,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1984-01,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1984-02,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1984-03,suspended_t_ha,0.0,0.0
+Greenwood,Mulch,1984-04,suspended_t_ha,0.06,0.9339542441164685
+Greenwood,Zero till,1980-11,runoff_mm,1.03,15.24390243902439
+Greenwood,Zero till,1980-12,runoff_mm,0.6799999999999999,2.40324074074074
+Greenwood,Zero till,1981-01,runoff_mm,0.7,2.12022792022792
+Greenwood,Zero till,1981-02,runoff_mm,126.16,106.75487102618573
+Greenwood,Zero till,1981-03,runoff_mm,0.0,0.0
+Greenwood,Zero till,1981-04,runoff_mm,10.18,19.941858864027534
+Greenwood,Zero till,1981-05,runoff_mm,0.0,0.6023454157782512
+Greenwood,Zero till,1981-06,runoff_mm,6.83,9.743693467097534
+Greenwood,Zero till,1981-07,runoff_mm,0.0,4.1125382262996935
+Greenwood,Zero till,1981-08,runoff_mm,0.0,0.0
+Greenwood,Zero till,1981-09,runoff_mm,0.0,0.0
+Greenwood,Zero till,1981-10,runoff_mm,0.0,0.0
+Greenwood,Zero till,1981-11,runoff_mm,0.0,0.06382978723404255
+Greenwood,Zero till,1981-12,runoff_mm,12.22,13.307068939134567
+Greenwood,Zero till,1982-01,runoff_mm,0.0,1.021029734495663
+Greenwood,Zero till,1982-02,runoff_mm,0.0,1.6563105502579039
+Greenwood,Zero till,1982-03,runoff_mm,0.0,5.601848401502379
+Greenwood,Zero till,1982-04,runoff_mm,0.0,1.4369765066394278
+Greenwood,Zero till,1982-05,runoff_mm,0.0,0.04974619289340098
+Greenwood,Zero till,1982-06,runoff_mm,0.0,0.0
+Greenwood,Zero till,1982-07,runoff_mm,0.0,0.0
+Greenwood,Zero till,1982-08,runoff_mm,0.0,0.0
+Greenwood,Zero till,1982-09,runoff_mm,0.0,0.0
+Greenwood,Zero till,1982-10,runoff_mm,0.0,0.28855717702355427
+Greenwood,Zero till,1982-11,runoff_mm,0.0,0.0
+Greenwood,Zero till,1982-12,runoff_mm,0.8,11.211353491614506
+Greenwood,Zero till,1983-01,runoff_mm,0.0,1.6576979126964548
+Greenwood,Zero till,1983-02,runoff_mm,0.0,0.0
+Greenwood,Zero till,1983-03,runoff_mm,0.0,3.4743585416265437
+Greenwood,Zero till,1983-04,runoff_mm,7.15,13.519832520381286
+Greenwood,Zero till,1983-05,runoff_mm,40.97,39.16538188072353
+Greenwood,Zero till,1983-06,runoff_mm,71.0,49.39002594533709
+Greenwood,Zero till,1983-07,runoff_mm,0.0,0.0
+Greenwood,Zero till,1983-08,runoff_mm,0.0,0.0
+Greenwood,Zero till,1983-09,runoff_mm,0.0,0.0
+Greenwood,Zero till,1983-10,runoff_mm,0.0,0.2714077315827858
+Greenwood,Zero till,1983-11,runoff_mm,1.2499,4.095723769812501
+Greenwood,Zero till,1983-12,runoff_mm,4.4803999999999995,1.80635838150289
+Greenwood,Zero till,1984-01,runoff_mm,0.0,0.3774757488540667
+Greenwood,Zero till,1984-02,runoff_mm,0.0,0.0
+Greenwood,Zero till,1984-03,runoff_mm,6.94,8.119284299127525
+Greenwood,Zero till,1984-04,runoff_mm,40.36,35.263485001335404
+Greenwood,Zero till,1980-11,soil_movement_t_ha,0.1,0.07343704264921636
+Greenwood,Zero till,1980-12,soil_movement_t_ha,0.1,0.039191659839702034
+Greenwood,Zero till,1981-01,soil_movement_t_ha,0.01,0.03998345802931097
+Greenwood,Zero till,1981-02,soil_movement_t_ha,8.17,3.7697478416183907
+Greenwood,Zero till,1981-03,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1981-04,soil_movement_t_ha,1.23,0.7726013595388416
+Greenwood,Zero till,1981-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1981-06,soil_movement_t_ha,0.2,1.180345508844516
+Greenwood,Zero till,1981-07,soil_movement_t_ha,0.0,0.19823766478249388
+Greenwood,Zero till,1981-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1981-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1981-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1981-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1981-12,soil_movement_t_ha,0.2,0.15257719534541048
+Greenwood,Zero till,1982-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-02,soil_movement_t_ha,0.0,0.05225985864126296
+Greenwood,Zero till,1982-03,soil_movement_t_ha,0.0,0.18918232337547483
+Greenwood,Zero till,1982-04,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-05,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-06,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-11,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1982-12,soil_movement_t_ha,0.0,0.12132319310877257
+Greenwood,Zero till,1983-01,soil_movement_t_ha,0.0,0.032533597718570575
+Greenwood,Zero till,1983-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1983-03,soil_movement_t_ha,0.0,0.12453009168985114
+Greenwood,Zero till,1983-04,soil_movement_t_ha,0.06,0.520773902818747
+Greenwood,Zero till,1983-05,soil_movement_t_ha,0.3864,2.744543710720362
+Greenwood,Zero till,1983-06,soil_movement_t_ha,2.1903,4.7422146877478255
+Greenwood,Zero till,1983-07,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1983-08,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1983-09,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1983-10,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1983-11,soil_movement_t_ha,0.1,0.0074773809580382395
+Greenwood,Zero till,1983-12,soil_movement_t_ha,0.099998,0.02574537763160214
+Greenwood,Zero till,1984-01,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1984-02,soil_movement_t_ha,0.0,0.0
+Greenwood,Zero till,1984-03,soil_movement_t_ha,0.3,0.3036726692941533
+Greenwood,Zero till,1984-04,soil_movement_t_ha,0.16998000000000002,1.3661963109401376
+Greenwood,Zero till,1980-11,suspended_t_ha,0.05,0.08237017268587962
+Greenwood,Zero till,1980-12,suspended_t_ha,0.020000999999999998,0.02665218996455998
+Greenwood,Zero till,1981-01,suspended_t_ha,0.01,0.027190650337235348
+Greenwood,Zero till,1981-02,suspended_t_ha,6.54,1.768841048272558
+Greenwood,Zero till,1981-03,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1981-04,suspended_t_ha,0.46,0.40349761108977505
+Greenwood,Zero till,1981-05,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1981-06,suspended_t_ha,0.15,0.405844400443654
+Greenwood,Zero till,1981-07,suspended_t_ha,0.0,0.0955608478982659
+Greenwood,Zero till,1981-08,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1981-09,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1981-10,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1981-11,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1981-12,suspended_t_ha,0.15,0.10808542875301555
+Greenwood,Zero till,1982-01,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-02,suspended_t_ha,0.0,0.027422125791948863
+Greenwood,Zero till,1982-03,suspended_t_ha,0.0,0.0988020725047401
+Greenwood,Zero till,1982-04,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-05,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-06,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-07,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-08,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-09,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-10,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-11,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1982-12,suspended_t_ha,0.0,0.09567753008915258
+Greenwood,Zero till,1983-01,suspended_t_ha,0.0,0.021802268454864566
+Greenwood,Zero till,1983-02,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1983-03,suspended_t_ha,0.0,0.06503689630527948
+Greenwood,Zero till,1983-04,suspended_t_ha,0.06,0.27197858651282764
+Greenwood,Zero till,1983-05,suspended_t_ha,0.27,1.125913638006729
+Greenwood,Zero till,1983-06,suspended_t_ha,0.9802000000000001,1.7755742371104664
+Greenwood,Zero till,1983-07,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1983-08,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1983-09,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1983-10,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1983-11,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1983-12,suspended_t_ha,0.039997,0.01940108758358942
+Greenwood,Zero till,1984-01,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1984-02,suspended_t_ha,0.0,0.0
+Greenwood,Zero till,1984-03,suspended_t_ha,0.18,0.15859562645163333
+Greenwood,Zero till,1984-04,suspended_t_ha,0.16998000000000002,0.7135076076918232
+Wallumbilla,Tilled,1983-05,runoff_mm,83.53,55.28875379871495
+Wallumbilla,Tilled,1983-06,runoff_mm,45.43,22.48653289532919
+Wallumbilla,Tilled,1983-07,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1983-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1983-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1983-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1983-11,runoff_mm,14.5,6.3649746897474175
+Wallumbilla,Tilled,1983-12,runoff_mm,19.0,12.570247933884298
+Wallumbilla,Tilled,1984-01,runoff_mm,55.75,57.864024251043844
+Wallumbilla,Tilled,1984-02,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1984-03,runoff_mm,0.0,0.07517403767403759
+Wallumbilla,Tilled,1984-04,runoff_mm,0.0,12.362550975594454
+Wallumbilla,Tilled,1984-05,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1984-06,runoff_mm,0.0,6.154626140510768
+Wallumbilla,Tilled,1984-07,runoff_mm,73.00899999999999,72.75373314692933
+Wallumbilla,Tilled,1984-08,runoff_mm,0.0,0.09453124999999994
+Wallumbilla,Tilled,1984-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1984-10,runoff_mm,0.0,2.353063802905875
+Wallumbilla,Tilled,1984-11,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1984-12,runoff_mm,16.1,17.574845263468386
+Wallumbilla,Tilled,1985-01,runoff_mm,5.0,4.763726884779515
+Wallumbilla,Tilled,1985-02,runoff_mm,0.0,2.4974679091122898
+Wallumbilla,Tilled,1985-03,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1985-04,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1985-05,runoff_mm,0.0,1.265625
+Wallumbilla,Tilled,1985-06,runoff_mm,0.0,7.429601029601031
+Wallumbilla,Tilled,1985-07,runoff_mm,0.89,5.5070874861572525
+Wallumbilla,Tilled,1985-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1985-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1985-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1985-11,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1985-12,runoff_mm,0.0,0.0007738607050730721
+Wallumbilla,Tilled,1986-01,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1986-02,runoff_mm,5.46455,8.815028472675868
+Wallumbilla,Tilled,1986-03,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1986-04,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1986-05,runoff_mm,0.0,0.3780619111709288
+Wallumbilla,Tilled,1986-06,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1986-07,runoff_mm,0.0,1.4617449664429523
+Wallumbilla,Tilled,1986-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1986-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1986-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1986-11,runoff_mm,0.46499999999999997,0.7857335521268524
+Wallumbilla,Tilled,1986-12,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1987-01,runoff_mm,1.04,0.2644900497512437
+Wallumbilla,Tilled,1988-01,runoff_mm,31.875000000000004,10.241250578672648
+Wallumbilla,Tilled,1988-02,runoff_mm,31.995,18.742125095991852
+Wallumbilla,Tilled,1988-03,runoff_mm,1.12,5.787932528000565
+Wallumbilla,Tilled,1988-04,runoff_mm,19.52,9.534029986787543
+Wallumbilla,Tilled,1988-05,runoff_mm,0.0,0.08888888888888889
+Wallumbilla,Tilled,1988-06,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1988-07,runoff_mm,0.0,6.164127764127765
+Wallumbilla,Tilled,1988-08,runoff_mm,0.0,0.20609756097560944
+Wallumbilla,Tilled,1988-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1988-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1988-11,runoff_mm,0.0,1.9527027027027026
+Wallumbilla,Tilled,1988-12,runoff_mm,0.0,0.00010515247108307345
+Wallumbilla,Tilled,1989-01,runoff_mm,0.0,1.6485110470701254
+Wallumbilla,Tilled,1989-02,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1989-03,runoff_mm,0.0,3.8961460446247456
+Wallumbilla,Tilled,1989-04,runoff_mm,15.932,35.112666155468276
+Wallumbilla,Tilled,1989-05,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1989-06,runoff_mm,4.225,4.161277016074188
+Wallumbilla,Tilled,1989-07,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1989-08,runoff_mm,0.0,0.005128205128205138
+Wallumbilla,Tilled,1989-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1989-10,runoff_mm,12.02,13.78169624493154
+Wallumbilla,Tilled,1989-11,runoff_mm,50.07,11.94260621755734
+Wallumbilla,Tilled,1989-12,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1990-01,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1990-02,runoff_mm,0.0,0.09772997406713721
+Wallumbilla,Tilled,1990-03,runoff_mm,0.0,18.8255925666871
+Wallumbilla,Tilled,1990-04,runoff_mm,13.637,21.584156079002113
+Wallumbilla,Tilled,1990-05,runoff_mm,0.0,17.707928605234457
+Wallumbilla,Tilled,1990-06,runoff_mm,0.0,0.04306049822064054
+Wallumbilla,Tilled,1990-07,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1990-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1990-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1990-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1990-11,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1990-12,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-01,runoff_mm,0.0,5.167046759193189
+Wallumbilla,Tilled,1991-02,runoff_mm,0.0,9.841352679979117
+Wallumbilla,Tilled,1991-03,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-04,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-05,runoff_mm,3.563,2.8785656558557924
+Wallumbilla,Tilled,1991-06,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-07,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-11,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1991-12,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-01,runoff_mm,32.769999999999996,17.692446041149402
+Wallumbilla,Tilled,1992-02,runoff_mm,0.0,0.21202788043773496
+Wallumbilla,Tilled,1992-03,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-04,runoff_mm,0.0,1.6032139577594124
+Wallumbilla,Tilled,1992-05,runoff_mm,0.0,1.9223390360650692
+Wallumbilla,Tilled,1992-06,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-07,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-11,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1992-12,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-01,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-02,runoff_mm,0.0,0.008190091001011096
+Wallumbilla,Tilled,1993-03,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-04,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-05,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-06,runoff_mm,0.0,9.960251046025105
+Wallumbilla,Tilled,1993-07,runoff_mm,0.0,2.837319246311894
+Wallumbilla,Tilled,1993-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-11,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1993-12,runoff_mm,12.975,9.519553969487086
+Wallumbilla,Tilled,1994-01,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1994-02,runoff_mm,12.26,20.504237591363594
+Wallumbilla,Tilled,1994-03,runoff_mm,64.4,56.58948054214262
+Wallumbilla,Tilled,1994-04,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1994-05,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1994-06,runoff_mm,0.0,3.9563380281690135
+Wallumbilla,Tilled,1994-07,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1994-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1994-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1994-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1994-11,runoff_mm,0.0,1.573384848004592
+Wallumbilla,Tilled,1994-12,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-01,runoff_mm,0.0,11.541382450567507
+Wallumbilla,Tilled,1995-02,runoff_mm,36.965,23.72900927259704
+Wallumbilla,Tilled,1995-03,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-04,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-05,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-06,runoff_mm,0.0,1.5061662198391417
+Wallumbilla,Tilled,1995-07,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-08,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-09,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-10,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1995-11,runoff_mm,22.299999999999997,6.783091241703622
+Wallumbilla,Tilled,1995-12,runoff_mm,0.0,0.9912968600380165
+Wallumbilla,Tilled,1996-01,runoff_mm,65.0,74.36357069917894
+Wallumbilla,Tilled,1996-02,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1996-03,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1996-04,runoff_mm,0.0,0.0
+Wallumbilla,Tilled,1996-05,runoff_mm,24.8,36.99864282090309
+Wallumbilla,Tilled,1983-05,soil_movement_t_ha,19.826,14.03174576374098
+Wallumbilla,Tilled,1983-06,soil_movement_t_ha,5.67,3.6968807163589785
+Wallumbilla,Tilled,1983-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-11,soil_movement_t_ha,0.0,0.03406476604732482
+Wallumbilla,Tilled,1983-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-01,soil_movement_t_ha,7.28,5.198076523938484
+Wallumbilla,Tilled,1984-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-04,soil_movement_t_ha,0.0,2.420722403989508
+Wallumbilla,Tilled,1984-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-06,soil_movement_t_ha,0.0,1.0582982088380497
+Wallumbilla,Tilled,1984-07,soil_movement_t_ha,2.8364000000000003,2.0720295091794663
+Wallumbilla,Tilled,1984-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-10,soil_movement_t_ha,0.0,0.02529224829933806
+Wallumbilla,Tilled,1984-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-12,soil_movement_t_ha,0.625,0.7204990060222578
+Wallumbilla,Tilled,1985-01,soil_movement_t_ha,0.3,0.3851589889074264
+Wallumbilla,Tilled,1985-02,soil_movement_t_ha,0.0,0.19068934302766322
+Wallumbilla,Tilled,1985-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-05,soil_movement_t_ha,0.0,0.30463095140815455
+Wallumbilla,Tilled,1985-06,soil_movement_t_ha,0.0,1.8899416139780452
+Wallumbilla,Tilled,1985-07,soil_movement_t_ha,0.025,0.454095234728036
+Wallumbilla,Tilled,1985-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-01,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-02,soil_movement_t_ha,0.6600387,0.9700324234300137
+Wallumbilla,Tilled,1986-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-06,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-07,soil_movement_t_ha,0.0,0.03817666758727253
+Wallumbilla,Tilled,1986-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-11,soil_movement_t_ha,0.2,0.0
+Wallumbilla,Tilled,1986-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1987-01,soil_movement_t_ha,0.1,0.0
+Wallumbilla,Tilled,1988-01,soil_movement_t_ha,6.455,0.8772596286020493
+Wallumbilla,Tilled,1988-02,soil_movement_t_ha,4.49,2.5319441455086347
+Wallumbilla,Tilled,1988-03,soil_movement_t_ha,0.2,0.9499421023537112
+Wallumbilla,Tilled,1988-04,soil_movement_t_ha,3.442,1.3280540417195632
+Wallumbilla,Tilled,1988-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-06,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-07,soil_movement_t_ha,0.0,0.5701990066142305
+Wallumbilla,Tilled,1988-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-11,soil_movement_t_ha,0.0,0.03810333606942972
+Wallumbilla,Tilled,1988-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-01,soil_movement_t_ha,0.1,0.15027972205056095
+Wallumbilla,Tilled,1989-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-03,soil_movement_t_ha,0.0,0.6394534053054127
+Wallumbilla,Tilled,1989-04,soil_movement_t_ha,0.8699999999999999,4.265104754671329
+Wallumbilla,Tilled,1989-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-06,soil_movement_t_ha,0.1,0.7833264014564885
+Wallumbilla,Tilled,1989-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-10,soil_movement_t_ha,0.0,0.14139640967605394
+Wallumbilla,Tilled,1989-11,soil_movement_t_ha,0.9567000000000001,0.16312644308867652
+Wallumbilla,Tilled,1989-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-01,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-03,soil_movement_t_ha,0.0,3.0897428216964515
+Wallumbilla,Tilled,1990-04,soil_movement_t_ha,0.84667,4.187116199990322
+Wallumbilla,Tilled,1990-05,soil_movement_t_ha,0.0,4.858211055540524
+Wallumbilla,Tilled,1990-06,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-01,soil_movement_t_ha,0.0,0.4347926495704782
+Wallumbilla,Tilled,1991-02,soil_movement_t_ha,0.0,1.0974393958092397
+Wallumbilla,Tilled,1991-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-05,soil_movement_t_ha,0.1,0.7495426643877308
+Wallumbilla,Tilled,1991-06,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-01,soil_movement_t_ha,6.4,1.3583345718056297
+Wallumbilla,Tilled,1992-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-04,soil_movement_t_ha,0.0,0.3376791686414108
+Wallumbilla,Tilled,1992-05,soil_movement_t_ha,0.0,0.3867420027428551
+Wallumbilla,Tilled,1992-06,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-01,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-06,soil_movement_t_ha,0.0,2.620158688550608
+Wallumbilla,Tilled,1993-07,soil_movement_t_ha,0.0,0.20689838419617607
+Wallumbilla,Tilled,1993-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-12,soil_movement_t_ha,0.625,0.3620061967143551
+Wallumbilla,Tilled,1994-01,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-02,soil_movement_t_ha,0.685,2.0255990784974354
+Wallumbilla,Tilled,1994-03,soil_movement_t_ha,4.7496,9.281780458202684
+Wallumbilla,Tilled,1994-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-06,soil_movement_t_ha,0.0,0.9032169176367377
+Wallumbilla,Tilled,1994-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-11,soil_movement_t_ha,0.0,0.03359926611719896
+Wallumbilla,Tilled,1994-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-01,soil_movement_t_ha,0.0,1.0279192951516685
+Wallumbilla,Tilled,1995-02,soil_movement_t_ha,6.9799999999999995,2.982250440523045
+Wallumbilla,Tilled,1995-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-06,soil_movement_t_ha,0.0,0.2843621820918566
+Wallumbilla,Tilled,1995-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1996-01,soil_movement_t_ha,0.0,0.5991234541974694
+Wallumbilla,Tilled,1996-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1996-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1996-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-05,suspended_t_ha,4.53,6.603792744437705
+Wallumbilla,Tilled,1983-06,suspended_t_ha,4.47,2.036196537969044
+Wallumbilla,Tilled,1983-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1983-11,suspended_t_ha,0.0,0.038817099998938974
+Wallumbilla,Tilled,1983-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-01,suspended_t_ha,2.2800000000000002,3.5806002571011875
+Wallumbilla,Tilled,1984-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-04,suspended_t_ha,0.0,1.2537117198572756
+Wallumbilla,Tilled,1984-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-06,suspended_t_ha,0.0,0.5714247548581155
+Wallumbilla,Tilled,1984-07,suspended_t_ha,0.58,0.20879595176334276
+Wallumbilla,Tilled,1984-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-10,suspended_t_ha,0.0,0.037988361922930716
+Wallumbilla,Tilled,1984-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1984-12,suspended_t_ha,0.3372,0.5844592957015694
+Wallumbilla,Tilled,1985-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-02,suspended_t_ha,0.0,0.10692134298504592
+Wallumbilla,Tilled,1985-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-05,suspended_t_ha,0.0,0.14635073212503433
+Wallumbilla,Tilled,1985-06,suspended_t_ha,0.0,0.8897280998968389
+Wallumbilla,Tilled,1985-07,suspended_t_ha,0.025,0.32311512551437366
+Wallumbilla,Tilled,1985-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1985-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-07,suspended_t_ha,0.0,0.041408023286494344
+Wallumbilla,Tilled,1986-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1986-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1987-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-01,suspended_t_ha,4.5665,0.4040410290970313
+Wallumbilla,Tilled,1988-02,suspended_t_ha,4.417,1.5013922904789025
+Wallumbilla,Tilled,1988-03,suspended_t_ha,0.0,0.1261180758001983
+Wallumbilla,Tilled,1988-04,suspended_t_ha,2.545,0.7107885520134642
+Wallumbilla,Tilled,1988-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-07,suspended_t_ha,0.0,0.3889817148121213
+Wallumbilla,Tilled,1988-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1988-11,suspended_t_ha,0.0,0.045990625190235335
+Wallumbilla,Tilled,1988-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-03,suspended_t_ha,0.0,0.3535124572038091
+Wallumbilla,Tilled,1989-04,suspended_t_ha,0.445,2.1472151193823636
+Wallumbilla,Tilled,1989-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1989-10,suspended_t_ha,0.0,0.2142240283687748
+Wallumbilla,Tilled,1989-11,suspended_t_ha,1.305,0.22439668498631937
+Wallumbilla,Tilled,1989-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-03,suspended_t_ha,0.0,1.708119102914249
+Wallumbilla,Tilled,1990-04,suspended_t_ha,0.25967,2.162512293315356
+Wallumbilla,Tilled,1990-05,suspended_t_ha,0.0,2.224570071436508
+Wallumbilla,Tilled,1990-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1990-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-01,suspended_t_ha,0.0,0.301581058526044
+Wallumbilla,Tilled,1991-02,suspended_t_ha,0.0,0.6988725975417452
+Wallumbilla,Tilled,1991-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1991-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-01,suspended_t_ha,2.763,0.992107964009283
+Wallumbilla,Tilled,1992-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-04,suspended_t_ha,0.0,0.1681743445706643
+Wallumbilla,Tilled,1992-05,suspended_t_ha,0.0,0.18182828964271455
+Wallumbilla,Tilled,1992-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1992-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-06,suspended_t_ha,0.0,1.2184267180848312
+Wallumbilla,Tilled,1993-07,suspended_t_ha,0.0,0.15355892278075117
+Wallumbilla,Tilled,1993-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1993-12,suspended_t_ha,0.425,0.34199010851231737
+Wallumbilla,Tilled,1994-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-02,suspended_t_ha,0.585,1.3290773836274186
+Wallumbilla,Tilled,1994-03,suspended_t_ha,3.0900000000000003,5.131296494446479
+Wallumbilla,Tilled,1994-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-06,suspended_t_ha,0.0,0.4424206430102069
+Wallumbilla,Tilled,1994-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1994-11,suspended_t_ha,0.0,0.038729794675503935
+Wallumbilla,Tilled,1994-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-01,suspended_t_ha,0.0,0.7106636621396499
+Wallumbilla,Tilled,1995-02,suspended_t_ha,5.96,1.8086900798581635
+Wallumbilla,Tilled,1995-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-06,suspended_t_ha,0.0,0.14933618799521434
+Wallumbilla,Tilled,1995-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1995-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1996-01,suspended_t_ha,0.0,2.523615966298651
+Wallumbilla,Tilled,1996-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1996-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1996-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Tilled,1996-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-05,runoff_mm,73.01,51.419971616264824
+Wallumbilla,Min till,1983-06,runoff_mm,41.32,23.172924010405566
+Wallumbilla,Min till,1983-07,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1983-08,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1983-09,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1983-10,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1983-11,runoff_mm,15.11,5.352551141751195
+Wallumbilla,Min till,1983-12,runoff_mm,19.0,10.43328197226502
+Wallumbilla,Min till,1984-01,runoff_mm,51.45,58.20072730155137
+Wallumbilla,Min till,1984-02,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1984-03,runoff_mm,0.0,0.010961968680089463
+Wallumbilla,Min till,1984-04,runoff_mm,0.0,12.044904491060691
+Wallumbilla,Min till,1984-05,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1984-06,runoff_mm,0.0,6.1802196898612225
+Wallumbilla,Min till,1984-07,runoff_mm,82.61,81.01243377919725
+Wallumbilla,Min till,1984-08,runoff_mm,0.0,0.09453124999999994
+Wallumbilla,Min till,1984-09,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1984-10,runoff_mm,0.0,2.0086450030656042
+Wallumbilla,Min till,1984-11,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1984-12,runoff_mm,23.88,13.298190975617361
+Wallumbilla,Min till,1985-01,runoff_mm,3.66,3.1640801001251555
+Wallumbilla,Min till,1985-02,runoff_mm,0.0,0.9571651863124291
+Wallumbilla,Min till,1985-03,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1985-04,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1985-05,runoff_mm,0.0,0.8843023255813951
+Wallumbilla,Min till,1985-06,runoff_mm,0.0,5.851350731971145
+Wallumbilla,Min till,1985-07,runoff_mm,1.14,4.94385026737968
+Wallumbilla,Min till,1985-08,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1985-09,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1985-10,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1985-11,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1985-12,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-01,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-02,runoff_mm,7.0797099999999995,5.968304062059537
+Wallumbilla,Min till,1986-03,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-04,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-05,runoff_mm,0.0,0.23614303959131552
+Wallumbilla,Min till,1986-06,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-07,runoff_mm,0.0,1.4083333333333325
+Wallumbilla,Min till,1986-08,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-09,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-10,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1986-11,runoff_mm,0.56,0.4422263783667331
+Wallumbilla,Min till,1986-12,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-01,runoff_mm,0.83,3.7736660079051383
+Wallumbilla,Min till,1987-02,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-03,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-04,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-05,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-06,runoff_mm,0.0,1.2235294117647055
+Wallumbilla,Min till,1987-07,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-08,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-09,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-10,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-11,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1987-12,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1988-01,runoff_mm,26.795,7.6047573866254305
+Wallumbilla,Min till,1988-02,runoff_mm,31.605,14.380601281064461
+Wallumbilla,Min till,1988-03,runoff_mm,1.68,4.245164140069399
+Wallumbilla,Min till,1988-04,runoff_mm,18.880000000000003,6.676249760661517
+Wallumbilla,Min till,1988-05,runoff_mm,0.0,0.18755980861244007
+Wallumbilla,Min till,1988-06,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1988-07,runoff_mm,0.0,6.514285714285715
+Wallumbilla,Min till,1988-08,runoff_mm,0.0,0.2419753086419751
+Wallumbilla,Min till,1988-09,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1988-10,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1988-11,runoff_mm,0.0,1.4423076923076923
+Wallumbilla,Min till,1988-12,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1989-01,runoff_mm,0.06,1.052347209920283
+Wallumbilla,Min till,1989-02,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1989-03,runoff_mm,0.0,2.4143626570915617
+Wallumbilla,Min till,1989-04,runoff_mm,34.564,31.012388611855048
+Wallumbilla,Min till,1992-01,runoff_mm,35.4,13.22847412680862
+Wallumbilla,Min till,1995-11,runoff_mm,15.0,5.532258064516127
+Wallumbilla,Min till,1995-12,runoff_mm,0.0,0.48089757004999417
+Wallumbilla,Min till,1996-01,runoff_mm,16.299999999999997,71.85156755602452
+Wallumbilla,Min till,1996-02,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1996-03,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1996-04,runoff_mm,0.0,0.0
+Wallumbilla,Min till,1996-05,runoff_mm,2.3,38.156943918321694
+Wallumbilla,Min till,1983-05,soil_movement_t_ha,9.405,9.901414013491197
+Wallumbilla,Min till,1983-06,soil_movement_t_ha,1.9152,2.9221921971651055
+Wallumbilla,Min till,1983-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-11,soil_movement_t_ha,0.24,0.07650102070063601
+Wallumbilla,Min till,1983-12,soil_movement_t_ha,2.538,0.31214659283428636
+Wallumbilla,Min till,1984-01,soil_movement_t_ha,2.6502,2.7336030112891394
+Wallumbilla,Min till,1984-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-04,soil_movement_t_ha,0.0,1.1279127468064627
+Wallumbilla,Min till,1984-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-06,soil_movement_t_ha,0.0,0.7963549173678017
+Wallumbilla,Min till,1984-07,soil_movement_t_ha,2.3461499999999997,2.0460094807227374
+Wallumbilla,Min till,1984-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-10,soil_movement_t_ha,0.0,0.015557577076462468
+Wallumbilla,Min till,1984-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-12,soil_movement_t_ha,0.22,0.2236873929615944
+Wallumbilla,Min till,1985-01,soil_movement_t_ha,0.45,0.11380520423338272
+Wallumbilla,Min till,1985-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-06,soil_movement_t_ha,0.0,0.9709382665873514
+Wallumbilla,Min till,1985-07,soil_movement_t_ha,0.041,0.33944730025921566
+Wallumbilla,Min till,1985-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-01,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-02,soil_movement_t_ha,0.1099762,0.24338432047162378
+Wallumbilla,Min till,1986-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-06,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-07,soil_movement_t_ha,0.0,0.032083935050772214
+Wallumbilla,Min till,1986-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-11,soil_movement_t_ha,0.2,0.0
+Wallumbilla,Min till,1986-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-01,soil_movement_t_ha,0.1,0.19325925693797757
+Wallumbilla,Min till,1987-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-06,soil_movement_t_ha,0.0,0.15667791411535287
+Wallumbilla,Min till,1987-07,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-01,soil_movement_t_ha,5.27,0.3162011303527436
+Wallumbilla,Min till,1988-02,soil_movement_t_ha,3.418,0.7548401851086002
+Wallumbilla,Min till,1988-03,soil_movement_t_ha,0.2,0.15765622505772367
+Wallumbilla,Min till,1988-04,soil_movement_t_ha,2.91,0.3739907168774904
+Wallumbilla,Min till,1988-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-06,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-07,soil_movement_t_ha,0.0,0.4994434715298374
+Wallumbilla,Min till,1988-08,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-09,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-10,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-11,soil_movement_t_ha,0.0,0.017017715619328223
+Wallumbilla,Min till,1988-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1989-01,soil_movement_t_ha,0.1,0.04958304763121849
+Wallumbilla,Min till,1989-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1989-03,soil_movement_t_ha,0.0,0.12673030281411063
+Wallumbilla,Min till,1989-04,soil_movement_t_ha,2.5499,2.619835668160032
+Wallumbilla,Min till,1992-01,soil_movement_t_ha,1.45,0.3436693123921044
+Wallumbilla,Min till,1995-11,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1995-12,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-01,soil_movement_t_ha,0.0,0.42416851713270465
+Wallumbilla,Min till,1996-02,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-03,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-04,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-05,soil_movement_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-05,suspended_t_ha,4.18,5.12514274093194
+Wallumbilla,Min till,1983-06,suspended_t_ha,1.07,1.7740721661551844
+Wallumbilla,Min till,1983-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1983-11,suspended_t_ha,0.24,0.10259943883096749
+Wallumbilla,Min till,1983-12,suspended_t_ha,2.538,0.32211253443618415
+Wallumbilla,Min till,1984-01,suspended_t_ha,1.8652000000000002,2.3805486951435046
+Wallumbilla,Min till,1984-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-04,suspended_t_ha,0.0,0.7622860786390953
+Wallumbilla,Min till,1984-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-06,suspended_t_ha,0.0,0.47724780907015885
+Wallumbilla,Min till,1984-07,suspended_t_ha,0.3,0.2102214884531851
+Wallumbilla,Min till,1984-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-10,suspended_t_ha,0.0,0.026350401921924522
+Wallumbilla,Min till,1984-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1984-12,suspended_t_ha,0.22,0.24833664031771607
+Wallumbilla,Min till,1985-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-06,suspended_t_ha,0.0,0.534612399315154
+Wallumbilla,Min till,1985-07,suspended_t_ha,0.041,0.25830884240563246
+Wallumbilla,Min till,1985-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1985-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-07,suspended_t_ha,0.0,0.03658757834603431
+Wallumbilla,Min till,1986-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1986-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-01,suspended_t_ha,0.0,0.16228232328883604
+Wallumbilla,Min till,1987-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-06,suspended_t_ha,0.0,0.09486872099670064
+Wallumbilla,Min till,1987-07,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1987-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-01,suspended_t_ha,4.065,0.2883938265833149
+Wallumbilla,Min till,1988-02,suspended_t_ha,3.3930000000000002,0.6338491666172117
+Wallumbilla,Min till,1988-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-04,suspended_t_ha,2.0965,0.2839323322433536
+Wallumbilla,Min till,1988-05,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-06,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-07,suspended_t_ha,0.0,0.3649936783466777
+Wallumbilla,Min till,1988-08,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-09,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-10,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1988-11,suspended_t_ha,0.0,0.024701208547806
+Wallumbilla,Min till,1988-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1989-01,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1989-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1989-03,suspended_t_ha,0.0,0.10641709120496015
+Wallumbilla,Min till,1989-04,suspended_t_ha,1.43,1.7202056596369641
+Wallumbilla,Min till,1992-01,suspended_t_ha,1.45,0.3494585165557825
+Wallumbilla,Min till,1995-11,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1995-12,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-01,suspended_t_ha,0.0,0.3682639954492374
+Wallumbilla,Min till,1996-02,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-03,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-04,suspended_t_ha,0.0,0.0
+Wallumbilla,Min till,1996-05,suspended_t_ha,0.0,0.0

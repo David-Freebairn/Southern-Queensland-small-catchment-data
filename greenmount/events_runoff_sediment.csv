@@ -11,6 +11,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1976-11-14,Incorporated,25,5.04,3.5,3.5,G5,1,event sheet; days from hydrograph
 1976-11-21,Burnt,18.2,0,,,G6,1,event sheet
 1976-11-21,Incorporated,18.2,0,,,G6,1,event sheet
+1977-01-16,Burnt,62.9,0,,,G7,1,event sheet
 1977-01-16,Incorporated,62.9,12.37,1.5,,G7,1,event sheet; days from hydrograph
 1977-05-14,Burnt,35.9,2.71,0.6825,,G8,1,event sheet
 1977-05-14,Incorporated,35.9,0.3071,,,G8,1,event sheet
@@ -32,6 +33,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1978-12-29,Incorporated,36.6,0.7,0.1,0.03,G14,1,event sheet; days from hydrograph
 1978-12-29,Mulch,36.6,0.69,0.1,0.01,G14,1,event sheet; days from hydrograph
 1978-12-29,Summer crop,36.6,1.86,0.1,0.05,G14,1,event sheet; days from hydrograph
+1978-12-29,Zero till,36.6,,,,G14,1,event sheet
 1979-03-03,Burnt,57.7,1,,,,,package only
 1979-03-04,Burnt,16.5,3.95,1.2,,G15,1,event sheet
 1979-03-04,Incorporated,16.5,0.1,0.1,,G15,1,event sheet
@@ -123,6 +125,8 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1981-12-03,Summer crop,69.6,48.27,80,6.7,G30+G31,1,event sheet
 1981-12-03,Zero till,69.6,32.06,1,0.3,G30+G31,1,event sheet
 1981-12-20,Burnt,28.4,1.03,0.03,0.03,G32,1,event sheet; days from hydrograph
+1981-12-20,Incorporated,28.4,,,,G32,1,event sheet
+1981-12-20,Mulch,28.4,,,,G32,1,event sheet
 1981-12-20,Summer crop,28.4,2.71,3.2,0.39,G32,1,event sheet; days from hydrograph
 1981-12-20,Zero till,28.4,2.59,0.01,0.01,G32,1,event sheet; days from hydrograph
 1981-12-23,Burnt,27.8,4.43,0.11,0.11,G33,1,event sheet; days from hydrograph
@@ -136,10 +140,14 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1982-02-01,Summer crop,23.8,0.08,,,G34,1,event sheet
 1982-02-01,Zero till,23.8,,,,G34,1,event sheet
 1982-02-24,Burnt,53.9,2.249,,,G35,1,event sheet; days from hydrograph
+1982-02-24,Incorporated,53.9,,,,G35,1,event sheet
 1982-02-24,Mulch,53.9,2.91,,,G35,1,event sheet; days from hydrograph
+1982-02-24,Summer crop,53.9,,,,G35,1,event sheet
 1982-02-24,Zero till,53.9,10.51,0.009804,,G35,1,event sheet; days from hydrograph
 1982-02-25,Burnt,7,0.6498,,,G35,1,event sheet; days from hydrograph
+1982-02-25,Incorporated,7,,,,G35,1,event sheet
 1982-02-25,Mulch,7,0.3,,,G35,1,event sheet; days from hydrograph
+1982-02-25,Summer crop,7,,,,G35,1,event sheet
 1982-02-25,Zero till,7,0.21,0.0001959,,G35,1,event sheet; days from hydrograph
 1982-02-27,Burnt,11.3,0.1,,,G36,1,event sheet
 1982-02-27,Incorporated,11.3,,,,G36,1,event sheet
@@ -189,6 +197,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1982-04-27,Burnt,25.4,4.77,10.6,,G45,1,event sheet; days from hydrograph
 1982-04-27,Incorporated,25.4,2.11,5.2,,G45,1,event sheet; days from hydrograph
 1982-04-27,Mulch,25.4,0.1,,,G45,1,event sheet
+1982-04-27,Summer crop,25.4,,,,G45,1,event sheet
 1982-04-27,Zero till,25.4,0.1,,,G45,1,event sheet
 1982-10-31,Burnt,22.2,,,,G46,1,event sheet
 1982-10-31,Incorporated,22.2,,,,G46,1,event sheet
@@ -199,7 +208,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1983-05-01,Burnt,55,15.06,0.6873,0.6873,G47A+G47B,1,event sheet; days from hydrograph
 1983-05-01,Incorporated,55,9.76,0.09023,0.09023,G47A+G47B,1,event sheet; days from hydrograph
 1983-05-01,Mulch,55,10.33,0.1562,0.06022,G47A+G47B,1,event sheet; days from hydrograph
-1983-05-01,Summer crop,55,1.844,0.05572,0.003678,G47B,1,event sheet; days from hydrograph
+1983-05-01,Summer crop,55,1.844,0.05572,0.003678,G47A+G47B,1,event sheet
 1983-05-01,Zero till,55,23.08,0.1977,0.1977,G47A+G47B,1,event sheet; days from hydrograph
 1983-05-02,Burnt,70.8,57.73,56.77,7.379,G47B+G48,1,event sheet; days from hydrograph
 1983-05-02,Incorporated,70.8,59.06,26.8,2.38,G47B+G48,1,event sheet; days from hydrograph
@@ -218,17 +227,16 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1983-05-27,Zero till,51.9,13.05,0.04722,0.04722,G49,1,event sheet; days from hydrograph
 1983-05-28,Mulch,0,0.54,0.003639,0.003639,G49,1,event sheet; days from hydrograph
 1983-05-28,Zero till,0,0.7694,0.002784,0.002784,G49,1,event sheet; days from hydrograph
-1983-06-21,Burnt,76.5,47.34,7.183,0.7248,G50,1,event sheet; days from hydrograph
-1983-06-21,Incorporated,76.5,33.85,1.275,0.08286,G50,1,event sheet; days from hydrograph
-1983-06-21,Mulch,76.5,42.84,1.906,0.3303,G50,1,event sheet; days from hydrograph
-1983-06-21,Summer crop,76.5,36.43,0.6133,0.1656,G50,1,event sheet; days from hydrograph
-1983-06-21,Zero till,76.5,43.05,1.325,0.3311,G50,1,event sheet; days from hydrograph
-1983-06-22,Burnt,17.6,25.15,3.817,0.3852,G50,1,event sheet; days from hydrograph
-1983-06-22,Incorporated,17.6,19.26,0.7253,0.04715,G50,1,event sheet; days from hydrograph
-1983-06-22,Mulch,17.6,24.61,1.094,0.1897,G50,1,event sheet; days from hydrograph
-1983-06-22,Summer crop,17.6,22.97,0.3866,0.1044,G50,1,event sheet; days from hydrograph
-1983-06-22,Zero till,17.6,21.92,0.6743,0.1686,G50,1,event sheet; days from hydrograph
-1983-06-23,Zero till,0,0.03999,0.00123,0.0003076,G50,1,event sheet; days from hydrograph
+1983-06-21,Burnt,76.5,58.93,8.943,0.9024,G50,1,event sheet
+1983-06-21,Incorporated,76.5,43.18,1.626,0.1057,G50,1,event sheet
+1983-06-21,Mulch,76.5,54.83,2.439,0.4227,G50,1,event sheet
+1983-06-21,Summer crop,76.5,48.29,0.8129,0.2195,G50,1,event sheet
+1983-06-21,Zero till,76.5,52.85,1.626,0.4065,G50,1,event sheet
+1983-06-22,Burnt,17.6,13.56,2.057,0.2076,G50,1,event sheet
+1983-06-22,Incorporated,17.6,9.935,0.3741,0.02431,G50,1,event sheet
+1983-06-22,Mulch,17.6,12.62,0.5611,0.09726,G50,1,event sheet
+1983-06-22,Summer crop,17.6,11.11,0.187,0.05051,G50,1,event sheet
+1983-06-22,Zero till,17.6,12.16,0.3741,0.09352,G50,1,event sheet
 1984-02-15,Burnt,17.9,0.1,0.5,,G52,1,event sheet
 1984-02-15,Incorporated,17.9,,,,G52,1,event sheet
 1984-02-15,Mulch,17.9,,,,G52,1,event sheet
@@ -237,6 +245,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1984-03-09,Burnt,27.6,6.13,16.1,1.52,G53,1,event sheet; days from hydrograph
 1984-03-09,Incorporated,27.6,0.1,0.3,,G53,1,event sheet
 1984-03-09,Mulch,27.6,0.19,0.2,0.04,G53,1,event sheet; days from hydrograph
+1984-03-09,Summer crop,27.6,0,,,G53,1,event sheet
 1984-03-09,Zero till,27.6,4.28,0.6,0.14,G53,1,event sheet; days from hydrograph
 1984-04-07,Burnt,52.7,21.76,,,G54,1,event sheet
 1984-04-07,Incorporated,52.7,14.2,,,G54,1,event sheet
@@ -264,9 +273,12 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1984-07-26,Summer crop,39.7,22.74,0.07861,0.025,G56,1,event sheet
 1984-07-26,Zero till,39.7,15.56,0.07861,0.02335,G56,1,event sheet
 1984-07-27,Burnt,0.9,5.7,,,,,package only
+1984-12-14,Burnt,23.6,0,,,G57,1,event sheet
 1984-12-14,Summer crop,23.6,1.387,0.01,,G57,3,event sheet; days from hydrograph
+1984-12-14,Zero till,23.6,0,,,G57,1,event sheet
 1984-12-18,Burnt,32.9,3.93,4.3,0.34,G58,1,event sheet; days from hydrograph
 1984-12-18,Summer crop,32.9,8.817,4.467,1.133,G58,3,event sheet; days from hydrograph
+1984-12-18,Zero till,32.9,,,,G58,1,event sheet
 1986-01-07,Burnt,0,9.4,,,,,package only
 1986-01-24,Burnt,62.5,2.42,0.5,0.0261,G59,1,event sheet
 1986-01-24,Summer crop,62.5,,,,G59,4,event sheet
@@ -286,6 +298,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1987-12-01,Mulch,26.6,9.82,0.75,0.25,G64,1,event sheet
 1987-12-01,Pasture,26.6,0,,,G64,1,event sheet
 1987-12-10,Burnt,25.8,6.56,2.6,1.12,G65,1,event sheet; days from hydrograph
+1987-12-10,Incorporated,25.8,,,,G65,1,event sheet
+1987-12-10,Mulch,25.8,,,,G65,1,event sheet
+1987-12-10,Pasture,25.8,,,,G65,1,event sheet
 1988-01-19,Burnt,39.5,0.49,1,,G66,1,event sheet
 1988-01-19,Incorporated,39.5,,0.1,,G66,1,event sheet
 1988-01-19,Mulch,39.5,,0.1,,G66,1,event sheet
@@ -293,6 +308,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1988-02-12,Burnt,67.6,12.86,0.4342,0.3908,G67,1,event sheet; days from hydrograph
 1988-02-12,Incorporated,67.6,9.097,0.3226,0.3226,G67,1,event sheet; days from hydrograph
 1988-02-12,Mulch,67.6,15.32,0.4,0.4,G67,1,event sheet
+1988-02-12,Pasture,67.6,,,,G67,1,event sheet
 1988-02-13,Burnt,19.3,10.06,0.4713,0.4647,G67+G68,1,event sheet
 1988-02-13,Incorporated,19.3,4.513,0.1633,0.1633,G67+G68,1,event sheet
 1988-02-13,Mulch,19.3,3.01,0.1,0.0837,G68,1,event sheet
@@ -359,15 +375,11 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,even
 1990-04-20,Pasture,42.5,0.34,0.1,,G81,1,event sheet; days from hydrograph
 1990-04-20,Zero till,42.5,19.43,0.9,0.7733,G81,1,event sheet
 1990-04-21,Incorporated,0,0.4388,0.003861,0.003861,G81,1,event sheet; days from hydrograph
-1990-05-22,Burnt,41.7,6.711,2.421,0.4745,G82,1,event sheet; days from hydrograph
-1990-05-22,Incorporated,41.7,23.51,1.553,0.6119,G82,1,event sheet; days from hydrograph
-1990-05-22,Mulch,41.7,15.07,1.186,0.6921,G82,1,event sheet; days from hydrograph
+1990-05-22,Burnt,41.7,6.93,2.5,0.49,G82,1,event sheet
+1990-05-22,Incorporated,41.7,24.98,1.65,0.65,G82,1,event sheet
+1990-05-22,Mulch,41.7,15.24,1.2,0.7,G82,1,event sheet
 1990-05-22,Pasture,41.7,0.1,0.1,0.002,G82,1,event sheet
-1990-05-22,Zero till,41.7,16.51,0.9987,0.9588,G82,1,event sheet; days from hydrograph
-1990-05-23,Burnt,1,0.2189,0.07898,0.01548,G82,1,event sheet; days from hydrograph
-1990-05-23,Incorporated,1,1.465,0.09677,0.03812,G82,1,event sheet; days from hydrograph
-1990-05-23,Mulch,1,0.1725,0.01358,0.007924,G82,1,event sheet; days from hydrograph
-1990-05-23,Zero till,1,0.02122,0.001284,0.001232,G82,1,event sheet; days from hydrograph
+1990-05-22,Zero till,41.7,16.53,1,0.96,G82,1,event sheet
 1990-05-27,Burnt,21.9,6.629,0.4932,,G83,1,event sheet; days from hydrograph
 1990-05-27,Incorporated,21.9,8.299,0.09939,,G83,1,event sheet; days from hydrograph
 1990-05-27,Mulch,21.9,10,0.1,,G83,1,event sheet; days from hydrograph

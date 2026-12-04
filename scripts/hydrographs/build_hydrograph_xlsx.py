@@ -1,5 +1,6 @@
-"""Excel version of the Greenmount hydrographs with a 'Plot' sheet: pick an event from a list and the rate and
-cumulative runoff charts redraw for every bay. Usage: python build_hydrograph_xlsx.py <hydrograph dir> <out.xlsx>"""
+"""Excel version of a site's hydrographs with a 'Plot' sheet: pick an event from a list and the rate and
+cumulative runoff charts redraw for every bay (and, at Greenwood, the main pluviograph's rain).
+Usage: python build_hydrograph_xlsx.py <hydrograph dir> <out.xlsx> <greenmount|greenwood>"""
 import sys, pandas as pd, numpy as np
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -7,7 +8,11 @@ from openpyxl.chart import ScatterChart, Reference, Series
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.utils import get_column_letter as L
 
-D, OUT = sys.argv[1:3]
+D, OUT, SITE = sys.argv[1:4]
+import os
+SITE_NAME = {"greenmount": "Greenmount", "greenwood": "Greenwood (Acland)"}[SITE]
+BAYS = ["0", "1", "2", "3", "4", "A"] if SITE == "greenmount" else ["1", "2", "3", "4", "5", "B"]
+BAY_LABEL = {"A": "A (unconfirmed)", "B": "B (bottom catchment)", "Rain": "Rain (main pluvio)"}
 E = pd.read_csv(f"{D}/hydrograph_events.csv", parse_dates=["start", "end", "date"])
 from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
 E["rrums_label"] = E.rrums_label.fillna("").map(lambda s: ILLEGAL_CHARACTERS_RE.sub("", s))
@@ -19,9 +24,9 @@ for i in E.index[E.event_code.isna()]:
     r = E.loc[i]
     o = E[E.event_code.notna() & (E.date == r.date) & (E.start <= r.end) & (E.end >= r.start)]
     import re
-    g = re.search(r"G\s?(\d+)", r.rrums_label)
+    g = re.search(r"\(?([GA])\s?(\d+)", r.rrums_label)
     E.loc[i, "event_id"] = (o.event_code.mode().iloc[0] if len(o) else
-                            f"G{g.group(1)} (RRUMS only)" if g else "RRUMS " + r.date.strftime("%Y-%m-%d"))
+                            f"{g.group(1)}{g.group(2)} (RRUMS only)" if g else "RRUMS " + r.date.strftime("%Y-%m-%d"))
 first = E.groupby("event_id").start.min().sort_values()
 order = {k: i for i, k in enumerate(first.index)}
 E["ord"] = E.event_id.map(order)
@@ -30,10 +35,25 @@ P = P.merge(E[["rrums_key", "event_id", "ord", "end"]], on="rrums_key")
 last = P.sort_values("minutes_from_start").groupby("rrums_key").tail(1).copy()
 last = last.assign(time=last.end, step_min=0, runoff_step_mm=0.0, rate_mm_h=0.0, minutes_from_start=last.minutes_from_start)
 P = pd.concat([P, last]).drop(columns="end")
+# rain from the main pluviograph (gauge 0) in a window around each event: 3 h before the first bay starts to its last end
+if os.path.exists(f"{D}/rain_breakpoints.csv"):
+    RB = pd.read_csv(f"{D}/rain_breakpoints.csv", parse_dates=["time"]); RE = pd.read_csv(f"{D}/rain_events.csv", parse_dates=["start", "end"])
+    RB = RB[RB.gauge.astype(str) == "0"]; RE = RE[RE.gauge.astype(str) == "0"]
+    win = E.groupby("event_id").agg(s=("start", "min"), e=("end", "max"))
+    rows = []
+    for eid, w in win.iterrows():
+        keys = RE[(RE.start <= w.e) & (RE.end >= w.s - pd.Timedelta(hours=3))].rrums_key
+        x = RB[RB.rrums_key.isin(keys)].sort_values("time").copy()
+        if x.empty: continue
+        x["cumulative_mm"] = x.rain_step_mm.cumsum()
+        rows.append(pd.DataFrame(dict(rrums_key=x.rrums_key, event_code=None, bay="Rain", treatment="rain", time=x.time,
+                                      minutes_from_start=x.minutes_from_start, step_min=x.step_min, runoff_step_mm=x.rain_step_mm,
+                                      rate_mm_h=x.intensity_mm_h.fillna(0), cumulative_mm=x.cumulative_mm, event_id=eid, ord=order[eid])))
+    if rows:
+        P = pd.concat([P] + rows, ignore_index=True); BAYS = BAYS + ["Rain"]
 P["time_mid"] = P.time - pd.to_timedelta(P.step_min / 2, unit="min")
 P = P.sort_values(["ord", "bay", "time", "minutes_from_start"], kind="stable")
 P["key"] = P.event_id + "|" + P.bay.astype(str)
-BAYS = ["0", "1", "2", "3", "4", "A"]
 
 # half a second added so Excel's hh:mm display (which truncates) shows the recorded minute
 HALF = pd.Timedelta(milliseconds=500)
@@ -90,11 +110,11 @@ wl.column_dimensions["A"].width = 18; wl.column_dimensions["B"].width = 17; wl.c
 
 # ---------------- Plot
 wp = wb.create_sheet("Plot", 0)
-wp["A1"] = "Greenmount runoff hydrographs"; wp["A1"].font = Font(name=F, bold=True, size=14)
-wp["A2"] = "Pick an event in the yellow cell (list, or type a code such as G48). The charts and the table redraw for every bay."
+wp["A1"] = f"{SITE_NAME} runoff hydrographs"; wp["A1"].font = Font(name=F, bold=True, size=14)
+wp["A2"] = "Pick an event in the yellow cell (list, or type a code such as " + ("G48" if SITE == "greenmount" else "A15") + "). The charts and the table redraw for every bay" + ("" if SITE == "greenmount" else ", with the main pluviograph's rain") + "."
 wp["A2"].font = Font(name=F, italic=True, size=10, color="595959")
 wp["A4"] = "Event"; wp["A4"].font = Font(name=F, bold=True)
-wp["B4"] = "G48"; wp["B4"].font = Font(name=F, bold=True, color="0000FF", size=12)
+wp["B4"] = "G48" if SITE == "greenmount" else "A15"; wp["B4"].font = Font(name=F, bold=True, color="0000FF", size=12)
 wp["B4"].fill = PatternFill("solid", fgColor="FFFF00"); wp["B4"].border = Border(thin, thin, thin, thin)
 dv = DataValidation(type="list", formula1=f"='Event list'!$A$2:$A${NL}", allow_blank=False, showErrorMessage=True,
                     errorTitle="Unknown event", error="Pick an event from the list (sheet 'Event list').")
@@ -113,7 +133,7 @@ H0 = 30   # helper block starts on this row (below the charts)
 NP = int(P.groupby("key").size().max())   # rows per bay in the helper block
 for i, b in enumerate(BAYS):
     r = 7 + i
-    wp.cell(r, 1, b if b != "A" else "A (unconfirmed)")
+    wp.cell(r, 1, BAY_LABEL.get(b, b))
     key = f'$B$4&"|{b}"'
     for j, h in enumerate(heads[1:-1], 2):
         col = src[h]
@@ -147,7 +167,8 @@ for i, b in enumerate(BAYS):
             if j in (0, 2): c.number_format = "dd/mm hh:mm"
 # legend names
 for i, b in enumerate(BAYS):
-    wp.cell(H0 - 3, 2 + 5 * i, f'="Bay {b} "&IF(B{7+i}="","(no record)",B{7+i})').font = Font(name=F, size=9, color="808080")
+    lab = "Rain (main pluvio, mm/h or mm)" if b == "Rain" else None
+    wp.cell(H0 - 3, 2 + 5 * i, f'="{lab}"' if lab else f'="Bay {b} "&IF(B{7+i}="","(no record)",B{7+i})').font = Font(name=F, size=9, color="808080")
 
 def chart(title, ycol, xcol, ytitle, anchor):
     ch = ScatterChart(); ch.title = title; ch.style = 2; ch.height = 9; ch.width = 25
@@ -155,7 +176,7 @@ def chart(title, ycol, xcol, ytitle, anchor):
     ch.x_axis.number_format = "dd/mm hh:mm"; ch.x_axis.majorTickMark = "out"
     ch.roundedCorners = False; ch.legend.overlay = False; ch.legend.position = "r"
     ch.x_axis.delete = False; ch.y_axis.delete = False
-    colours = ["1F77B4", "D62728", "2CA02C", "FF7F0E", "9467BD", "7F7F7F"]
+    colours = ["1F77B4", "D62728", "2CA02C", "FF7F0E", "9467BD", "7F7F7F", "000000"]
     for i, b in enumerate(BAYS):
         c0 = 2 + 5 * i
         xs = Reference(wp, min_col=c0 + xcol, min_row=H0 + 1, max_row=H0 + NP)
@@ -166,7 +187,8 @@ def chart(title, ycol, xcol, ytitle, anchor):
         s.tx = SeriesLabel(strRef=StrRef(f"'Plot'!${L(c0)}${H0-3}"))
         s.marker.symbol = "none"; s.smooth = False
         s.graphicalProperties.line.solidFill = colours[i]; s.graphicalProperties.line.width = 19050
-        if b == "A": s.graphicalProperties.line.dashStyle = "dash"
+        if b in ("A", "Rain"): s.graphicalProperties.line.dashStyle = "dash"
+        if b == "Rain": s.graphicalProperties.line.width = 12700
         ch.series.append(s)
     wp.add_chart(ch, anchor)
 chart("Runoff rate", 1, 0, "Runoff rate (mm/h)", "A14")
@@ -176,15 +198,17 @@ wp.freeze_panes = "A5"
 # ---------------- About
 wa = wb.create_sheet("About")
 notes = [
-    ("Greenmount runoff hydrographs, 1976-92", True),
-    ("Source: RRUMS point-break runoff file (digitised water-level recorder charts), D. Freebairn, as in the data package greenmount/hydrographs/.", False),
+    (f"{SITE_NAME} runoff hydrographs", True),
+    (f"Source: RRUMS point-break runoff file (digitised water-level recorder charts), D. Freebairn, as in the data package {SITE}/hydrographs/.", False),
     ("Plot: pick an event in cell B4. Each bay's rate is plotted at the middle of each recorder step; cumulative runoff at the end of each step.", False),
     ("Times are each bay's recorder clock. Some events' clocks disagree by hours (see Clock check: agree = bays' peak times within 3 h).", False),
-    ("Bay A records (5 Feb 1980, 2 May 1983, 22 Jun 1983) are not matched to a bay; what they record is to be confirmed.", False),
-    ("Treatment = the series used in the runoff table (1976-78 labels are for continuity only; treatments began Dec 1978). Sheet name = name on the event sheet.", False),
-    ("Events without a sheet match take the code of an overlapping record on the same day, else the G code in the RRUMS label ('G42 (RRUMS only)': G42 is a simulated hydrograph after a pluviograph fault), else 'RRUMS date'.", False),
+    ("Treatment = the series used in the runoff table. Sheet name = name on the event sheet.", False),
+    ("Events without a sheet match take the code of an overlapping record on the same day, else the code in the RRUMS label ('(RRUMS only)'), else 'RRUMS date'.", False),
     ("Data: one row per point (plus a closing zero). Events: one row per bay and event. Both can be filtered.", False),
-]
+] + ([("Greenmount: treatments began Dec 1978; 1976-78 labels are for continuity only. Bay A records (5 Feb 1980, 2 May 1983, 22 Jun 1983) are not matched to a bay; to be confirmed. G42 is a simulated hydrograph after a pluviograph fault.", False)]
+     if SITE == "greenmount" else
+     [("Greenwood: bay B is the bottom catchment (labelled ACLAND BOTTOM), not part of the treatment trial. Records after April 1984 (and Bosses bay, 1986-92) have no event sheets.", False),
+      ("Rain: the main pluviograph's break points (the climate file's rain) for 3 h before the first bay starts to the last bay's end, as intensity (mm/h) and cumulative rain (mm). 'Additional rain' records without break points are spread evenly over their duration.", False)])
 for i, (t, b) in enumerate(notes, 1):
     wa.cell(i, 1, t).font = Font(name=F, bold=b, size=12 if b else 10)
 wa.column_dimensions["A"].width = 140

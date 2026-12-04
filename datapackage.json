@@ -1,8 +1,8 @@
 {
   "name": "qld-contour-bay-catchment-benchmarks",
   "title": "Queensland contour bay catchment benchmark data: Greenmount, Greenwood and Wallumbilla",
-  "version": "1.1",
-  "created": "2026-12-03T00:00:00Z",
+  "version": "1.2",
+  "created": "2026-12-04T00:00:00Z",
   "description": "Daily climate, runoff, soil movement, suspended sediment, and episodic soil water, surface cover and wheat yield from contour bay catchments under contrasting stubble and tillage management, southern Queensland, 1976-2000.",
   "licenses": [
     {
@@ -185,54 +185,39 @@
         "fields": [
           {
             "name": "date",
-            "type": "date",
-            "format": "%Y-%m-%d",
-            "description": "Day of runoff event (Greenwood and Greenmount; long events can span several days)",
-            "unit": "YYYY-MM-DD"
+            "type": "date"
           },
           {
             "name": "treatment",
-            "type": "string",
-            "description": "Catchment treatment (see site.md)"
+            "type": "string"
           },
           {
             "name": "rain_mm",
-            "type": "number",
-            "description": "Daily rainfall on the event day",
-            "unit": "mm"
+            "type": "number"
           },
           {
             "name": "runoff_mm",
-            "type": "number",
-            "description": "Event runoff depth (variable 766.23)",
-            "unit": "mm"
+            "type": "number"
           },
           {
             "name": "soil_movement_t_ha",
-            "type": "number",
-            "description": "Total soil movement into or through the contour channel = fan deposition + suspended load (variable 767.23)",
-            "unit": "t/ha"
+            "type": "number"
           },
           {
             "name": "suspended_sediment_t_ha",
-            "type": "number",
-            "description": "Suspended sediment load through the weir or flume",
-            "unit": "t/ha"
+            "type": "number"
           },
           {
             "name": "event_code",
-            "type": "string",
-            "description": "Event summary sheet(s) behind the value"
+            "type": "string"
           },
           {
             "name": "n_bays",
-            "type": "integer",
-            "description": "Bays of this treatment averaged"
+            "type": "number"
           },
           {
             "name": "source",
-            "type": "string",
-            "description": "'event sheets' or 'package only'"
+            "type": "string"
           }
         ],
         "missingValues": [
@@ -482,50 +467,35 @@
         "fields": [
           {
             "name": "date",
-            "type": "date",
-            "format": "%Y-%m-%d",
-            "description": "Day of runoff event (Greenwood and Greenmount; long events can span several days)",
-            "unit": "YYYY-MM-DD"
+            "type": "date"
           },
           {
             "name": "treatment",
-            "type": "string",
-            "description": "Catchment treatment (see site.md)"
+            "type": "string"
           },
           {
             "name": "rain_mm",
-            "type": "number",
-            "description": "Daily rainfall on the event day",
-            "unit": "mm"
+            "type": "number"
           },
           {
             "name": "runoff_mm",
-            "type": "number",
-            "description": "Event runoff depth (variable 766.23)",
-            "unit": "mm"
+            "type": "number"
           },
           {
             "name": "soil_movement_t_ha",
-            "type": "number",
-            "description": "Total soil movement into or through the contour channel = fan deposition + suspended load (variable 767.23)",
-            "unit": "t/ha"
+            "type": "number"
           },
           {
             "name": "sediment_conc_g_l",
-            "type": "number",
-            "description": "Flow-weighted mean suspended sediment concentration (Greenwood only; variable 769.23)",
-            "unit": "g/L"
+            "type": "number"
           },
           {
             "name": "suspended_sediment_t_ha",
-            "type": "number",
-            "description": "Suspended sediment load through the weir or flume",
-            "unit": "t/ha"
+            "type": "number"
           },
           {
             "name": "event_code",
-            "type": "string",
-            "description": "Event summary sheet(s) behind the value"
+            "type": "string"
           }
         ],
         "missingValues": [
@@ -775,64 +745,43 @@
         "fields": [
           {
             "name": "date",
-            "type": "date",
-            "format": "%Y-%m-%d",
-            "description": "Day (Wallumbilla only; continuous daily record)",
-            "unit": "YYYY-MM-DD"
+            "type": "date"
           },
           {
             "name": "treatment",
-            "type": "string",
-            "description": "Catchment treatment (see site.md)"
+            "type": "string"
           },
           {
             "name": "rain_mm",
-            "type": "number",
-            "description": "Site daily rainfall",
-            "unit": "mm"
+            "type": "number"
           },
           {
             "name": "runoff_mm",
-            "type": "number",
-            "description": "Daily runoff depth from the contour bay catchment",
-            "unit": "mm"
+            "type": "number"
           },
           {
             "name": "soil_movement_t_ha",
-            "type": "number",
-            "description": "Total soil movement (t/ha)"
+            "type": "number"
           },
           {
             "name": "suspended_sediment_t_ha",
-            "type": "number",
-            "description": "Suspended sediment load at the weir (flow-weighted mean concentration x runoff)",
-            "unit": "t/ha"
+            "type": "number"
           },
           {
             "name": "monitored",
-            "type": "integer",
-            "description": "1 = treatment being recorded on this day",
-            "constraints": {
-              "enum": [
-                0,
-                1
-              ]
-            }
+            "type": "integer"
           },
           {
             "name": "event_code",
-            "type": "string",
-            "description": "Event summary sheet(s) behind the value"
+            "type": "string"
           },
           {
             "name": "n_bays",
-            "type": "integer",
-            "description": "Bays of this treatment averaged"
+            "type": "number"
           },
           {
             "name": "source",
-            "type": "string",
-            "description": "'event sheets' or 'package only'"
+            "type": "string"
           }
         ],
         "missingValues": [
@@ -1122,7 +1071,7 @@
           },
           {
             "name": "bay",
-            "type": "integer"
+            "type": "string"
           },
           {
             "name": "treatment",
@@ -1194,6 +1143,10 @@
           },
           {
             "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "series",
             "type": "string"
           }
         ],
@@ -1455,6 +1408,270 @@
           },
           {
             "name": "rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "cumulative_mm",
+            "type": "number"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "greenwood-hydrograph-events",
+      "path": "greenwood/hydrographs/hydrograph_events.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Greenwood runoff hydrographs (RRUMS point-break): one row per bay and event",
+      "schema": {
+        "fields": [
+          {
+            "name": "event_code",
+            "type": "string"
+          },
+          {
+            "name": "date",
+            "type": "date"
+          },
+          {
+            "name": "bay",
+            "type": "string"
+          },
+          {
+            "name": "treatment",
+            "type": "string"
+          },
+          {
+            "name": "treatment_sheet",
+            "type": "string"
+          },
+          {
+            "name": "start",
+            "type": "string"
+          },
+          {
+            "name": "end",
+            "type": "string"
+          },
+          {
+            "name": "duration_min",
+            "type": "integer"
+          },
+          {
+            "name": "runoff_mm",
+            "type": "number"
+          },
+          {
+            "name": "header_runoff_mm",
+            "type": "number"
+          },
+          {
+            "name": "peak_rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "max_30min_rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "n_points",
+            "type": "integer"
+          },
+          {
+            "name": "clock_check",
+            "type": "string"
+          },
+          {
+            "name": "crop_code",
+            "type": "string"
+          },
+          {
+            "name": "cover_pct",
+            "type": "number"
+          },
+          {
+            "name": "last_operation",
+            "type": "string"
+          },
+          {
+            "name": "days_since_operation",
+            "type": "number"
+          },
+          {
+            "name": "roughness_1to5",
+            "type": "number"
+          },
+          {
+            "name": "rrums_label",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "greenwood-hydrographs",
+      "path": "greenwood/hydrographs/hydrographs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Greenwood runoff hydrographs (RRUMS point-break): one row per break point",
+      "schema": {
+        "fields": [
+          {
+            "name": "event_code",
+            "type": "string"
+          },
+          {
+            "name": "bay",
+            "type": "string"
+          },
+          {
+            "name": "treatment",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          },
+          {
+            "name": "time",
+            "type": "string"
+          },
+          {
+            "name": "minutes_from_start",
+            "type": "integer"
+          },
+          {
+            "name": "step_min",
+            "type": "integer"
+          },
+          {
+            "name": "runoff_step_mm",
+            "type": "number"
+          },
+          {
+            "name": "rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "cumulative_mm",
+            "type": "number"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "greenwood-rain-events",
+      "path": "greenwood/hydrographs/rain_events.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Greenwood pluviograph rain (RRUMS point-break): one row per record, with I30",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date"
+          },
+          {
+            "name": "gauge",
+            "type": "string"
+          },
+          {
+            "name": "run",
+            "type": "string"
+          },
+          {
+            "name": "start",
+            "type": "string"
+          },
+          {
+            "name": "end",
+            "type": "string"
+          },
+          {
+            "name": "duration_min",
+            "type": "integer"
+          },
+          {
+            "name": "rain_mm",
+            "type": "number"
+          },
+          {
+            "name": "header_rain_mm",
+            "type": "number"
+          },
+          {
+            "name": "I30_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "break_points",
+            "type": "boolean"
+          },
+          {
+            "name": "rrums_label",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "greenwood-rain-breakpoints",
+      "path": "greenwood/hydrographs/rain_breakpoints.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Greenwood pluviograph rain (RRUMS point-break): one row per break point",
+      "schema": {
+        "fields": [
+          {
+            "name": "rrums_key",
+            "type": "string"
+          },
+          {
+            "name": "gauge",
+            "type": "string"
+          },
+          {
+            "name": "time",
+            "type": "string"
+          },
+          {
+            "name": "minutes_from_start",
+            "type": "integer"
+          },
+          {
+            "name": "step_min",
+            "type": "integer"
+          },
+          {
+            "name": "rain_step_mm",
+            "type": "number"
+          },
+          {
+            "name": "intensity_mm_h",
             "type": "number"
           },
           {
