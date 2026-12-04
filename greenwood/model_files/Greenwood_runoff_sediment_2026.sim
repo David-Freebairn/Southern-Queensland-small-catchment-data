@@ -8,6 +8,7 @@ Greenwood (Acland) Surface Management runoff and erosion study  Freebairn and Wo
 //  Sedconc in g/L (= mg/L / 1000). Blank = not recorded. Days not listed = no runoff event.
 //  Rainfall_mm from Greenwood.p51. Event_code = event summary sheet(s).
 //  3 Dec 2026 (align_to_climate.py): multi-day events re-split by climate rain share; events a day off the climate rain rebooked: none
+//  4 Dec 2026 (rebook_from_hydrographs.py): A12 and A45 split over 9am days from the Acland runoff hydrographs (see greenwood/hydrographs/rebook_log.csv)
 //
 Date,Rainfall_mm,Burnt_Runoff_mm,Burnt_Soil_movement_t_ha,Burnt_Sedconc_g_L,Burnt_Suspended_sediment_t_ha,Incorp_Runoff_mm,Incorp_Soil_movement_t_ha,Incorp_Sedconc_g_L,Incorp_Suspended_sediment_t_ha,Mulch_Runoff_mm,Mulch_Soil_movement_t_ha,Mulch_Sedconc_g_L,Mulch_Suspended_sediment_t_ha,Zero_till_Runoff_mm,Zero_till_Soil_movement_t_ha,Zero_till_Sedconc_g_L,Zero_till_Suspended_sediment_t_ha,Summer_crop_Runoff_mm,Summer_crop_Soil_movement_t_ha,Summer_crop_Sedconc_g_L,Summer_crop_Suspended_sediment_t_ha,Event_code
 7/9/1978,18.5,3.5,0.1,,,3.5,0.1,,,3.5,0.1,,,,,,,3.5,0.1,,,A1
@@ -21,8 +22,8 @@ Date,Rainfall_mm,Burnt_Runoff_mm,Burnt_Soil_movement_t_ha,Burnt_Sedconc_g_L,Burn
 30/1/1980,10.5,2.55,0.5,9.039,0.23,,,,,,,,,,,,,,,,,A9
 6/2/1980,62.2,29.35,30,10.57,3.1,21.83,5,4.749,1.04,6.7,0.2,2.873,0.19,,,,,10.57,5,2.435,0.26,A10
 26/11/1980,72.8,8.37,8,13.96,1.17,7.24,1,10,0.72,,,,,1.03,0.1,4.402,0.05,28.25,35,16.56,4.68,A11
-6/12/1980,20.8,3.316,5.181,9.369,0.3109,2.68,0.148,4.699,0.1258,,,,,0.5033,0.07402,3.233,0.0148,2.68,3.701,7.367,0.1999,A12
-7/12/1980,7.3,1.164,1.818,9.369,0.1091,0.9404,0.05196,4.699,0.04416,,,,,0.1767,0.02598,3.233,0.005196,0.9404,1.299,7.367,0.07014,A12
+6/12/1980,20.8,3.94,6.155,9.369,0.3694,3.5,0.1933,4.699,0.1643,,,,,0.58,0.08529,3.233,0.01706,3.32,4.586,7.367,0.2477,A12
+7/12/1980,7.3,0.54,0.8436,9.369,0.05063,0.12,0.006629,4.699,0.005634,,,,,0.1,0.01471,3.233,0.002941,0.3,0.4144,7.367,0.02238,A12
 1/1/1981,23.8,,,,,,,,,,,,,0.7,0.01,1.4,0.01,,,,,A13
 6/2/1981,50,7.08,2,7.936,0.56,2.09,0.05,2.244,0.05,0,0,,,5.09,0.1,,,0,0,,,A14
 7/2/1981,116.9,82.93,56.19,16.53,13.7,77.83,17.22,8.84,6.884,69.32,9.311,5.15,3.569,72.11,4.806,5.9,4.252,51.78,6.302,1.965,1.02,A15
@@ -58,7 +59,8 @@ Date,Rainfall_mm,Burnt_Runoff_mm,Burnt_Soil_movement_t_ha,Burnt_Sedconc_g_L,Burn
 17/11/1983,4.8,,,,,,,,,,,,,,,,,1.75,0.1,,,A43
 21/11/1983,39.5,0.983,0.08937,,,2.029,0.08937,,,1.189,0.08937,,,1.117,0.08937,,,14.82,0.07686,0.52,0.07686,A44
 22/11/1983,4.7,0.117,0.01063,,,0.2414,0.01063,,,0.1414,0.01063,,,0.1329,0.01063,,,1.763,0.009145,0.52,0.009145,A44
-11/12/1983,27.3,1.1,0.1,,,1.34,0.1,,,1.11,0.1,,,4.48,0.1,0.75,0.04,4.32,0.16,3.81,0.16,A45
+11/12/1983,27.3,1.1,0.1,,,1.34,0.1,,,0.7929,0.07143,,,4.231,0.09443,0.75,0.03777,4.32,0.16,3.81,0.16,A45
+12/12/1983,0,,,,,,,,,0.3171,0.02857,,,0.2494,0.005568,0.75,0.002227,,,,,A45
 10/3/1984,34.1,11.21,9,7.7,0.86,8.66,3,0,,0.1,,,,6.94,0.3,2.65,0.18,0,,,,A46
 8/4/1984,57.8,16.66,0.1033,0.617,0.1033,25.37,0.09725,0.373,0.09725,20.82,0.03647,0.175,0.03647,24.53,0.1033,0.245,0.1033,1.708,,,,A47
 9/4/1984,37.3,10.75,0.06668,0.617,0.06668,16.37,0.06275,0.373,0.06275,13.44,0.02353,0.175,0.02353,15.83,0.06668,0.245,0.06668,1.102,,,,A47

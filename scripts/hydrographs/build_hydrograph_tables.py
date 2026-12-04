@@ -1,4 +1,4 @@
-"""Readable tables from the RRUMS point-break runoff file (Greenmount, digitised recorder charts 1976-92).
+"""Readable tables from an RRUMS point-break runoff file (digitised water-level recorder charts; Greenmount 1976-92, Greenwood/Acland 1978-92).
 
 Writes hydrograph_events.csv (one row per bay and event) and hydrographs.csv (one row per break point).
 Usage: python build_hydrograph_tables.py <pointbreak.txt> <events_by_bay.csv> <out_dir>

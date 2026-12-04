@@ -72,7 +72,7 @@ Greenmount specifics:
 - Rows marked `source = package only` are runoff days in version 1.0 with no event sheet (kept unchanged).
 
 
-## Runoff hydrographs (version 1.1, Dec 2026)
+## Runoff hydrographs (versions 1.1–1.2, Dec 2026)
 The RRUMS point-break file holds the runoff hydrographs digitised from the recorder charts: 246 bay-events, Oct 1976 – Feb 1992. The event sheet runoff is the sum of each hydrograph.
 
 | File | Content |
@@ -85,7 +85,7 @@ The RRUMS point-break file holds the runoff hydrographs digitised from the recor
 | `rebook_log.csv` | Which events were rebooked to 9am days from the hydrographs, and why the rest were not |
 
 - Each bay's recorder kept its own clock, and some disagree by many hours (e.g. G54, April 1984). An event's clocks are taken to agree when the bays' times of peak runoff rate are within 3 h.
-- Where they agree (15 events, including G23, G47B/G48, G50 and G71), the runoff table's split over days comes from the hydrographs (`source` = "event sheet; days from hydrograph"). Event totals are unchanged; soil movement and suspended load follow each sheet's runoff over the days. The other events keep the climate-rain split.
+- Where they agree (13 events, including G23, G47B/G48 and G71), and no day would then have more runoff than the climate-file rain, the runoff table's split over days comes from the hydrographs (`source` = "event sheet; days from hydrograph"). Event totals are unchanged; soil movement and suspended load follow each sheet's runoff over the days. The other events keep the climate-rain split. G50 and G82 (rebooked in version 1.1) keep it from version 1.2: their recessions run past 9am, which would put more runoff than rain on the second day.
 - The three records with bay code "A" (5 Feb 1980, 2 May 1983, 22 Jun 1983) are not matched to a bay; their nature is to be confirmed.
 - The header total in the RRUMS file is usually a few per cent above the sum of the hydrograph (median 3 %, about 9 % in 1987–89); the sheets use the sum.
 

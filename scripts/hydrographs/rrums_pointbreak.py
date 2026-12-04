@@ -24,7 +24,15 @@ def parse(F):
 def match(recs,E):
     """Event-sheet row for each record: same bay, sheet date within 1 day, closest runoff."""
     E=E.copy(); E["bay"]=E.bay.astype(str)
+    import re
     for r in recs:
+        g = re.search(r"\(([GA])\s?(\d+)", r["label"])          # sheet code written in the label, e.g. (A47)
+        if g:
+            c = E[(E.bay == r["bay"]) & E.code.str.fullmatch(g.group(1) + g.group(2) + "[A-Z]?") & E.runoff_mm.notna()]
+            if len(c):
+                i = (c.runoff_mm - r["runoff_mm"]).abs().idxmin()
+                if abs(c.runoff_mm[i] - r["runoff_mm"]) <= 0.05 + 0.1 * r["runoff_mm"]:
+                    r["code"] = c.code[i]; r["treatment"] = c.series[i] if pd.notna(c.series[i]) else None; continue
         c=E[(E.bay==r["bay"])&((E.date-r["date"]).dt.days.abs()<=1)&E.runoff_mm.notna()]
         if len(c)==0: r["code"]=None; r["treatment"]=None; continue
         i=(c.runoff_mm-r["runoff_mm"]).abs().idxmin()

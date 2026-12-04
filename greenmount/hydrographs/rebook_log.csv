@@ -40,7 +40,7 @@ G47A,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Summ
 G47B+G48,rebooked,42.4 mm moved
 G49,rebooked,"1.3 mm moved; no hydrograph for Burnt, Incorporated, Summer crop"
 G5,unchanged (already on hydrograph days),0.0 mm moved
-G50,rebooked,54.6 mm moved
+G50,left as is,hydrograph days conflict with climate rain (5 vs 0 days)
 G52,left as is,G52: fewer than two bays with >= 1 mm to compare clocks
 G53,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Incorporated, Summer crop"
 G54,left as is,G54: clocks disagree
@@ -73,7 +73,7 @@ G79,left as is,G79: clocks disagree
 G8,left as is,G8: clocks disagree
 G80,left as is,G80: clocks disagree
 G81,rebooked,0.4 mm moved; no hydrograph for Zero till
-G82,rebooked,1.9 mm moved; no hydrograph for Pasture
+G82,left as is,hydrograph days conflict with climate rain (1 vs 0 days)
 G83,rebooked,0.3 mm moved
 G84,left as is,G84: fewer than two bays with >= 1 mm to compare clocks
 G9,left as is,G9: fewer than two bays with >= 1 mm to compare clocks

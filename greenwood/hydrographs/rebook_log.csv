@@ -1,0 +1,47 @@
+sheets,action,reason
+A1,left as is,A1: no hydrographs
+A10,unchanged (already on hydrograph days),0.0 mm moved
+A11,unchanged (already on hydrograph days),0.0 mm moved
+A12,rebooked,2.2 mm moved
+A13,left as is,A13: fewer than two bays with >= 1 mm to compare clocks
+A14,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Mulch, Summer crop"
+A15,left as is,A15: clocks disagree
+A16,unchanged (already on hydrograph days),0.0 mm moved
+A17,left as is,A17: clocks disagree
+A18,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Summer crop
+A19,left as is,A19: clocks disagree
+A2,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Incorporated, Mulch"
+A20,left as is,A20: fewer than two bays with >= 1 mm to compare clocks
+A21,left as is,A21: fewer than two bays with >= 1 mm to compare clocks
+A22,left as is,A22: fewer than two bays with >= 1 mm to compare clocks
+A23,left as is,A23: fewer than two bays with >= 1 mm to compare clocks
+A24,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Incorporated, Mulch"
+A25,unchanged (already on hydrograph days),0.0 mm moved
+A26,left as is,A26: fewer than two bays with >= 1 mm to compare clocks
+A27,left as is,A27: no hydrographs
+A28,left as is,A28: fewer than two bays with >= 1 mm to compare clocks
+A29,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Zero till
+A3,left as is,A3: fewer than two bays with >= 1 mm to compare clocks
+A30,unchanged (already on hydrograph days),0.0 mm moved
+A31,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Zero till
+A32,left as is,A32: fewer than two bays with >= 1 mm to compare clocks
+A33,left as is,A33: clocks disagree
+A34,left as is,A34: clocks disagree
+A35,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Summer crop
+A36,unchanged (already on hydrograph days),0.0 mm moved
+A37,left as is,hydrograph days conflict with climate rain (2 vs 0 days)
+A38,left as is,hydrograph days conflict with climate rain (4 vs 0 days)
+A4,left as is,A4: fewer than two bays with >= 1 mm to compare clocks
+A40,left as is,A40: no hydrographs
+A41,left as is,A41: no hydrographs
+A42,left as is,A42: fewer than two bays with >= 1 mm to compare clocks
+A43,left as is,A43: fewer than two bays with >= 1 mm to compare clocks
+A44,left as is,hydrograph days conflict with climate rain (1 vs 0 days)
+A45,rebooked,0.6 mm moved
+A46,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Mulch, Summer crop"
+A47,left as is,A47: clocks disagree
+A5,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Mulch
+A6,left as is,A6: fewer than two bays with >= 1 mm to compare clocks
+A7,left as is,A7: fewer than two bays with >= 1 mm to compare clocks
+A8,left as is,A8: fewer than two bays with >= 1 mm to compare clocks
+A9,left as is,A9: fewer than two bays with >= 1 mm to compare clocks
