@@ -24,7 +24,7 @@ LICENCE.md              CC BY 4.0 and attribution
   soil_water.csv
   crops.csv
   soil_layers.csv
-  hydrographs/          Greenmount and Greenwood: runoff hydrographs from the recorder charts (RRUMS point-break); Greenwood also pluviograph rain
+  hydrographs/          runoff hydrographs from the recorder charts (RRUMS point-break), all three sites; Greenwood and Wallumbilla also pluviograph rain
   event_sheets/         event summary sheets (the authority for runoff and sediment from v1.1) and the event x bay table
   model_files/          original PERFECT / HowLeaky / Watbal2026 input files
   docs/                 full site background document (Word)
@@ -61,4 +61,4 @@ CHANGELOG.md            changes between versions
 ## Version
 **Cite:** Freebairn, D.M. and Wockner, G.H. (2026). Queensland contour bay catchment benchmark data: Greenmount, Greenwood and Wallumbilla. Zenodo. All versions (resolves to the latest): [doi:10.5281/zenodo.24772738](https://doi.org/10.5281/zenodo.24772738). Version 1.1: [doi:10.5281/zenodo.24772739](https://doi.org/10.5281/zenodo.24772739).
 
-Version 1.2, December 2026. Compiled by David Freebairn. Version 1.1 rebuilt runoff and sediment from the event summary sheets and refitted the reference calibration; version 1.2 adds the Greenwood hydrographs and pluviograph records. See `CHANGELOG.md`. Version 1.0 was released in October 2026.
+Version 1.3, December 2026. Compiled by David Freebairn. Version 1.1 rebuilt runoff and sediment from the event summary sheets and refitted the reference calibration; version 1.2 added the Greenwood hydrographs and pluviograph records; version 1.3 adds the Wallumbilla hydrographs and rain records and reads the RRUMS runoff values as rates at all sites. See `CHANGELOG.md`. Version 1.0 was released in October 2026.

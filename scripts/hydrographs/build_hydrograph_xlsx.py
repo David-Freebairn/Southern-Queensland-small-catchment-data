@@ -1,6 +1,7 @@
 """Excel version of a site's hydrographs with a 'Plot' sheet: pick an event from a list and the rate and
-cumulative runoff charts redraw for every bay (and, at Greenwood, the main pluviograph's rain).
-Usage: python build_hydrograph_xlsx.py <hydrograph dir> <out.xlsx> <greenmount|greenwood>"""
+cumulative runoff charts redraw for every bay (and, at Greenwood and Wallumbilla, the pluviograph rain).
+Runoff rates are plotted at their break points; rain intensities (step averages) at mid-step.
+Usage: python build_hydrograph_xlsx.py <hydrograph dir> <out.xlsx> <greenmount|greenwood|wallumbilla>"""
 import sys, pandas as pd, numpy as np
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
@@ -10,9 +11,11 @@ from openpyxl.utils import get_column_letter as L
 
 D, OUT, SITE = sys.argv[1:4]
 import os
-SITE_NAME = {"greenmount": "Greenmount", "greenwood": "Greenwood (Acland)"}[SITE]
-BAYS = ["0", "1", "2", "3", "4", "A"] if SITE == "greenmount" else ["1", "2", "3", "4", "5", "B"]
-BAY_LABEL = {"A": "A (unconfirmed)", "B": "B (bottom catchment)", "Rain": "Rain (main pluvio)"}
+SITE_NAME = {"greenmount": "Greenmount", "greenwood": "Greenwood (Acland)", "wallumbilla": "Wallumbilla"}[SITE]
+BAYS = {"greenmount": ["0", "1", "2", "3", "4", "A"], "greenwood": ["1", "2", "3", "4", "5", "B"], "wallumbilla": ["1", "2", "3", "4"]}[SITE]
+GAUGES = {"greenwood": ["0"], "wallumbilla": ["0", "3", "1", "R"]}.get(SITE, ["0"])   # first gauge with records in the window
+DEFAULT = {"greenmount": "G48", "greenwood": "A15", "wallumbilla": "R60"}[SITE]
+BAY_LABEL = {"A": "A (unconfirmed)", "B": "B (bottom catchment)", "Rain": "Rain (pluvio)"}
 E = pd.read_csv(f"{D}/hydrograph_events.csv", parse_dates=["start", "end", "date"])
 from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
 E["rrums_label"] = E.rrums_label.fillna("").map(lambda s: ILLEGAL_CHARACTERS_RE.sub("", s))
@@ -24,7 +27,7 @@ for i in E.index[E.event_code.isna()]:
     r = E.loc[i]
     o = E[E.event_code.notna() & (E.date == r.date) & (E.start <= r.end) & (E.end >= r.start)]
     import re
-    g = re.search(r"\(?([GA])\s?(\d+)", r.rrums_label)
+    g = re.search(r"\(?([GAR])\s?(\d+)", r.rrums_label)
     E.loc[i, "event_id"] = (o.event_code.mode().iloc[0] if len(o) else
                             f"{g.group(1)}{g.group(2)} (RRUMS only)" if g else "RRUMS " + r.date.strftime("%Y-%m-%d"))
 first = E.groupby("event_id").start.min().sort_values()
@@ -38,20 +41,22 @@ P = pd.concat([P, last]).drop(columns="end")
 # rain from the main pluviograph (gauge 0) in a window around each event: 3 h before the first bay starts to its last end
 if os.path.exists(f"{D}/rain_breakpoints.csv"):
     RB = pd.read_csv(f"{D}/rain_breakpoints.csv", parse_dates=["time"]); RE = pd.read_csv(f"{D}/rain_events.csv", parse_dates=["start", "end"])
-    RB = RB[RB.gauge.astype(str) == "0"]; RE = RE[RE.gauge.astype(str) == "0"]
+    RB["gauge"] = RB.gauge.astype(str); RE["gauge"] = RE.gauge.astype(str)
     win = E.groupby("event_id").agg(s=("start", "min"), e=("end", "max"))
     rows = []
     for eid, w in win.iterrows():
-        keys = RE[(RE.start <= w.e) & (RE.end >= w.s - pd.Timedelta(hours=3))].rrums_key
+        ov = RE[(RE.start <= w.e) & (RE.end >= w.s - pd.Timedelta(hours=3)) & RE.gauge.isin(GAUGES)]
+        if ov.empty: continue
+        g = min(ov.gauge, key=GAUGES.index); keys = ov[ov.gauge == g].rrums_key
         x = RB[RB.rrums_key.isin(keys)].sort_values("time").copy()
         if x.empty: continue
         x["cumulative_mm"] = x.rain_step_mm.cumsum()
-        rows.append(pd.DataFrame(dict(rrums_key=x.rrums_key, event_code=None, bay="Rain", treatment="rain", time=x.time,
+        rows.append(pd.DataFrame(dict(rrums_key=x.rrums_key, event_code=None, bay="Rain", treatment=f"rain (gauge {g})", time=x.time,
                                       minutes_from_start=x.minutes_from_start, step_min=x.step_min, runoff_step_mm=x.rain_step_mm,
                                       rate_mm_h=x.intensity_mm_h.fillna(0), cumulative_mm=x.cumulative_mm, event_id=eid, ord=order[eid])))
     if rows:
         P = pd.concat([P] + rows, ignore_index=True); BAYS = BAYS + ["Rain"]
-P["time_mid"] = P.time - pd.to_timedelta(P.step_min / 2, unit="min")
+P["time_mid"] = P.time.where(P.bay != "Rain", P.time - pd.to_timedelta(P.step_min / 2, unit="min"))   # runoff: rate at the break point; rain: step mean at mid-step
 P = P.sort_values(["ord", "bay", "time", "minutes_from_start"], kind="stable")
 P["key"] = P.event_id + "|" + P.bay.astype(str)
 
@@ -111,10 +116,10 @@ wl.column_dimensions["A"].width = 18; wl.column_dimensions["B"].width = 17; wl.c
 # ---------------- Plot
 wp = wb.create_sheet("Plot", 0)
 wp["A1"] = f"{SITE_NAME} runoff hydrographs"; wp["A1"].font = Font(name=F, bold=True, size=14)
-wp["A2"] = "Pick an event in the yellow cell (list, or type a code such as " + ("G48" if SITE == "greenmount" else "A15") + "). The charts and the table redraw for every bay" + ("" if SITE == "greenmount" else ", with the main pluviograph's rain") + "."
+wp["A2"] = "Pick an event in the yellow cell (list, or type a code such as " + DEFAULT + "). The charts and the table redraw for every bay" + ("" if SITE == "greenmount" else ", with the pluviograph's rain") + "."
 wp["A2"].font = Font(name=F, italic=True, size=10, color="595959")
 wp["A4"] = "Event"; wp["A4"].font = Font(name=F, bold=True)
-wp["B4"] = "G48" if SITE == "greenmount" else "A15"; wp["B4"].font = Font(name=F, bold=True, color="0000FF", size=12)
+wp["B4"] = DEFAULT; wp["B4"].font = Font(name=F, bold=True, color="0000FF", size=12)
 wp["B4"].fill = PatternFill("solid", fgColor="FFFF00"); wp["B4"].border = Border(thin, thin, thin, thin)
 dv = DataValidation(type="list", formula1=f"='Event list'!$A$2:$A${NL}", allow_blank=False, showErrorMessage=True,
                     errorTitle="Unknown event", error="Pick an event from the list (sheet 'Event list').")
@@ -156,7 +161,7 @@ for i, b in enumerate(BAYS):
     st = wp.cell(H0 - 1, c0, f"=IFERROR(MATCH({key},Data!$L$2:$L${ND},0),0)")
     n = wp.cell(H0 - 1, c0 + 1, f"=COUNTIF(Data!$L$2:$L${ND},{key})")
     S, N = f"${L(c0)}${H0-1}", f"${L(c0+1)}${H0-1}"
-    for j, h in enumerate(["time (mid-step)", f"rate bay {b} (mm/h)", "time (end of step)", f"cumulative bay {b} (mm)"]):
+    for j, h in enumerate(["time of rate", f"rate bay {b} (mm/h)", "time (end of step)", f"cumulative bay {b} (mm)"]):
         wp.cell(H0, c0 + j, h).font = Font(name=F, bold=True, size=9)
     for k in range(1, NP + 1):
         r = H0 + k
@@ -167,7 +172,7 @@ for i, b in enumerate(BAYS):
             if j in (0, 2): c.number_format = "dd/mm hh:mm"
 # legend names
 for i, b in enumerate(BAYS):
-    lab = "Rain (main pluvio, mm/h or mm)" if b == "Rain" else None
+    lab = "Rain (pluvio, mm/h or mm)" if b == "Rain" else None
     wp.cell(H0 - 3, 2 + 5 * i, f'="{lab}"' if lab else f'="Bay {b} "&IF(B{7+i}="","(no record)",B{7+i})').font = Font(name=F, size=9, color="808080")
 
 def chart(title, ycol, xcol, ytitle, anchor):
@@ -200,15 +205,17 @@ wa = wb.create_sheet("About")
 notes = [
     (f"{SITE_NAME} runoff hydrographs", True),
     (f"Source: RRUMS point-break runoff file (digitised water-level recorder charts), D. Freebairn, as in the data package {SITE}/hydrographs/.", False),
-    ("Plot: pick an event in cell B4. Each bay's rate is plotted at the middle of each recorder step; cumulative runoff at the end of each step.", False),
+    ("Plot: pick an event in cell B4. Each bay's runoff rate is plotted at its break points (RRUMS stores the rate at each point; depths between points are trapezoids, which give the RRUMS header totals); cumulative runoff at the same points. Rain intensity is the mean over each pluviograph step, plotted at mid-step.", False),
     ("Times are each bay's recorder clock. Some events' clocks disagree by hours (see Clock check: agree = bays' peak times within 3 h).", False),
     ("Treatment = the series used in the runoff table. Sheet name = name on the event sheet.", False),
     ("Events without a sheet match take the code of an overlapping record on the same day, else the code in the RRUMS label ('(RRUMS only)'), else 'RRUMS date'.", False),
     ("Data: one row per point (plus a closing zero). Events: one row per bay and event. Both can be filtered.", False),
-] + ([("Greenmount: treatments began Dec 1978; 1976-78 labels are for continuity only. Bay A records (5 Feb 1980, 2 May 1983, 22 Jun 1983) are not matched to a bay; to be confirmed. G42 is a simulated hydrograph after a pluviograph fault.", False)]
-     if SITE == "greenmount" else
-     [("Greenwood: bay B is the bottom catchment (labelled ACLAND BOTTOM), not part of the treatment trial. Records after April 1984 (and Bosses bay, 1986-92) have no event sheets.", False),
-      ("Rain: the main pluviograph's break points (the climate file's rain) for 3 h before the first bay starts to the last bay's end, as intensity (mm/h) and cumulative rain (mm). 'Additional rain' records without break points are spread evenly over their duration.", False)])
+] + {"greenmount": [("Greenmount: treatments began Dec 1978; 1976-78 labels are for continuity only. Bay A records (5 Feb 1980, 2 May 1983, 22 Jun 1983) are not matched to a bay; to be confirmed. G42 is a single-step placeholder after a pluviograph fault (label: simulated runoff 6.04 mm on bay 0), not a hydrograph.", False)],
+      "greenwood": [("Greenwood: bay B is the bottom catchment (labelled ACLAND BOTTOM), not part of the treatment trial. Records after April 1984 (and Bosses bay, 1986-92) have no event sheets.", False),
+                    ("Rain: the main pluviograph's break points (the climate file's rain) for 3 h before the first bay starts to the last bay's end, as intensity (mm/h) and cumulative rain (mm). 'Additional rain' records without break points are spread evenly over their duration.", False)],
+      "wallumbilla": [("Wallumbilla: bays 1-3 from May 1983, bay 4 from February 1986; records to February 1995 (R63). Labels say ROMA (the station name in RRUMS). Records marked 'simulation from peak height' were rebuilt from the peak stage only; 'weir failure' records are incomplete.", False),
+                      ("Rain: the first pluviograph with records 3 h before the first bay starts to the last bay's end, in the order gauge 0 (main site gauge, 1983-92, the climate file's rain), instrument 3, instrument 1, instrument R (1990-96). The gauge is named in the Treatment column. 'Additional rain' records without break points are spread evenly over their duration.", False),
+                      ("Dates: these are real clock times. The data package's daily files (climate and runoff) carry Wallumbilla rain and runoff 2 days later (the 'moved for modelling' shift noted on the sheets): rain falling between 9am on the 2nd and 9am on the 3rd is on the 4th in daily_climate.csv.", False)]}[SITE]
 for i, (t, b) in enumerate(notes, 1):
     wa.cell(i, 1, t).font = Font(name=F, bold=b, size=12 if b else 10)
 wa.column_dimensions["A"].width = 140

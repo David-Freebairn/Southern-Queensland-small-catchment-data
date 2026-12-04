@@ -72,12 +72,12 @@ Greenmount specifics:
 - Rows marked `source = package only` are runoff days in version 1.0 with no event sheet (kept unchanged).
 
 
-## Runoff hydrographs (versions 1.1–1.2, Dec 2026)
-The RRUMS point-break file holds the runoff hydrographs digitised from the recorder charts: 246 bay-events, Oct 1976 – Feb 1992. The event sheet runoff is the sum of each hydrograph.
+## Runoff hydrographs (versions 1.1–1.3, Dec 2026)
+The RRUMS point-break file holds the runoff hydrographs digitised from the recorder charts: 246 bay-events, Oct 1976 – Feb 1992.
 
 | File | Content |
 |---|---|
-| `GRMT_point_break_runoff_RRUMS.txt` | Original RRUMS extract. Card 4: event header (date, run and bay, start time, total, duration). Card 5: break points (runoff mm, step minutes; −1.00 ends). Card 6: surface (crop, cover %, last operation, days since, roughness) |
+| `GRMT_point_break_runoff_RRUMS.txt` | Original RRUMS extract. Card 4: event header (date, run and bay, start time, total, duration). Card 5: break points (value, step minutes; −1.00 ends). Card 6: surface (crop, cover %, last operation, days since, roughness) |
 | `hydrograph_events.csv` | One row per bay and event: start and end, runoff, peak and maximum 30-minute runoff rate, surface details, clock check |
 | `hydrographs.csv` | One row per break point: time, step, runoff, rate, cumulative runoff |
 | `Greenmount_hydrographs.xlsx` | The same data in Excel, with a Plot sheet: pick an event and the rate and cumulative runoff charts redraw for every bay |
@@ -87,7 +87,9 @@ The RRUMS point-break file holds the runoff hydrographs digitised from the recor
 - Each bay's recorder kept its own clock, and some disagree by many hours (e.g. G54, April 1984). An event's clocks are taken to agree when the bays' times of peak runoff rate are within 3 h.
 - Where they agree (13 events, including G23, G47B/G48 and G71), and no day would then have more runoff than the climate-file rain, the runoff table's split over days comes from the hydrographs (`source` = "event sheet; days from hydrograph"). Event totals are unchanged; soil movement and suspended load follow each sheet's runoff over the days. The other events keep the climate-rain split. G50 and G82 (rebooked in version 1.1) keep it from version 1.2: their recessions run past 9am, which would put more runoff than rain on the second day.
 - The three records with bay code "A" (5 Feb 1980, 2 May 1983, 22 Jun 1983) are not matched to a bay; their nature is to be confirmed.
-- The header total in the RRUMS file is usually a few per cent above the sum of the hydrograph (median 3 %, about 9 % in 1987–89); the sheets use the sum.
+- Each card-5 value is the runoff rate at the end of its step written as depth (rate × step), not the depth in the step. The runoff between two points is the trapezoid of the two rates, starting from 0; the trapezoid total equals the RRUMS header total (within 0.5 % at all three sites), while the plain sum of the values is 1–10 % lower. From version 1.3 `hydrographs.csv` gives the rate at each point and the trapezoid depth and cumulative runoff, and `hydrograph_events.csv` gives `runoff_mm` (trapezoid), `header_runoff_mm` and `step_sum_mm`. Versions 1.1–1.2 used the plain sum.
+- Most sheets (G1–G74, 128 bay-events) carry the plain sum, 1.5 % below the trapezoid total; from about 1986 many carry the header total. Sheet values are not changed. G42 (7 Mar 1982) is a single-value placeholder after a pluviograph fault: the label gives 6.04 mm for bay 0 (and 4.53, 1.23, 6.48, 4.66 mm for bays 1–4), but RRUMS treated each value as a rate and halved it, and the sheet carries the halved values (3.02 mm etc.). To be checked.
+- Version 1.3 re-splits the rebooked events with the trapezoid depths: up to 0.5 mm moves between days (G67 Mulch, newly matched to its hydrograph, 1.5 mm); event totals are unchanged.
 
 ## Conventions and known issues
 - Days not listed in `events_runoff_sediment.csv` within a treatment's measured period had no runoff.

@@ -1,5 +1,5 @@
 file,column,units,description,missing_and_zero_convention
-daily_climate.csv,date,YYYY-MM-DD,"Day of record. Rain is for a 9am-to-9am day, labelled at Greenmount by the day the 24 h starts and at Greenwood by the day it ends (both checked against the site's charts, Dec 2026); not checked at Wallumbilla",
+daily_climate.csv,date,YYYY-MM-DD,"Day of record. Rain is for a 9am-to-9am day, labelled at Greenmount by the day the 24 h starts, at Greenwood by the day it ends, and at Wallumbilla 2 days after the day it starts (the 'moved for modelling' shift, shared by the runoff file); all checked against the site's pluviograph records, Dec 2026",
 daily_climate.csv,tmax_c,degC,Daily maximum temperature (SILO),
 daily_climate.csv,tmin_c,degC,Daily minimum temperature (SILO),
 daily_climate.csv,rain_mm,mm,Daily rainfall; site gauges during the study period with SILO elsewhere (see site.md),0 = no rain
@@ -15,7 +15,7 @@ daily_runoff_sediment.csv,suspended_sediment_t_ha,t/ha,"Suspended sediment load 
 daily_runoff_sediment.csv,monitored,0/1,1 = a bay of this treatment was being recorded on this day (between consecutive event sheets that both include it),0 = not an observation
 daily_runoff_sediment.csv,event_code,,"Event summary sheet(s) behind the value, e.g. R10-R15; joined with + when two events share a day",Blank = no event
 daily_runoff_sediment.csv,n_bays,count,Number of bays of this treatment averaged for the event,
-daily_runoff_sediment.csv,source,,"'event sheets', or 'package only' for a version 1.0 runoff day with no event sheet",
+daily_runoff_sediment.csv,source,,'event sheet'; 'event sheet; days from hydrograph' where the split over days was checked or set from the point-break hydrographs; or 'package only' for a version 1.0 runoff day with no event sheet,
 events_runoff_sediment.csv,date,YYYY-MM-DD,Day of runoff event (Greenwood and Greenmount; long events can span several days),Days not listed within a treatment's measured period had no runoff
 events_runoff_sediment.csv,treatment,,Catchment treatment (see site.md),
 events_runoff_sediment.csv,rain_mm,mm,Daily rainfall on the event day,
@@ -25,7 +25,7 @@ events_runoff_sediment.csv,sediment_conc_g_l,g/L,Flow-weighted mean suspended se
 events_runoff_sediment.csv,suspended_sediment_t_ha,t/ha,"Suspended sediment load through the weir or flume, from the event summary sheets",Blank = not sampled; Negl = 0.01
 events_runoff_sediment.csv,event_code,,"Event summary sheet(s) behind the value (G.., A..); joined with + when two events share a day",
 events_runoff_sediment.csv,n_bays,count,Greenmount: number of bays of this treatment averaged for the event,
-events_runoff_sediment.csv,source,,Greenmount: 'event sheet'; 'event sheet; days from hydrograph' where the split over days comes from the point-break hydrographs; or 'package only' for a version 1.0 runoff day with no event sheet,
+events_runoff_sediment.csv,source,,Greenmount: 'event sheet'; 'event sheet; days from hydrograph' where the split over days was checked or set from the point-break hydrographs; or 'package only' for a version 1.0 runoff day with no event sheet,
 cover.csv,date,YYYY-MM-DD,Observation date (after runoff events; cultivation; soil sampling; site visits),
 cover.csv,treatment,,Catchment treatment,
 cover.csv,total_cover_pct,%,Total surface cover (green vegetation + crop residue or pasture) from 1 m2 quadrats,
@@ -69,8 +69,8 @@ event_sheets/events_by_bay.csv,bedload_t_ha,t/ha,SM_final - SS_final,
 event_sheets/events_by_bay.csv,event_group,,Combined-event group the value was split from,
 event_sheets/events_by_bay.csv,rule_applied,,Rules and decisions applied to this row,
 event_sheets/events_by_bay.csv,notes,,Sheet notes,
-hydrographs/hydrograph_events.csv,(all),,"Greenmount and Greenwood: one row per bay and event from the RRUMS point-break file: event_code, bay, treatment (as in the runoff table), treatment_sheet, start/end (recorder clock, local time), runoff_mm (sum of the hydrograph, = event sheet), header_runoff_mm (RRUMS header total), peak_rate_mm_h, max_30min_rate_mm_h, clock_check, crop_code, cover_pct, last_operation (PL plant, CH chisel, SW sweep, DI disc, SC scarify, BL blade, HA harvest), days_since_operation, roughness_1to5",clock_check: agree = bays' peak times within 3 h
-hydrographs/hydrographs.csv,(all),,"Greenmount and Greenwood: one row per hydrograph break point: time (end of step, recorder clock), minutes_from_start, step_min, runoff_step_mm, rate_mm_h (mean rate over the step ending at time), cumulative_mm; rrums_key links to hydrograph_events.csv. The first row of each hydrograph is the start (0)",Plot rate_mm_h as a step ending at time
-event_sheets/events_by_bay.csv,series,,"Treatment the bay's values went to in the runoff table (Greenmount, Greenwood; where the bay had runoff)",
-hydrographs/rain_events.csv,(all),,"Greenwood: one row per pluviograph record: date, gauge (0 main, B bottom, O other), run, start/end, duration_min, rain_mm (sum of break points), header_rain_mm, I30_mm_h (maximum 30-minute intensity; blank for records without break points), break_points, rrums_label, rrums_key",
-hydrographs/rain_breakpoints.csv,(all),,"Greenwood: one row per rain break point: rrums_key, gauge, time (end of step), minutes_from_start, step_min, rain_step_mm, intensity_mm_h (mean over the step), cumulative_mm",
+hydrographs/hydrograph_events.csv,(all),,"All three sites: one row per bay and event from the RRUMS point-break file: event_code, bay, treatment (as in the runoff table), treatment_sheet, start/end (recorder clock, local time), runoff_mm (trapezoid total of the break-point rates, = RRUMS header), header_runoff_mm (RRUMS header total), step_sum_mm (plain sum of the stored values, which many event sheets used), peak_rate_mm_h, max_30min_rate_mm_h, clock_check, match_note (records matched to a sheet by date only: partial records, sheet value differs), crop_code, cover_pct, last_operation (PL plant, CH chisel, SW sweep, DI disc, SC scarify, BL blade, HA harvest), days_since_operation, roughness_1to5",clock_check: agree = bays' peak times within 3 h. Card 6 (surface) is in the Greenmount and Greenwood files only
+hydrographs/hydrographs.csv,(all),,"All three sites: one row per hydrograph break point: time (recorder clock), minutes_from_start, step_min, rate_mm_h (runoff rate at that point), runoff_step_mm (runoff since the previous point: trapezoid of the two rates), cumulative_mm; rrums_key links to hydrograph_events.csv. The first row of each hydrograph is the start (0)","Plot rate_mm_h against time as points joined by lines (version 1.2 and earlier: the stored value, plotted as a step)"
+event_sheets/events_by_bay.csv,series,,Treatment the bay's values went to in the runoff table (where the bay had runoff),
+hydrographs/rain_events.csv,(all),,"Greenwood and Wallumbilla: one row per rain record: date, gauge (Greenwood: 0 main, B bottom, O other; Wallumbilla: 0 main site gauge 1983-92, 1, 3 and R = instruments 1990-96), run, start/end, duration_min, rain_mm (sum of break points), header_rain_mm, I30_mm_h (maximum 30-minute intensity; blank for records without break points), break_points, rrums_label, rrums_key",
+hydrographs/rain_breakpoints.csv,(all),,"Greenwood and Wallumbilla: one row per rain break point: rrums_key, gauge, time (end of step), minutes_from_start, step_min, rain_step_mm (rain in the step), intensity_mm_h (mean over the step), cumulative_mm",

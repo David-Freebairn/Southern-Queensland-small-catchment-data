@@ -1,6 +1,8 @@
-"""Readable tables from the RRUMS point-break rainfall file (Greenwood/Acland pluviographs, 1978-92).
+"""Readable tables from an RRUMS point-break rainfall file (Greenwood/Acland pluviographs 1978-92; Wallumbilla 1983-96).
 Writes rain_events.csv (one row per rain record, with I30) and rain_breakpoints.csv (one row per break point).
-Gauge codes: 0 = main pluviograph (the climate file's rain), B = bottom pluviograph, O = other.
+Gauge codes: Greenwood 0 = main pluviograph (the climate file's rain), B = bottom pluviograph, O = other;
+Wallumbilla 0 = main site gauge 1983-92 (the climate file's rain, incl. daily 'additional rainfall' totals), 1, 3, R =
+instruments 1, 3 and R, 1990-96 (labels 'inst 1/3/R'; instrument 1 also 'Viv Taylor' charts).
 Usage: python build_rain_tables.py <rain.DAT> <out_dir>"""
 import sys, pandas as pd, numpy as np
 from rrums_rain import parse, i30
