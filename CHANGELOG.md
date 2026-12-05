@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.3.1 — December 2026
+Released as v1.3.1: the GitHub release "V1.3" (4 Dec 2026, also on Zenodo) was tagged before these changes were merged and contains the version 1.2 files.
+
+Wallumbilla runoff hydrographs and rain records added, and the RRUMS runoff values read correctly as rates at all three sites. Event totals are unchanged.
+
+**Added**
+- `wallumbilla/hydrographs/`: the Wallumbilla (station ROMA) RRUMS point-break files for runoff (190 bay-events, May 1983 – Feb 1995, all matched to sheets R1–R63) and rain (1,446 records from gauge 0 and instruments 1, 3 and R, 1983–96), as readable tables, an Excel workbook that plots any event's hydrographs with the rain, and the rebooking log.
+- `hydrograph_events.csv` (all sites): `step_sum_mm` and `match_note` (records matched by date only: partial records after weir failures, sheet value differs).
+
+**Changed**
+- RRUMS runoff break points are rates, not depths. Each stored value is the rate at the end of its step times the step length; the runoff between points is the trapezoid of the two rates. The trapezoid totals equal the RRUMS header totals (within 0.5 %); the plain sums used in versions 1.1–1.2 are 1–10 % lower. `hydrographs.csv` now gives the rate at each point and trapezoid depths, and `runoff_mm` in `hydrograph_events.csv` is the trapezoid total. Rain break points are depths, as before.
+- Matching hydrographs to sheets accepts either total: 24 more Greenmount bay-events (1982–90) are matched. Peak times are taken at the break points: G16 and Greenwood A44 now count as clocks disagreeing (neither was rebooked).
+- Day splits re-run with the trapezoid depths. Greenmount: up to 0.5 mm moves between days in the 13 rebooked events, 1.5 mm for G67 Mulch (now matched to its hydrograph). Greenwood: under 0.1 mm (A12, A45; `Greenwood_runoff_sediment_2026.sim` updated).
+- Wallumbilla: R11, R12, R19, R29, R49–R50, R51–R52 and R61 split over days from the hydrographs; 29 other events were already on the hydrograph days. R29 moves from 29 to 31 Jan 1987, onto the +2-day convention below.
+- Wallumbilla's climate file is confirmed to carry the 'moved for modelling' shift: rain is labelled 2 days after the day the 9am-to-9am period starts (checked against the pluviographs in every year 1983–95). The runoff file follows the same days. Documented, not changed.
+
+- Site coordinates corrected (D. Freebairn): Greenmount 27°46′43.4″S 151°54′56.5″E; Wallumbilla 26°28′57.9″S 149°06′05.2″E (Greenwood unchanged).
+
+**Found, not changed (for checking)**
+- Many sheets carry the plain sum of the stored values, about 1.2–1.5 % below the hydrograph total: Greenmount G1–G74 (most), Greenwood A1–A47, Wallumbilla R1–R29.
+- Greenmount G42: a single-value placeholder after a pluviograph fault; RRUMS halved the values given in the label (6.04 mm on bay 0) and the sheet carries the halved values (3.02 mm).
+- Wallumbilla R58 bay 2: hydrograph 11.87 mm, sheet 15.11 mm.
+
+**Effect.** With the same model runs, daily runoff NSE is 0.73 on version 1.2 and 0.73 on version 1.3 (3-day 0.78 both); soil movement 0.55 and 0.55; suspended load 0.49 and 0.49.
+
 ## 1.2 — December 2026
 Greenwood runoff hydrographs and pluviograph records added; the hydrograph day-split rule tightened at both sites. Event totals are unchanged.
 

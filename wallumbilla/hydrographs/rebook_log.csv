@@ -1,0 +1,64 @@
+sheets,action,reason
+R1,left as is,hydrograph days conflict with climate rain (1 vs 0 days)
+R10,left as is,hydrograph days conflict with climate rain (1 vs 0 days)
+R11,rebooked,0.7 mm moved
+R12,rebooked,0.2 mm moved
+R13+R14,left as is,R14: clocks disagree
+R15,unchanged (already on hydrograph days),0.0 mm moved
+R16,left as is,R16: fewer than two bays with >= 1 mm to compare clocks
+R17,left as is,R17: fewer than two bays with >= 1 mm to compare clocks
+R18,unchanged (already on hydrograph days),0.0 mm moved
+R19,rebooked,0.9 mm moved; no hydrograph for Tilled
+R2,unchanged (already on hydrograph days),0.0 mm moved
+R20,unchanged (already on hydrograph days),0.0 mm moved
+R21,left as is,R21: clocks disagree
+R22,left as is,R22: fewer than two bays with >= 1 mm to compare clocks
+R23+R24,left as is,R23: fewer than two bays with >= 1 mm to compare clocks
+R25,left as is,R25: fewer than two bays with >= 1 mm to compare clocks
+R26,left as is,R26: fewer than two bays with >= 1 mm to compare clocks
+R27,left as is,R27: fewer than two bays with >= 1 mm to compare clocks
+R28,left as is,R28: fewer than two bays with >= 1 mm to compare clocks
+R29,rebooked,1.9 mm moved
+R3,unchanged (already on hydrograph days),0.0 mm moved
+R30,left as is,R30: fewer than two bays with >= 1 mm to compare clocks
+R31,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Min till
+R32,unchanged (already on hydrograph days),0.0 mm moved
+R33,unchanged (already on hydrograph days),0.0 mm moved
+R34,unchanged (already on hydrograph days),0.0 mm moved
+R35,unchanged (already on hydrograph days),0.0 mm moved
+R36,unchanged (already on hydrograph days),0.0 mm moved
+R37,left as is,R37: fewer than two bays with >= 1 mm to compare clocks
+R38,unchanged (already on hydrograph days),0.0 mm moved
+R39,unchanged (already on hydrograph days),0.0 mm moved
+R4,left as is,R4: clocks disagree
+R40,unchanged (already on hydrograph days),0.0 mm moved
+R41,left as is,R41: fewer than two bays with >= 1 mm to compare clocks
+R42,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Tilled
+R43,unchanged (already on hydrograph days),0.0 mm moved
+R44+R45,left as is,R44: clocks disagree
+R46,unchanged (already on hydrograph days),0.0 mm moved
+R47,left as is,hydrograph days conflict with climate rain (2 vs 0 days)
+R48,unchanged (already on hydrograph days),0.0 mm moved
+R49+R50,rebooked,4.3 mm moved
+R5,left as is,R5: fewer than two bays with >= 1 mm to compare clocks
+R51+R52,rebooked,2.1 mm moved
+R53,unchanged (already on hydrograph days),0.0 mm moved
+R54,unchanged (already on hydrograph days),0.0 mm moved
+R55,unchanged (already on hydrograph days),0.0 mm moved
+R56,unchanged (already on hydrograph days),0.0 mm moved
+R57,unchanged (already on hydrograph days),0.0 mm moved
+R58,unchanged (already on hydrograph days),0.0 mm moved
+R59,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Pasture
+R6,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Tilled
+R60,unchanged (already on hydrograph days),0.0 mm moved
+R61,rebooked,0.2 mm moved
+R62,left as is,hydrograph days conflict with climate rain (1 vs 0 days)
+R63,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Pasture
+R64+R65,left as is,R64: no hydrographs; R65: no hydrographs
+R66,left as is,R66: no hydrographs
+R67,left as is,R67: no hydrographs
+R68,left as is,R68: no hydrographs
+R69,left as is,R69: no hydrographs
+R7,left as is,R7: no hydrographs
+R8,left as is,hydrograph days conflict with climate rain (2 vs 0 days)
+R9,unchanged (already on hydrograph days),0.0 mm moved

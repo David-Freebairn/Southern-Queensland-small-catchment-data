@@ -1,7 +1,7 @@
 {
   "name": "qld-contour-bay-catchment-benchmarks",
   "title": "Queensland contour bay catchment benchmark data: Greenmount, Greenwood and Wallumbilla",
-  "version": "1.2",
+  "version": "1.3.1",
   "created": "2026-12-04T00:00:00Z",
   "description": "Daily climate, runoff, soil movement, suspended sediment, and episodic soil water, surface cover and wheat yield from contour bay catchments under contrasting stubble and tillage management, southern Queensland, 1976-2000.",
   "licenses": [
@@ -1316,6 +1316,10 @@
             "type": "number"
           },
           {
+            "name": "step_sum_mm",
+            "type": "number"
+          },
+          {
             "name": "peak_rate_mm_h",
             "type": "number"
           },
@@ -1330,6 +1334,10 @@
           {
             "name": "clock_check",
             "type": "string"
+          },
+          {
+            "name": "match_note",
+            "type": "number"
           },
           {
             "name": "crop_code",
@@ -1359,9 +1367,6 @@
             "name": "rrums_key",
             "type": "string"
           }
-        ],
-        "missingValues": [
-          ""
         ]
       }
     },
@@ -1371,7 +1376,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "Greenmount runoff hydrographs (RRUMS point-break): one row per break point",
+      "description": "Greenmount runoff hydrographs (RRUMS point-break): one row per break point (rate at the point, trapezoid depth since the previous point)",
       "schema": {
         "fields": [
           {
@@ -1414,9 +1419,6 @@
             "name": "cumulative_mm",
             "type": "number"
           }
-        ],
-        "missingValues": [
-          ""
         ]
       }
     },
@@ -1470,6 +1472,10 @@
             "type": "number"
           },
           {
+            "name": "step_sum_mm",
+            "type": "number"
+          },
+          {
             "name": "peak_rate_mm_h",
             "type": "number"
           },
@@ -1484,6 +1490,10 @@
           {
             "name": "clock_check",
             "type": "string"
+          },
+          {
+            "name": "match_note",
+            "type": "number"
           },
           {
             "name": "crop_code",
@@ -1513,9 +1523,6 @@
             "name": "rrums_key",
             "type": "string"
           }
-        ],
-        "missingValues": [
-          ""
         ]
       }
     },
@@ -1525,7 +1532,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "description": "Greenwood runoff hydrographs (RRUMS point-break): one row per break point",
+      "description": "Greenwood runoff hydrographs (RRUMS point-break): one row per break point (rate at the point, trapezoid depth since the previous point)",
       "schema": {
         "fields": [
           {
@@ -1568,9 +1575,6 @@
             "name": "cumulative_mm",
             "type": "number"
           }
-        ],
-        "missingValues": [
-          ""
         ]
       }
     },
@@ -1631,9 +1635,6 @@
             "name": "rrums_key",
             "type": "string"
           }
-        ],
-        "missingValues": [
-          ""
         ]
       }
     },
@@ -1678,9 +1679,266 @@
             "name": "cumulative_mm",
             "type": "number"
           }
-        ],
-        "missingValues": [
-          ""
+        ]
+      }
+    },
+    {
+      "name": "wallumbilla-hydrograph-events",
+      "path": "wallumbilla/hydrographs/hydrograph_events.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Wallumbilla runoff hydrographs (RRUMS point-break): one row per bay and event",
+      "schema": {
+        "fields": [
+          {
+            "name": "event_code",
+            "type": "string"
+          },
+          {
+            "name": "date",
+            "type": "date"
+          },
+          {
+            "name": "bay",
+            "type": "string"
+          },
+          {
+            "name": "treatment",
+            "type": "string"
+          },
+          {
+            "name": "treatment_sheet",
+            "type": "string"
+          },
+          {
+            "name": "start",
+            "type": "string"
+          },
+          {
+            "name": "end",
+            "type": "string"
+          },
+          {
+            "name": "duration_min",
+            "type": "integer"
+          },
+          {
+            "name": "runoff_mm",
+            "type": "number"
+          },
+          {
+            "name": "header_runoff_mm",
+            "type": "number"
+          },
+          {
+            "name": "step_sum_mm",
+            "type": "number"
+          },
+          {
+            "name": "peak_rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "max_30min_rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "n_points",
+            "type": "integer"
+          },
+          {
+            "name": "clock_check",
+            "type": "string"
+          },
+          {
+            "name": "match_note",
+            "type": "string"
+          },
+          {
+            "name": "crop_code",
+            "type": "number"
+          },
+          {
+            "name": "cover_pct",
+            "type": "number"
+          },
+          {
+            "name": "last_operation",
+            "type": "number"
+          },
+          {
+            "name": "days_since_operation",
+            "type": "number"
+          },
+          {
+            "name": "roughness_1to5",
+            "type": "number"
+          },
+          {
+            "name": "rrums_label",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "wallumbilla-hydrographs",
+      "path": "wallumbilla/hydrographs/hydrographs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Wallumbilla runoff hydrographs (RRUMS point-break): one row per break point (rate at the point, trapezoid depth since the previous point)",
+      "schema": {
+        "fields": [
+          {
+            "name": "event_code",
+            "type": "string"
+          },
+          {
+            "name": "bay",
+            "type": "string"
+          },
+          {
+            "name": "treatment",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          },
+          {
+            "name": "time",
+            "type": "string"
+          },
+          {
+            "name": "minutes_from_start",
+            "type": "integer"
+          },
+          {
+            "name": "step_min",
+            "type": "integer"
+          },
+          {
+            "name": "runoff_step_mm",
+            "type": "number"
+          },
+          {
+            "name": "rate_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "cumulative_mm",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "wallumbilla-rain-events",
+      "path": "wallumbilla/hydrographs/rain_events.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Wallumbilla pluviograph rain (RRUMS point-break): one row per record, with I30",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date"
+          },
+          {
+            "name": "gauge",
+            "type": "string"
+          },
+          {
+            "name": "run",
+            "type": "string"
+          },
+          {
+            "name": "start",
+            "type": "string"
+          },
+          {
+            "name": "end",
+            "type": "string"
+          },
+          {
+            "name": "duration_min",
+            "type": "integer"
+          },
+          {
+            "name": "rain_mm",
+            "type": "number"
+          },
+          {
+            "name": "header_rain_mm",
+            "type": "number"
+          },
+          {
+            "name": "I30_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "break_points",
+            "type": "boolean"
+          },
+          {
+            "name": "rrums_label",
+            "type": "string"
+          },
+          {
+            "name": "rrums_key",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "wallumbilla-rain-breakpoints",
+      "path": "wallumbilla/hydrographs/rain_breakpoints.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Wallumbilla pluviograph rain (RRUMS point-break): one row per break point",
+      "schema": {
+        "fields": [
+          {
+            "name": "rrums_key",
+            "type": "string"
+          },
+          {
+            "name": "gauge",
+            "type": "string"
+          },
+          {
+            "name": "time",
+            "type": "string"
+          },
+          {
+            "name": "minutes_from_start",
+            "type": "integer"
+          },
+          {
+            "name": "step_min",
+            "type": "integer"
+          },
+          {
+            "name": "rain_step_mm",
+            "type": "number"
+          },
+          {
+            "name": "intensity_mm_h",
+            "type": "number"
+          },
+          {
+            "name": "cumulative_mm",
+            "type": "number"
+          }
         ]
       }
     }
@@ -1688,8 +1946,8 @@
   "spatial": [
     {
       "site": "Greenmount",
-      "latitude": -27.7667,
-      "longitude": 151.9167
+      "latitude": -27.7787,
+      "longitude": 151.9157
     },
     {
       "site": "Greenwood",
@@ -1698,8 +1956,8 @@
     },
     {
       "site": "Wallumbilla",
-      "latitude": -26.4667,
-      "longitude": 149.1
+      "latitude": -26.4828,
+      "longitude": 149.1014
     }
   ]
 }

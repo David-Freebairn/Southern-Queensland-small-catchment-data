@@ -6,18 +6,18 @@ G12,left as is,G12: fewer than two bays with >= 1 mm to compare clocks
 G13,left as is,G13: fewer than two bays with >= 1 mm to compare clocks
 G14,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Zero till
 G15,left as is,G15: fewer than two bays with >= 1 mm to compare clocks
-G16,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Zero till
+G16,left as is,G16: clocks disagree
 G17,left as is,G17: fewer than two bays with >= 1 mm to compare clocks
 G18,left as is,G18: no hydrographs
 G19,left as is,G19: fewer than two bays with >= 1 mm to compare clocks
 G2,left as is,G2: clocks disagree
 G20,left as is,G20: fewer than two bays with >= 1 mm to compare clocks
 G21,unchanged (already on hydrograph days),0.0 mm moved
-G22,rebooked,0.9 mm moved
-G23,rebooked,57.1 mm moved
+G22,rebooked,1.1 mm moved
+G23,rebooked,57.2 mm moved
 G24,unchanged (already on hydrograph days),0.0 mm moved
 G25,left as is,G25: clocks disagree
-G26,rebooked,0.4 mm moved
+G26,rebooked,0.5 mm moved
 G27,unchanged (already on hydrograph days),0.0 mm moved
 G28,left as is,G28: fewer than two bays with >= 1 mm to compare clocks
 G29,left as is,G29: fewer than two bays with >= 1 mm to compare clocks
@@ -26,19 +26,19 @@ G30+G31,left as is,G30: fewer than two bays with >= 1 mm to compare clocks
 G32,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Incorporated, Mulch"
 G33,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Mulch
 G34,left as is,G34: fewer than two bays with >= 1 mm to compare clocks
-G35,rebooked,"1.4 mm moved; no hydrograph for Incorporated, Summer crop"
+G35,rebooked,"1.5 mm moved; no hydrograph for Incorporated, Summer crop"
 G36,left as is,G36: no hydrographs
 G37,left as is,G37: no hydrographs
 G38,left as is,G38: fewer than two bays with >= 1 mm to compare clocks
 G39+G40,left as is,G40: no hydrographs
 G41,unchanged (already on hydrograph days),0.0 mm moved
-G42,left as is,G42: no hydrographs
-G43,rebooked,1.5 mm moved
+G42,unchanged (already on hydrograph days),0.0 mm moved
+G43,rebooked,1.7 mm moved
 G45,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Mulch, Summer crop, Zero till"
 G46,left as is,G46: fewer than two bays with >= 1 mm to compare clocks
 G47A,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Summer crop
-G47B+G48,rebooked,42.4 mm moved
-G49,rebooked,"1.3 mm moved; no hydrograph for Burnt, Incorporated, Summer crop"
+G47B+G48,rebooked,42.3 mm moved
+G49,rebooked,"1.5 mm moved; no hydrograph for Burnt, Incorporated, Summer crop"
 G5,unchanged (already on hydrograph days),0.0 mm moved
 G50,left as is,hydrograph days conflict with climate rain (5 vs 0 days)
 G52,left as is,G52: fewer than two bays with >= 1 mm to compare clocks
@@ -54,26 +54,26 @@ G60,unchanged (already on hydrograph days),0.0 mm moved
 G61,unchanged (already on hydrograph days),0.0 mm moved
 G62,left as is,G62: fewer than two bays with >= 1 mm to compare clocks
 G63,left as is,G63: fewer than two bays with >= 1 mm to compare clocks
-G64,left as is,G64: fewer than two bays with >= 1 mm to compare clocks
+G64,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Pasture
 G65,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Incorporated, Mulch, Pasture"
 G66,left as is,G66: fewer than two bays with >= 1 mm to compare clocks
-G67,rebooked,"2.7 mm moved; no hydrograph for Mulch, Pasture"
-G68,left as is,G68: no hydrographs
+G67,rebooked,4.9 mm moved; no hydrograph for Pasture
+G68,left as is,G68: clocks disagree
 G69,left as is,G69: clocks disagree
 G7,unchanged (already on hydrograph days),0.0 mm moved; no hydrograph for Burnt
-G70,rebooked,0.8 mm moved
-G71,rebooked,13.5 mm moved
-G72+G73,left as is,G72: fewer than two bays with >= 1 mm to compare clocks; G73: fewer than two bays with >= 1 mm to compare clocks
-G74,rebooked,0.9 mm moved
+G70,rebooked,1.3 mm moved
+G71,rebooked,13.9 mm moved
+G72+G73,left as is,G73: fewer than two bays with >= 1 mm to compare clocks
+G74,rebooked,1.0 mm moved
 G75,left as is,G75: fewer than two bays with >= 1 mm to compare clocks
-G76,left as is,G76: fewer than two bays with >= 1 mm to compare clocks
+G76,left as is,hydrograph days conflict with climate rain (3 vs 0 days)
 G77,left as is,G77: fewer than two bays with >= 1 mm to compare clocks
 G78,left as is,G78: fewer than two bays with >= 1 mm to compare clocks
 G79,left as is,G79: clocks disagree
 G8,left as is,G8: clocks disagree
 G80,left as is,G80: clocks disagree
-G81,rebooked,0.4 mm moved; no hydrograph for Zero till
+G81,rebooked,0.5 mm moved
 G82,left as is,hydrograph days conflict with climate rain (1 vs 0 days)
-G83,rebooked,0.3 mm moved
+G83,rebooked,0.4 mm moved
 G84,left as is,G84: fewer than two bays with >= 1 mm to compare clocks
 G9,left as is,G9: fewer than two bays with >= 1 mm to compare clocks

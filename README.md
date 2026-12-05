@@ -4,9 +4,9 @@ These are long-term records from small contour bay catchments on cracking clay s
 
 | Site | Lat, Long (decimal °) | Years | Soil | Catchments | Slope | Treatments | Rain (mm/yr) |
 |---|---|---|---|---|---|---|---|
-| Greenmount | −27.7667, 151.9167 | 1976–1993 | Black earth (Irving clay), basalt | 5 × 0.7–1.4 ha | 6–7 % | Stubble burnt, incorporated, mulch, zero till; pasture | ~730 |
+| Greenmount | −27.7787, 151.9157 | 1976–1993 | Black earth (Irving clay), basalt | 5 × 0.7–1.4 ha | 6–7 % | Stubble burnt, incorporated, mulch, zero till; pasture | ~730 |
 | Greenwood (Acland) | −27.3150, 151.7353 | 1978–1984 | Grey clay (Moola clay) | 5 × 0.7–1.0 ha | 4–5 % | Stubble burnt, incorporated, mulch, zero till; summer crop | ~680 |
-| Wallumbilla | −26.4667, 149.1000 | 1982–2000 | Brown clay (brown sodosol) | 4 × 2.4–5.9 ha | 1–3 % | Tilled, minimum till; pasture | ~580 |
+| Wallumbilla | −26.4828, 149.1014 | 1982–2000 | Brown clay (brown sodosol) | 4 × 2.4–5.9 ha | 1–3 % | Tilled, minimum till; pasture | ~580 |
 
 ## Layout
 ```
@@ -24,7 +24,7 @@ LICENCE.md              CC BY 4.0 and attribution
   soil_water.csv
   crops.csv
   soil_layers.csv
-  hydrographs/          Greenmount and Greenwood: runoff hydrographs from the recorder charts (RRUMS point-break); Greenwood also pluviograph rain
+  hydrographs/          runoff hydrographs from the recorder charts (RRUMS point-break), all three sites; Greenwood and Wallumbilla also pluviograph rain
   event_sheets/         event summary sheets (the authority for runoff and sediment from v1.1) and the event x bay table
   model_files/          original PERFECT / HowLeaky / Watbal2026 input files
   docs/                 full site background document (Word)
@@ -61,4 +61,4 @@ CHANGELOG.md            changes between versions
 ## Version
 **Cite:** Freebairn, D.M. and Wockner, G.H. (2026). Queensland contour bay catchment benchmark data: Greenmount, Greenwood and Wallumbilla. Zenodo. All versions (resolves to the latest): [doi:10.5281/zenodo.24772738](https://doi.org/10.5281/zenodo.24772738). Version 1.1: [doi:10.5281/zenodo.24772739](https://doi.org/10.5281/zenodo.24772739).
 
-Version 1.2, December 2026. Compiled by David Freebairn. Version 1.1 rebuilt runoff and sediment from the event summary sheets and refitted the reference calibration; version 1.2 adds the Greenwood hydrographs and pluviograph records. See `CHANGELOG.md`. Version 1.0 was released in October 2026.
+Version 1.3.1, December 2026. Compiled by David Freebairn. Version 1.1 rebuilt runoff and sediment from the event summary sheets and refitted the reference calibration; version 1.2 added the Greenwood hydrographs and pluviograph records; version 1.3.1 adds the Wallumbilla hydrographs and rain records and reads the RRUMS runoff values as rates at all sites. See `CHANGELOG.md`. Version 1.0 was released in October 2026.

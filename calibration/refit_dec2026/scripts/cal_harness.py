@@ -169,8 +169,8 @@ def observations(mode):
             e = e[(e.index >= "1983-01-01") & (e.index <= WB_END_NEW)]
             # monitored only between consecutive event sheets that both include a bay of this series
             # (series membership changes with the bay treatments; absent = not monitored, not zero runoff)
-            ev_days = sorted(set(wb[(wb.source == "event sheet")].date))
-            have = set(wb[(wb.source == "event sheet") & (wb.treatment == t)].date)
+            ev_days = sorted(set(wb[(wb.source.fillna("").str.startswith("event sheet"))].date))
+            have = set(wb[(wb.source.fillna("").str.startswith("event sheet")) & (wb.treatment == t)].date)
             mon = pd.Series(False, index=e.index)
             for d0, d1 in zip(ev_days[:-1], ev_days[1:]):
                 if d0 in have and d1 in have:

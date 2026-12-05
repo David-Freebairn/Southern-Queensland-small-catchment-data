@@ -1523,9 +1523,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1983-05-23,Min till,2,0,0,0,1,,,
 1983-05-23,Pasture,2,0,0,0,0,,,
 1983-05-23,Tilled,2,0,0,0,1,,,
-1983-05-24,Min till,33.2,19.04,3.554,2.01,1,R2,2,event sheet
+1983-05-24,Min till,33.2,19.04,3.554,2.01,1,R2,2,event sheet; days from hydrograph
 1983-05-24,Pasture,33.2,0,0,0,0,,,
-1983-05-24,Tilled,33.2,20.15,6.036,1.41,1,R2,1,event sheet
+1983-05-24,Tilled,33.2,20.15,6.036,1.41,1,R2,1,event sheet; days from hydrograph
 1983-05-25,Min till,0,0,0,0,1,,,
 1983-05-25,Pasture,0,0,0,0,0,,,
 1983-05-25,Tilled,0,0,0,0,1,,,
@@ -1538,9 +1538,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1983-05-28,Min till,0,0,0,0,1,,,
 1983-05-28,Pasture,0,0,0,0,0,,,
 1983-05-28,Tilled,0,0,0,0,1,,,
-1983-05-29,Min till,40,27.76,5.186,1.68,1,R3,2,event sheet
+1983-05-29,Min till,40,27.76,5.186,1.68,1,R3,2,event sheet; days from hydrograph
 1983-05-29,Pasture,40,0,0,0,0,,,
-1983-05-29,Tilled,40,35.37,10.59,2.27,1,R3,1,event sheet
+1983-05-29,Tilled,40,35.37,10.59,2.27,1,R3,1,event sheet; days from hydrograph
 1983-05-30,Min till,0,0,0,0,1,,,
 1983-05-30,Pasture,0,0,0,0,0,,,
 1983-05-30,Tilled,0,0,0,0,1,,,
@@ -2090,7 +2090,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1983-11-28,Min till,19.5,0,0,0,1,,,
 1983-11-28,Pasture,19.5,0,0,0,0,,,
 1983-11-28,Tilled,19.5,0,0,0,1,,,
-1983-11-29,Min till,31,14.5,0.22,0.22,1,R6,2,event sheet
+1983-11-29,Min till,31,14.5,0.22,0.22,1,R6,2,event sheet; days from hydrograph
 1983-11-29,Pasture,31,0,0,0,0,,,
 1983-11-29,Tilled,31,14.5,,,1,R6,1,event sheet
 1983-11-30,Min till,4,0,0,0,1,,,
@@ -2279,9 +2279,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1984-01-30,Min till,18.5,0,0,0,1,,,
 1984-01-30,Pasture,18.5,0,0,0,0,,,
 1984-01-30,Tilled,18.5,0,0,0,1,,,
-1984-01-31,Min till,45,27.96,2,1.215,1,R9,2,event sheet
+1984-01-31,Min till,45,27.96,2,1.215,1,R9,2,event sheet; days from hydrograph
 1984-01-31,Pasture,45,0,0,0,0,,,
-1984-01-31,Tilled,45,32.61,6.5,1.5,1,R9,1,event sheet
+1984-01-31,Tilled,45,32.61,6.5,1.5,1,R9,1,event sheet; days from hydrograph
 1984-02-01,Min till,0,0,0,0,1,,,
 1984-02-01,Pasture,0,0,0,0,0,,,
 1984-02-01,Tilled,0,0,0,0,1,,,
@@ -2804,21 +2804,21 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1984-07-23,Min till,0,0,0,0,1,,,
 1984-07-23,Pasture,0,0,0,0,0,,,
 1984-07-23,Tilled,0,0,0,0,1,,,
-1984-07-24,Min till,12.5,1.875,0.02975,,1,R11,2,event sheet
+1984-07-24,Min till,12.5,1.197,0.01899,,1,R11,2,event sheet; days from hydrograph
 1984-07-24,Pasture,12.5,0,0,0,0,,,
-1984-07-24,Tilled,12.5,1.78,0.0463,,1,R11,1,event sheet
-1984-07-25,Min till,11.5,8.225,0.1649,,1,R12,2,event sheet
+1984-07-24,Tilled,12.5,1.78,0.0463,,1,R11,1,event sheet; days from hydrograph
+1984-07-25,Min till,11.5,8.724,0.1721,,1,R11+R12,2,event sheet; days from hydrograph
 1984-07-25,Pasture,11.5,0,0,0,0,,,
-1984-07-25,Tilled,11.5,4.68,0.1218,,1,R12,1,event sheet
-1984-07-26,Min till,30.1,18.67,0.3597,,1,R13,2,event sheet
+1984-07-25,Tilled,11.5,4.68,0.1218,,1,R12,1,event sheet; days from hydrograph
+1984-07-26,Min till,30.1,18.85,0.3633,,1,R12+R13,2,event sheet
 1984-07-26,Pasture,30.1,0,0,0,0,,,
 1984-07-26,Tilled,30.1,14.52,0.3779,,1,R13,1,event sheet
 1984-07-27,Min till,11.4,12.51,0.2487,,1,R13+R14,2,event sheet
 1984-07-27,Pasture,11.4,0,0,0,0,,,
 1984-07-27,Tilled,11.4,8.469,0.2204,,1,R13+R14,1,event sheet
-1984-07-28,Min till,39.8,30.67,1.248,1.248,1,R15,2,event sheet
+1984-07-28,Min till,39.8,30.67,1.248,1.248,1,R15,2,event sheet; days from hydrograph
 1984-07-28,Pasture,39.8,0,0,0,0,,,
-1984-07-28,Tilled,39.8,32.37,1.49,1.49,1,R15,1,event sheet
+1984-07-28,Tilled,39.8,32.37,1.49,1.49,1,R15,1,event sheet; days from hydrograph
 1984-07-29,Min till,0,0,0,0,1,,,
 1984-07-29,Pasture,0,0,0,0,0,,,
 1984-07-29,Tilled,0,0,0,0,1,,,
@@ -3251,9 +3251,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1984-12-19,Min till,0,0,0,0,1,,,
 1984-12-19,Pasture,0,0,0,0,0,,,
 1984-12-19,Tilled,0,0,0,0,1,,,
-1984-12-20,Min till,45,9.45,0.16,0.16,1,R18,2,event sheet
+1984-12-20,Min till,45,9.45,0.16,0.16,1,R18,2,event sheet; days from hydrograph
 1984-12-20,Pasture,45,0,0,0,0,,,
-1984-12-20,Tilled,45,6,0.3,0.1722,1,R18,1,event sheet
+1984-12-20,Tilled,45,6,0.3,0.1722,1,R18,1,event sheet; days from hydrograph
 1984-12-21,Min till,3,0,0,0,1,,,
 1984-12-21,Pasture,3,0,0,0,0,,,
 1984-12-21,Tilled,3,0,0,0,1,,,
@@ -3278,15 +3278,15 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1984-12-28,Min till,0,0,0,0,1,,,
 1984-12-28,Pasture,0,0,0,0,0,,,
 1984-12-28,Tilled,0,0,0,0,1,,,
-1984-12-29,Min till,26,3.45,0.06,0.06,1,R19,2,event sheet
+1984-12-29,Min till,26,2.51,0.04366,0.04366,1,R19,2,event sheet; days from hydrograph
 1984-12-29,Pasture,26,0,0,0,0,,,
 1984-12-29,Tilled,26,,0.165,0.165,1,R19,1,event sheet
-1984-12-30,Min till,0,0,0,0,1,,,
+1984-12-30,Min till,0,0.9397,0.01634,0.01634,1,R19,2,event sheet; days from hydrograph
 1984-12-30,Pasture,0,0,0,0,0,,,
 1984-12-30,Tilled,0,0,0,0,1,,,
-1984-12-31,Min till,18,10.54,,,1,R20,2,event sheet
+1984-12-31,Min till,18,10.54,,,1,R20,2,event sheet; days from hydrograph
 1984-12-31,Pasture,18,0,0,0,0,,,
-1984-12-31,Tilled,18,10,0.16,,1,R20,1,event sheet
+1984-12-31,Tilled,18,10,0.16,,1,R20,1,event sheet; days from hydrograph
 1985-01-01,Min till,0,0,0,0,1,,,
 1985-01-01,Pasture,0,0,0,0,0,,,
 1985-01-01,Tilled,0,0,0,0,1,,,
@@ -5561,15 +5561,15 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1987-01-28,Min till,0,0,0,0,1,,,
 1987-01-28,Pasture,0,0,0,0,0,,,
 1987-01-28,Tilled,0,0,0,0,1,,,
-1987-01-29,Min till,8.8,0.83,0.1,,1,R29,2,event sheet
+1987-01-29,Min till,8.8,0,0,0,1,,,
 1987-01-29,Pasture,8.8,0,0,0,0,,,
-1987-01-29,Tilled,8.8,1.04,0.1,,1,R29,1,event sheet
+1987-01-29,Tilled,8.8,0,0,0,1,,,
 1987-01-30,Min till,0,0,0,0,1,,,
 1987-01-30,Pasture,0,0,0,0,0,,,
 1987-01-30,Tilled,0,0,0,0,0,,,
-1987-01-31,Min till,32,0,0,0,1,,,
+1987-01-31,Min till,32,0.83,0.1,0,1,R29,2,event sheet; days from hydrograph
 1987-01-31,Pasture,32,0,0,0,0,,,
-1987-01-31,Tilled,32,0,0,0,0,,,
+1987-01-31,Tilled,32,1.04,0.1,0,0,R29,1,event sheet; days from hydrograph
 1987-02-01,Min till,0,0,0,0,1,,,
 1987-02-01,Pasture,0,0,0,0,0,,,
 1987-02-01,Tilled,0,0,0,0,0,,,
@@ -6584,9 +6584,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1988-01-04,Min till,0,0,0,0,1,,,
 1988-01-04,Pasture,0,0,0,0,0,,,
 1988-01-04,Tilled,0,0,0,0,0,,,
-1988-01-05,Min till,37.7,2.6,1.71,0.52,1,R32,2,event sheet
+1988-01-05,Min till,37.7,2.6,1.71,0.52,1,R32,2,event sheet; days from hydrograph
 1988-01-05,Pasture,37.7,0,0,0,0,,,
-1988-01-05,Tilled,37.7,2.795,1.805,0.2153,1,R32,2,event sheet
+1988-01-05,Tilled,37.7,2.795,1.805,0.2153,1,R32,2,event sheet; days from hydrograph
 1988-01-06,Min till,4.5,0,0,0,1,,,
 1988-01-06,Pasture,4.5,0,0,0,0,,,
 1988-01-06,Tilled,4.5,0,0,0,1,,,
@@ -6638,15 +6638,15 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1988-01-22,Min till,0,0,0,0,1,,,
 1988-01-22,Pasture,0,0,0,0,0,,,
 1988-01-22,Tilled,0,0,0,0,1,,,
-1988-01-23,Min till,35.4,15.47,2.645,2.645,1,R33,2,event sheet
+1988-01-23,Min till,35.4,15.47,2.645,2.645,1,R33,2,event sheet; days from hydrograph
 1988-01-23,Pasture,35.4,0,0,0,0,,,
-1988-01-23,Tilled,35.4,19.26,3.585,3.585,1,R33,2,event sheet
+1988-01-23,Tilled,35.4,19.26,3.585,3.585,1,R33,2,event sheet; days from hydrograph
 1988-01-24,Min till,0,0,0,0,1,,,
 1988-01-24,Pasture,0,0,0,0,0,,,
 1988-01-24,Tilled,0,0,0,0,1,,,
-1988-01-25,Min till,24.9,8.725,0.915,0.9,1,R34,2,event sheet
+1988-01-25,Min till,24.9,8.725,0.915,0.9,1,R34,2,event sheet; days from hydrograph
 1988-01-25,Pasture,24.9,0,0,0,0,,,
-1988-01-25,Tilled,24.9,9.82,1.065,0.9815,1,R34,2,event sheet
+1988-01-25,Tilled,24.9,9.82,1.065,0.9815,1,R34,2,event sheet; days from hydrograph
 1988-01-26,Min till,0.5,0,0,0,1,,,
 1988-01-26,Pasture,0.5,0,0,0,0,,,
 1988-01-26,Tilled,0.5,0,0,0,1,,,
@@ -6689,9 +6689,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1988-02-08,Min till,10.5,0,0,0,1,,,
 1988-02-08,Pasture,10.5,0,0,0,0,,,
 1988-02-08,Tilled,10.5,0,0,0,1,,,
-1988-02-09,Min till,7.3,4.585,0.504,0.479,1,R35,2,event sheet
+1988-02-09,Min till,7.3,4.585,0.504,0.479,1,R35,2,event sheet; days from hydrograph
 1988-02-09,Pasture,7.3,0,0,0,0,,,
-1988-02-09,Tilled,7.3,4.475,0.5,0.427,1,R35,2,event sheet
+1988-02-09,Tilled,7.3,4.475,0.5,0.427,1,R35,2,event sheet; days from hydrograph
 1988-02-10,Min till,0,0,0,0,1,,,
 1988-02-10,Pasture,0,0,0,0,0,,,
 1988-02-10,Tilled,0,0,0,0,1,,,
@@ -6707,9 +6707,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1988-02-14,Min till,0,0,0,0,1,,,
 1988-02-14,Pasture,0,0,0,0,0,,,
 1988-02-14,Tilled,0,0,0,0,1,,,
-1988-02-15,Min till,49.9,27.02,2.914,2.914,1,R36,2,event sheet
+1988-02-15,Min till,49.9,27.02,2.914,2.914,1,R36,2,event sheet; days from hydrograph
 1988-02-15,Pasture,49.9,0,0,0,0,,,
-1988-02-15,Tilled,49.9,27.52,3.99,3.99,1,R36,2,event sheet
+1988-02-15,Tilled,49.9,27.52,3.99,3.99,1,R36,2,event sheet; days from hydrograph
 1988-02-16,Min till,0,0,0,0,1,,,
 1988-02-16,Pasture,0,0,0,0,0,,,
 1988-02-16,Tilled,0,0,0,0,1,,,
@@ -6764,9 +6764,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1988-03-04,Min till,2,0,0,0,1,,,
 1988-03-04,Pasture,2,0,0,0,0,,,
 1988-03-04,Tilled,2,0,0,0,1,,,
-1988-03-05,Min till,20.9,1.385,0.1,,1,R38,2,event sheet
+1988-03-05,Min till,20.9,1.385,0.1,,1,R38,2,event sheet; days from hydrograph
 1988-03-05,Pasture,20.9,0,0,0,0,,,
-1988-03-05,Tilled,20.9,0.98,0.1,,1,R38,2,event sheet
+1988-03-05,Tilled,20.9,0.98,0.1,,1,R38,2,event sheet; days from hydrograph
 1988-03-06,Min till,0,0,0,0,1,,,
 1988-03-06,Pasture,0,0,0,0,0,,,
 1988-03-06,Tilled,0,0,0,0,1,,,
@@ -6866,12 +6866,12 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1988-04-07,Min till,12.4,0,0,0,1,,,
 1988-04-07,Pasture,12.4,0,0,0,0,,,
 1988-04-07,Tilled,12.4,0,0,0,1,,,
-1988-04-08,Min till,26.8,10.55,1.185,1.185,1,R39,2,event sheet
+1988-04-08,Min till,26.8,10.55,1.185,1.185,1,R39,2,event sheet; days from hydrograph
 1988-04-08,Pasture,26.8,0,0,0,0,,,
-1988-04-08,Tilled,26.8,10.93,1.442,1.39,1,R39,2,event sheet
-1988-04-09,Min till,10.1,8.33,1.725,0.9115,1,R40,2,event sheet
+1988-04-08,Tilled,26.8,10.93,1.442,1.39,1,R39,2,event sheet; days from hydrograph
+1988-04-09,Min till,10.1,8.33,1.725,0.9115,1,R40,2,event sheet; days from hydrograph
 1988-04-09,Pasture,10.1,0,0,0,0,,,
-1988-04-09,Tilled,10.1,8.59,2,1.155,1,R40,2,event sheet
+1988-04-09,Tilled,10.1,8.59,2,1.155,1,R40,2,event sheet; days from hydrograph
 1988-04-10,Min till,0,0,0,0,1,,,
 1988-04-10,Pasture,0,0,0,0,0,,,
 1988-04-10,Tilled,0,0,0,0,1,,,
@@ -7940,7 +7940,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1989-03-31,Min till,0,0,0,0,1,,,
 1989-03-31,Pasture,0,0,0,0,0,,,
 1989-03-31,Tilled,0,0,0,0,1,,,
-1989-04-01,Min till,44.3,4.39,0.3,0.17,1,R42,2,event sheet
+1989-04-01,Min till,44.3,4.39,0.3,0.17,1,R42,2,event sheet; days from hydrograph
 1989-04-01,Pasture,44.3,0,0,0,0,,,
 1989-04-01,Tilled,44.3,,,,1,R42,2,event sheet
 1989-04-02,Min till,1.5,0,0,0,1,,,
@@ -8003,9 +8003,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1989-04-21,Min till,0,0,0,0,1,,,
 1989-04-21,Pasture,0,0,0,0,0,,,
 1989-04-21,Tilled,0,0,0,0,1,,,
-1989-04-22,Min till,31.4,3.775,,,1,R43,2,event sheet
+1989-04-22,Min till,31.4,3.775,,,1,R43,2,event sheet; days from hydrograph
 1989-04-22,Pasture,31.4,0,0,0,0,,,
-1989-04-22,Tilled,31.4,0.07,,,1,R43,2,event sheet
+1989-04-22,Tilled,31.4,0.07,,,1,R43,2,event sheet; days from hydrograph
 1989-04-23,Min till,0.5,0,0,0,1,,,
 1989-04-23,Pasture,0.5,0,0,0,0,,,
 1989-04-23,Tilled,0.5,0,0,0,1,,,
@@ -8142,8 +8142,8 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1989-06-06,Pasture,29.1,0,0,0,0,,,
 1989-06-06,Tilled,29.1,0,0,0,1,,,
 1989-06-07,Min till,15.3,0,0,0,0,,,
-1989-06-07,Pasture,15.3,2.37,,,1,R46,1,event sheet
-1989-06-07,Tilled,15.3,4.225,0.1,,1,R46,3,event sheet
+1989-06-07,Pasture,15.3,2.37,,,1,R46,1,event sheet; days from hydrograph
+1989-06-07,Tilled,15.3,4.225,0.1,,1,R46,3,event sheet; days from hydrograph
 1989-06-08,Min till,0,0,0,0,0,,,
 1989-06-08,Pasture,0,0,0,0,1,,,
 1989-06-08,Tilled,0,0,0,0,1,,,
@@ -8598,14 +8598,14 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1989-11-05,Pasture,0,0,0,0,1,,,
 1989-11-05,Tilled,0,0,0,0,1,,,
 1989-11-06,Min till,47.2,0,0,0,0,,,
-1989-11-06,Pasture,47.2,16.5,0.35,0.35,1,R48,1,event sheet
-1989-11-06,Tilled,47.2,17.8,0.34,0.46,1,R48,3,event sheet
+1989-11-06,Pasture,47.2,16.5,0.35,0.35,1,R48,1,event sheet; days from hydrograph
+1989-11-06,Tilled,47.2,17.8,0.34,0.46,1,R48,3,event sheet; days from hydrograph
 1989-11-07,Min till,42.5,0,0,0,0,,,
-1989-11-07,Pasture,42.5,25.41,0.5367,0.5367,1,R49,1,event sheet
-1989-11-07,Tilled,42.5,27.63,0.5151,0.7264,1,R49,3,event sheet
+1989-11-07,Pasture,42.5,27.46,0.58,0.58,1,R49,1,event sheet; days from hydrograph
+1989-11-07,Tilled,42.5,29.86,0.5567,0.785,1,R49,3,event sheet; days from hydrograph
 1989-11-08,Min till,7.1,0,0,0,0,,,
-1989-11-08,Pasture,7.1,4.281,0.09331,0.09331,1,R49+R50,1,event sheet
-1989-11-08,Tilled,7.1,4.64,0.1016,0.1186,1,R49+R50,3,event sheet
+1989-11-08,Pasture,7.1,2.23,0.05,0.05,1,R50,1,event sheet; days from hydrograph
+1989-11-08,Tilled,7.1,2.41,0.06,0.06,1,R50,3,event sheet; days from hydrograph
 1989-11-09,Min till,0,0,0,0,0,,,
 1989-11-09,Pasture,0,0,0,0,1,,,
 1989-11-09,Tilled,0,0,0,0,1,,,
@@ -9093,14 +9093,14 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1990-04-19,Pasture,2,0,0,0,1,,,
 1990-04-19,Tilled,2,0,0,0,1,,,
 1990-04-20,Min till,35.1,0,0,0,0,,,
-1990-04-20,Pasture,35.1,2.746,0.1167,0.1167,1,R51,1,event sheet
-1990-04-20,Tilled,35.1,3.996,0.07627,0.07627,1,R51,3,event sheet
+1990-04-20,Pasture,35.1,3.434,0.146,0.146,1,R51,1,event sheet; days from hydrograph
+1990-04-20,Tilled,35.1,5.44,0.1038,0.1038,1,R51,3,event sheet; days from hydrograph
 1990-04-21,Min till,12.7,0,0,0,0,,,
-1990-04-21,Pasture,12.7,1.784,0.07333,0.07333,1,R51+R52,1,event sheet
-1990-04-21,Tilled,12.7,4.431,0.2037,0.0834,1,R51+R52,3,event sheet
+1990-04-21,Pasture,12.7,1.096,0.04407,0.04407,1,R51+R52,1,event sheet; days from hydrograph
+1990-04-21,Tilled,12.7,2.987,0.1762,0.05584,1,R51+R52,3,event sheet; days from hydrograph
 1990-04-22,Min till,11.3,0,0,0,0,,,
-1990-04-22,Pasture,11.3,3.7,0.36,0.16,1,R53,1,event sheet
-1990-04-22,Tilled,11.3,5.21,0.5667,0.1,1,R53,3,event sheet
+1990-04-22,Pasture,11.3,3.7,0.36,0.16,1,R53,1,event sheet; days from hydrograph
+1990-04-22,Tilled,11.3,5.21,0.5667,0.1,1,R53,3,event sheet; days from hydrograph
 1990-04-23,Min till,0,0,0,0,0,,,
 1990-04-23,Pasture,0,0,0,0,1,,,
 1990-04-23,Tilled,0,0,0,0,1,,,
@@ -10287,8 +10287,8 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1991-05-22,Pasture,17.7,0,0,0,1,,,
 1991-05-22,Tilled,17.7,0,0,0,1,,,
 1991-05-23,Min till,26.8,0,0,0,0,,,
-1991-05-23,Pasture,26.8,1.02,0.1,,1,R54,1,event sheet
-1991-05-23,Tilled,26.8,3.563,0.1,,1,R54,3,event sheet
+1991-05-23,Pasture,26.8,1.02,0.1,,1,R54,1,event sheet; days from hydrograph
+1991-05-23,Tilled,26.8,3.563,0.1,,1,R54,3,event sheet; days from hydrograph
 1991-05-24,Min till,0,0,0,0,0,,,
 1991-05-24,Pasture,0,0,0,0,1,,,
 1991-05-24,Tilled,0,0,0,0,1,,,
@@ -10958,9 +10958,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1992-01-01,Min till,0,0,0,0,0,,,
 1992-01-01,Pasture,0,0,0,0,1,,,
 1992-01-01,Tilled,0,0,0,0,1,,,
-1992-01-02,Min till,52.5,21.77,1.45,1.45,1,R55,1,event sheet
-1992-01-02,Pasture,52.5,6.45,0.18,0.18,1,R55,1,event sheet
-1992-01-02,Tilled,52.5,15.93,3.007,1.375,1,R55,2,event sheet
+1992-01-02,Min till,52.5,21.77,1.45,1.45,1,R55,1,event sheet; days from hydrograph
+1992-01-02,Pasture,52.5,6.45,0.18,0.18,1,R55,1,event sheet; days from hydrograph
+1992-01-02,Tilled,52.5,15.93,3.007,1.375,1,R55,2,event sheet; days from hydrograph
 1992-01-03,Min till,0,0,0,0,1,,,
 1992-01-03,Pasture,0,0,0,0,1,,,
 1992-01-03,Tilled,0,0,0,0,1,,,
@@ -10979,9 +10979,9 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1992-01-08,Min till,0,0,0,0,1,,,
 1992-01-08,Pasture,0,0,0,0,1,,,
 1992-01-08,Tilled,0,0,0,0,1,,,
-1992-01-09,Min till,35.4,13.63,0.9023,0.9023,1,R56,1,event sheet
-1992-01-09,Pasture,35.4,3.7,0.1032,0.1032,1,R56,1,event sheet
-1992-01-09,Tilled,35.4,16.84,3.393,1.388,1,R56,2,event sheet
+1992-01-09,Min till,35.4,13.63,0.9023,0.9023,1,R56,1,event sheet; days from hydrograph
+1992-01-09,Pasture,35.4,3.7,0.1032,0.1032,1,R56,1,event sheet; days from hydrograph
+1992-01-09,Tilled,35.4,16.84,3.393,1.388,1,R56,2,event sheet; days from hydrograph
 1992-01-10,Min till,2.5,0,0,0,0,,,
 1992-01-10,Pasture,2.5,0,0,0,1,,,
 1992-01-10,Tilled,2.5,0,0,0,1,,,
@@ -13080,11 +13080,11 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1993-12-08,Pasture,38.1,0,0,0,1,,,
 1993-12-08,Tilled,38.1,0,0,0,1,,,
 1993-12-09,Min till,36,0,0,0,0,,,
-1993-12-09,Pasture,36,3.605,0.235,0.135,1,R57,2,event sheet
-1993-12-09,Tilled,36,3.295,0.195,0.095,1,R57,2,event sheet
+1993-12-09,Pasture,36,3.605,0.235,0.135,1,R57,2,event sheet; days from hydrograph
+1993-12-09,Tilled,36,3.295,0.195,0.095,1,R57,2,event sheet; days from hydrograph
 1993-12-10,Min till,34.5,0,0,0,0,,,
-1993-12-10,Pasture,34.5,13.08,0.575,0.475,1,R58,2,event sheet
-1993-12-10,Tilled,34.5,9.68,0.43,0.33,1,R58,2,event sheet
+1993-12-10,Pasture,34.5,13.08,0.575,0.475,1,R58,2,event sheet; days from hydrograph
+1993-12-10,Tilled,34.5,9.68,0.43,0.33,1,R58,2,event sheet; days from hydrograph
 1993-12-11,Min till,8,0,0,0,0,,,
 1993-12-11,Pasture,8,0,0,0,1,,,
 1993-12-11,Tilled,8,0,0,0,1,,,
@@ -13255,7 +13255,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1994-02-04,Tilled,36.1,0,0,0,1,,,
 1994-02-05,Min till,25.5,0,0,0,0,,,
 1994-02-05,Pasture,25.5,,0.1,,1,R59,2,event sheet
-1994-02-05,Tilled,25.5,12.26,0.685,0.585,1,R59,2,event sheet
+1994-02-05,Tilled,25.5,12.26,0.685,0.585,1,R59,2,event sheet; days from hydrograph
 1994-02-06,Min till,1,0,0,0,0,,,
 1994-02-06,Pasture,1,0,0,0,1,,,
 1994-02-06,Tilled,1,0,0,0,1,,,
@@ -13353,11 +13353,11 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1994-03-09,Pasture,6.5,0,0,0,1,,,
 1994-03-09,Tilled,6.5,0,0,0,1,,,
 1994-03-10,Min till,72.7,0,0,0,0,,,
-1994-03-10,Pasture,72.7,22.59,0.15,0.15,1,R60,2,event sheet
-1994-03-10,Tilled,72.7,51.5,3.804,2.47,1,R60,2,event sheet
+1994-03-10,Pasture,72.7,22.59,0.15,0.15,1,R60,2,event sheet; days from hydrograph
+1994-03-10,Tilled,72.7,51.72,3.82,2.481,1,R60+R61,2,event sheet; days from hydrograph
 1994-03-11,Min till,14.3,0,0,0,0,,,
-1994-03-11,Pasture,14.3,1.75,0.015,0.015,1,R61,2,event sheet
-1994-03-11,Tilled,14.3,12.9,0.9456,0.62,1,R61,2,event sheet
+1994-03-11,Pasture,14.3,1.75,0.015,0.015,1,R61,2,event sheet; days from hydrograph
+1994-03-11,Tilled,14.3,12.68,0.9294,0.6094,1,R61,2,event sheet; days from hydrograph
 1994-03-12,Min till,0.5,0,0,0,0,,,
 1994-03-12,Pasture,0.5,0,0,0,1,,,
 1994-03-12,Tilled,0.5,0,0,0,1,,,
@@ -14395,7 +14395,7 @@ date,treatment,rain_mm,runoff_mm,soil_movement_t_ha,suspended_sediment_t_ha,moni
 1995-02-19,Tilled,0,0,0,0,1,,,
 1995-02-20,Min till,10,0,0,0,0,,,
 1995-02-20,Pasture,10,0,,,1,R63,2,event sheet
-1995-02-20,Tilled,10,5.705,0.93,0.91,1,R63,2,event sheet
+1995-02-20,Tilled,10,5.705,0.93,0.91,1,R63,2,event sheet; days from hydrograph
 1995-02-21,Min till,0,0,0,0,0,,,
 1995-02-21,Pasture,0,0,0,0,1,,,
 1995-02-21,Tilled,0,0,0,0,1,,,

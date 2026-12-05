@@ -36,7 +36,7 @@ A40,left as is,A40: no hydrographs
 A41,left as is,A41: no hydrographs
 A42,left as is,A42: fewer than two bays with >= 1 mm to compare clocks
 A43,left as is,A43: fewer than two bays with >= 1 mm to compare clocks
-A44,left as is,hydrograph days conflict with climate rain (1 vs 0 days)
+A44,left as is,A44: clocks disagree
 A45,rebooked,0.6 mm moved
 A46,unchanged (already on hydrograph days),"0.0 mm moved; no hydrograph for Mulch, Summer crop"
 A47,left as is,A47: clocks disagree

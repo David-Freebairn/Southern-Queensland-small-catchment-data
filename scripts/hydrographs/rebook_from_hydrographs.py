@@ -2,20 +2,25 @@
 
 Only events whose bays' recorder clocks agree are rebooked: at least two bays with >= 1 mm runoff and their times of
 peak runoff rate within 3 h of each other. Days are 9am-to-9am, labelled as in the site's daily_climate.csv: by the
-day the 24 h starts at Greenmount (--day start, default) and by the day it ends at Greenwood (--day end).
+day the 24 h starts at Greenmount (--day start, default), by the day it ends at Greenwood (--day end), and two days
+after the day it starts at Wallumbilla (--day start+2: the climate and runoff files there carry the 'moved for
+modelling' shift).
 For each treatment the event totals in the runoff table are kept; they are shared between the event's sheets (codes)
 by the sheet values, and each sheet's share is spread over days by that bay's hydrograph. A cluster (sheets joined in
 one table row) is rebooked only if every sheet in it agrees and every treatment with runoff has a hydrograph, and only if
 it does not add days with more runoff than climate-file rain (runoff >= 1 mm).
 
-Usage: python rebook_from_hydrographs.py <pointbreak.txt> <events_by_bay.csv> <events_runoff_sediment.csv> <daily_climate.csv> <out.csv> <log.csv> [--day start|end]
+Usage: python rebook_from_hydrographs.py <pointbreak.txt> <events_by_bay.csv> <events_runoff_sediment.csv> <daily_climate.csv> <out.csv> <log.csv> [--day start|end|start+2]
+The runoff table can be an event table (Greenmount, Greenwood) or a continuous daily table with a `monitored` column
+(Wallumbilla); in the latter, days emptied by rebooking go back to 0 with their `monitored` flag.
 events_by_bay.csv needs a `series` column (the treatment each bay's values went to in the runoff table).
 """
 import sys, pandas as pd, numpy as np
-from rrums_pointbreak import parse, match
+from rrums_pointbreak import parse, match, peak
 
 PB, EB, TAB, CLIM, OUT, LOG = sys.argv[1:7]
-DAY_OFFSET = pd.Timedelta(hours=15) if "--day" in sys.argv and sys.argv[sys.argv.index("--day") + 1] == "end" else pd.Timedelta(hours=-9)
+DAY = sys.argv[sys.argv.index("--day") + 1] if "--day" in sys.argv else "start"
+DAY_OFFSET = pd.Timedelta(hours={"start": -9, "end": 15, "start+2": 39}[DAY])
 E = pd.read_csv(EB, parse_dates=["date"])
 R = match(parse(PB), E)
 T = pd.read_csv(TAB, parse_dates=["date"])
@@ -26,13 +31,7 @@ NUM = ["runoff_mm", "soil_movement_t_ha", "suspended_sediment_t_ha"]
 agree, fr = {}, {}   # fr[(code, treatment)] = Series day -> fraction of runoff
 for code in {r["code"] for r in R if r["code"]}:
     rs = [r for r in R if r["code"] == code and r["runoff_mm"] >= 1]
-    pk = []
-    for r in rs:
-        t, best = r["start"], (-1, None)
-        for v, dt in r["inc"]:
-            if dt and v / dt > best[0]: best = (v / dt, t + pd.Timedelta(minutes=dt / 2))
-            t += pd.Timedelta(minutes=dt)
-        pk.append(best[1])
+    pk = [peak(r)[1] for r in rs]
     agree[code] = "agree" if len(pk) >= 2 and (max(pk) - min(pk)) <= pd.Timedelta(hours=3) else ("clocks disagree" if len(pk) >= 2 else "fewer than two bays with >= 1 mm to compare clocks")
 for r in R:
     if not r["code"] or not r["treatment"] or r["runoff_mm"] <= 0: continue
@@ -106,7 +105,7 @@ for root, cs in sorted(clusters.items()):
         log.append(dict(sheets="+".join(sorted(cs)), action="left as is", reason=f"hydrograph days conflict with climate rain ({conflicts(N)} vs {conflicts(sub)} days)")); continue
     before = sub.groupby(["date", "treatment"]).runoff_mm.sum(); after = N.groupby(["date", "treatment"]).runoff_mm.sum()
     moved = (after.sub(before, fill_value=0).abs().sum()) / 2
-    drop |= rows; added.append(N)
+    drop |= rows; added.append(N)   # unchanged events are rewritten too: source 'days from hydrograph' marks the days as checked
     log.append(dict(sheets="+".join(sorted(cs)), action="rebooked" if moved > 0.05 else "unchanged (already on hydrograph days)",
                     reason=f"{moved:.1f} mm moved" + (f"; no hydrograph for {', '.join(skipped)}" if skipped else "")))
 
@@ -122,6 +121,14 @@ for c in COLS:
 keep = keep.groupby(["date", "treatment"], as_index=False).agg(**agg)
 keep["rain_mm"] = keep.date.map(rain)
 if "n_bays" in keep: keep["n_bays"] = pd.to_numeric(keep.n_bays).round().astype("Int64")
+if "monitored" in T:   # continuous table: put back the (date, treatment) rows that rebooking emptied, as zeros
+    gone = T.set_index(["date", "treatment"]).index.difference(keep.set_index(["date", "treatment"]).index)
+    z = T.set_index(["date", "treatment"]).loc[gone].reset_index()
+    z[NUM] = 0; z["event_code"] = np.nan
+    for c in ("n_bays", "source"):
+        if c in z: z[c] = np.nan
+    keep = pd.concat([keep, z[[c for c in keep.columns]]], ignore_index=True)
+    keep["monitored"] = keep.set_index(["date", "treatment"]).index.map(T.set_index(["date", "treatment"]).monitored).fillna(1).astype(int)
 keep = keep[COLS].sort_values(["date", "treatment"])
 keep.to_csv(OUT, index=False, float_format="%.4g", date_format="%Y-%m-%d")
 L = pd.DataFrame(log); L.to_csv(LOG, index=False)
