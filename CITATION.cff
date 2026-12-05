@@ -34,6 +34,14 @@ keywords:
   - Queensland
   - model benchmark
 references:
+  - type: software
+    title: "Watbal2026: water balance model environment (Python reimplementation of PERFECT/HowLeaky)"
+    authors:
+      - family-names: Freebairn
+        given-names: David M.
+    url: "https://github.com/David-Freebairn/Watbal2026"
+    repository-code: "https://github.com/David-Freebairn/Watbal2026"
+    notes: "Model calibrated and tested with these data (calibration/refit_dec2026)."
   - type: article
     authors:
       - family-names: Freebairn

@@ -9,7 +9,7 @@
       "name": "Wockner, Graeme H."
     }
   ],
-  "description": "Long-term runoff, soil movement, suspended sediment, soil water, cover and climate records from contour bay catchments at Greenmount (1976-91), Greenwood/Acland (1978-84) and Wallumbilla (1983-96), southern Queensland, with the event summary sheets, runoff hydrographs (Greenmount) and a reference Watbal2026 calibration. See README.md and CHANGELOG.md.",
+  "description": "Long-term runoff, soil movement, suspended sediment, soil water, cover and climate records from contour bay catchments at Greenmount (1976-91), Greenwood/Acland (1978-84) and Wallumbilla (1983-96), southern Queensland, with the event summary sheets, runoff hydrographs and pluviograph rain from the recorder charts, and a reference calibration of the Watbal2026 water balance model (https://github.com/David-Freebairn/Watbal2026). See README.md and CHANGELOG.md.",
   "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": [
@@ -23,5 +23,13 @@
     "vertisol",
     "Queensland",
     "model benchmark"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/David-Freebairn/Watbal2026",
+      "relation": "isReferencedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    }
   ]
 }
