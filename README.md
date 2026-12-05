@@ -45,6 +45,9 @@ CHANGELOG.md            changes between versions
 - **Soil water** is PAW (0–150 cm) from nine cores per bay. Greenwood and Wallumbilla also have an "adjusted" series: all bays are set to the site mean at the start of each fallow. Use it to test fallow water accumulation, resetting simulated PAW at each fallow start.
 - **Known limitation.** There are no rainfall-intensity data in this package. The original pluviograph records are held by the custodian.
 
+## Model
+These data are the calibration and test set for **Watbal2026**, a Python reimplementation of the PERFECT/HowLeaky soil water balance model: https://github.com/David-Freebairn/Watbal2026. The site soil files there (`Soils/Greenmount_Black_earth_2026*.soil`, `Greenwood_Grey_clay_2026*.soil`, `Wallumbilla_Brown_sodosol_2026.soil`) carry the parameters fitted in `calibration/refit_dec2026/` here, and their comments name the data version used. The crop files are in Watbal2026's `Vegetation descriptions/Contour bay catchments 2026/`.
+
 ## Provenance
 - **Investigators and organisations.** Principal investigator DM Freebairn; data managers DM Freebairn and GH Wockner. Queensland Department of Natural Resources and Department of Primary Industries.
 - **Original sources.** The data were compiled from field notes and the RRUMS and Hydstra databases (2007), and revised in 2012 and 2021.

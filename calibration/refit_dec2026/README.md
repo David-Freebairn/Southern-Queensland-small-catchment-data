@@ -1,5 +1,7 @@
 # Watbal2026 refit, December 2026 (version 1.1 data)
 
+Model: Watbal2026, https://github.com/David-Freebairn/Watbal2026 (the refitted soil files went in with its pull request #9, 3 Dec 2026). Scored again on the version 1.3.1 data: statistics unchanged (see `CHANGELOG.md`).
+
 The reference calibration refitted on the runoff and sediment rebuilt from the event summary sheets. Method as in `../README.md`, with these differences:
 - **Runoff and soil water:** per site, CN (tilled; zero till keeps its offset in the soil file) is solved so runoff P:O = 1, and Cona minimises the PAW RMSE.
 - **Sediment:** computed after the run, for runoff > 1 mm.
