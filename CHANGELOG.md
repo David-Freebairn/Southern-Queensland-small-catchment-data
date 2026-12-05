@@ -1,6 +1,8 @@
 # Changelog
 
-## 1.3 — December 2026
+## 1.3.1 — December 2026
+Released as v1.3.1: the GitHub release "V1.3" (4 Dec 2026, also on Zenodo) was tagged before these changes were merged and contains the version 1.2 files.
+
 Wallumbilla runoff hydrographs and rain records added, and the RRUMS runoff values read correctly as rates at all three sites. Event totals are unchanged.
 
 **Added**
